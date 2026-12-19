@@ -52,10 +52,12 @@ and the source URL. Then 5 evergreen financial-literacy ideas suited to this aud
     messages = [{"role": "user", "content": prompt}]
     tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": 15}]
     for _ in range(5):  # continue if the server pauses a long search turn
-        resp = client.beta.messages.create(
+        # streaming: long web-research turns can run past the SDK's non-streaming limit
+        with client.beta.messages.stream(
             model=config.MODEL, max_tokens=32000, betas=[FALLBACK_BETA], fallbacks="default",
             output_config={"effort": "medium"}, system=VOICE, tools=tools, messages=messages,
-        )
+        ) as stream:
+            resp = stream.get_final_message()
         if resp.stop_reason != "pause_turn":
             break
         messages.append({"role": "assistant", "content": resp.content})

@@ -71,6 +71,6 @@ jobs:
       - name: Save state and media
         if: always()
         run: |
-          git add state media || true
+          for d in state media; do [ -e "$d" ] && git add "$d"; done
           git diff --cached --quiet || git commit -m "autopilot: ${{ steps.cmd.outputs.c }} $(date -u +%F)"
           git pull --rebase && git push
