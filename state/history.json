@@ -59,5 +59,62 @@
         "https://www.uzdaily.uz/en/uzbekistan-proposes-introducing-unemployment-insurance/"
       ]
     }
+  },
+  {
+    "slot": "2026-12-20T09:00",
+    "category": "regulation",
+    "format": "reel",
+    "topic": "Ishsizlikdan sug‘urta: 2029-yilda sinov, 2031-yilda butun respublikada (loyiha)",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "regulation",
+      "topic": "Ishsizlikdan sug‘urta: 2029-sinov, 2031-yildan (loyiha)",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "office worker leaving job",
+          "text": "Ishini yo‘qotganlarga *sug‘urta to‘lovi*? Yangi loyiha e’lon qilindi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calendar pages turning",
+          "text": "*2029-yilda* sinov, *2031-yilda* butun respublikada. Hozircha bu *loyiha*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "calculator salary documents",
+          "text": "Ishsizlik to‘lovi *sug‘urta staji* va *oldingi maoshga* qarab hisoblanadi",
+          "seconds": 6
+        },
+        {
+          "footage_query": "city crowd walking street",
+          "text": "Reja: davlat ijtimoiy sug‘urtasi qamrovi *61 foizdan 75 foizga* (2033-yilgacha)",
+          "seconds": 6
+        },
+        {
+          "footage_query": "person scrolling smartphone",
+          "text": "Muhokama *25-dekabrgacha*. Saqlab qo‘ying va kuzatib boring",
+          "seconds": 5
+        }
+      ],
+      "caption": "Ishini yo‘qotgan odamga sug‘urta to‘lovi beradigan tizim taklif qilinmoqda. Lekin bu hali LOYIHA.\n\nIshsizlikdan sug‘urta 2027–2033-yillarga mo‘ljallangan ijtimoiy himoya strategiyasi bo‘yicha Prezident farmoni loyihasining bir qismi.\n\nLoyihaga ko‘ra:\n— 2029-yilda sinov tariqasida joriy etiladi;\n— 2031-yildan butun respublikada ishlaydi;\n— to‘lov miqdori shaxsning sug‘urta staji va oldingi maoshiga qarab hisoblanadi.\n\nDavlat ijtimoiy sug‘urtasi bilan qamrab olingan iqtisodiy faol aholi ulushi 2033-yilgacha 61 foizdan 75 foizga oshirilishi rejalashtirilgan. Bu ishsizlikdan sug‘urta qamrovi emas, umumiy ijtimoiy sug‘urta ko‘rsatkichi.\n\nShuningdek, bola parvarishi bilan bog‘liq xavflar va boquvchisini yo‘qotish ham qamrab olinishi, kamida yana ikki xavf bo‘yicha to‘lovlar 2032-yilgacha boshlanishi kutilmoqda.\n\nE’tibor bering: muddatlar bo‘yicha manbalarda farq bor. Yakuniy qaror farmon qabul qilingach ma’lum bo‘ladi. Loyiha muhokamasi 25-dekabrgacha davom etadi.\n\nSizningcha, sug‘urta stajiga bog‘liq ishsizlik to‘lovi adolatli yechimmi? Fikringizni yozing va postni saqlab qo‘ying.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#ijtimoiysugurta",
+        "#ishsizlik",
+        "#ishsizlikdansugurta",
+        "#Ozbekiston",
+        "#страхование",
+        "#безработица",
+        "#соцстрахование",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031",
+        "https://www.uzdaily.uz/en/uzbekistan-proposes-introducing-unemployment-insurance/"
+      ]
+    }
   }
 ]
