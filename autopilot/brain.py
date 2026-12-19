@@ -5,7 +5,9 @@ from datetime import date, timedelta
 import anthropic
 
 from . import config
-from .models import Plan, Post, Review
+import base64
+
+from .models import ClipChoice, Plan, Post, Review
 
 client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY
 
@@ -22,7 +24,7 @@ given. If unsure, leave it out. No insurance sales pitches for specific companie
 or legal advice framed as guarantees."""
 
 
-def _parse(model_cls, prompt: str, effort: str = "medium", max_tokens: int = 16000):
+def _parse(model_cls, prompt: str, effort: str = "medium", max_tokens: int = 16000, content=None):
     resp = client.beta.messages.parse(
         model=config.MODEL,
         max_tokens=max_tokens,
@@ -30,7 +32,7 @@ def _parse(model_cls, prompt: str, effort: str = "medium", max_tokens: int = 160
         fallbacks="default",
         output_config={"effort": effort},
         system=VOICE,
-        messages=[{"role": "user", "content": prompt}],
+        messages=[{"role": "user", "content": content or prompt}],
         output_format=model_cls,
     )
     if resp.stop_reason == "refusal" or resp.parsed_output is None:
@@ -126,6 +128,38 @@ Post: {post.model_dump_json()}
 Briefing:
 {briefing}"""
     return _parse(Review, prompt, effort="high", max_tokens=8000)
+
+
+# FOOTAGE CHECK (part of step 5) ---------------------------------------------
+AUDIENCE_RULES = """The audience is in Uzbekistan, a Muslim-majority, fairly conservative country.
+REJECT a clip if it shows any of: foreign money (dollars, euros) or any banknotes that are not Uzbek
+so'm; children or people who clearly do not look Central Asian / Uzbek; women or men in revealing or
+very casual clothing (tank tops, T-shirts in intimate/bedroom settings, swimwear); alcohol, bars,
+parties, kissing or romance; churches, Christmas or other religious symbols; flags or recognisable
+foreign cities and street signs in foreign scripts (e.g. Japanese, Chinese, English shop signs).
+PREFER: no visible faces at all - hands, documents, calculators, phones, cars, roads, buildings,
+hospitals, nature, office desks; or modestly dressed adults in professional settings."""
+
+
+def pick_clip(scene_text: str, thumbs: list[tuple[bytes, str]]) -> int:
+    """Look at candidate stock-clip previews; return the index of the best acceptable one, or -1."""
+    if not thumbs:
+        return -1
+    content = []
+    for i, (data, mime) in enumerate(thumbs):
+        content.append({"type": "text", "text": f"Candidate {i}:"})
+        content.append({"type": "image", "source": {"type": "base64", "media_type": mime,
+                                                    "data": base64.b64encode(data).decode()}})
+    content.append({"type": "text", "text": f"""These are preview frames of stock videos for one scene of an
+Instagram Reel. On-screen text of the scene (Uzbek): "{scene_text}"
+{AUDIENCE_RULES}
+Choose the candidate that fits the scene's meaning best AND breaks none of the reject rules.
+If every candidate breaks a rule or is clearly unrelated, choose -1."""})
+    try:
+        choice = _parse(ClipChoice, "", effort="low", max_tokens=4000, content=content)
+    except Exception:
+        return -1
+    return choice.index if -1 <= choice.index < len(thumbs) else -1
 
 
 # 8. ANALYZE ------------------------------------------------------------------

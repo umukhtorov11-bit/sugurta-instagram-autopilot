@@ -12,7 +12,7 @@ from pathlib import Path
 
 import requests
 
-from . import config
+from . import brain, config
 from .models import Scene
 from .render import ICONS, ICON_FONT, video_overlay
 
@@ -48,7 +48,29 @@ def _download(url: str, dest: Path) -> Path:
     return dest
 
 
-def _pixabay(query: str, portrait: bool, dest: Path) -> Path | None:
+# Quick text filter on Pixabay tags before the visual check (see brain.AUDIENCE_RULES)
+BLOCKED_TAGS = {
+    "dollar", "dollars", "euro", "euros", "usd", "cash", "banknote", "banknotes", "bills", "currency",
+    "girl", "girls", "woman", "women", "child", "children", "kid", "kids", "baby", "model", "fashion",
+    "beauty", "bikini", "swimsuit", "beach", "lingerie", "bed", "bedroom", "couple", "kiss", "love",
+    "romance", "wedding", "party", "wine", "beer", "alcohol", "bar", "nightclub", "cocktail",
+    "church", "christmas", "cross", "flag", "america", "usa", "new york", "tokyo", "japan", "china",
+    "london", "paris", "europe", "india", "dance", "dancing",
+}
+
+
+def _thumb(url: str) -> tuple[bytes, str] | None:
+    try:
+        r = requests.get(url, timeout=20)
+        mime = r.headers.get("content-type", "").split(";")[0].strip()
+        if r.status_code == 200 and mime in ("image/jpeg", "image/png", "image/webp", "image/gif"):
+            return r.content, mime
+    except requests.RequestException:
+        pass
+    return None
+
+
+def _pixabay(query: str, portrait: bool, dest: Path, scene_text: str = "") -> Path | None:
     """Pixabay videos (Pixabay Content License: free to use, no attribution)."""
     if not PIXABAY_KEY:
         return None
@@ -66,14 +88,24 @@ def _pixabay(query: str, portrait: bool, dest: Path) -> Path | None:
         sizes = [v for v in (hit.get("videos") or {}).values() if v.get("url") and v.get("height")]
         if not sizes:
             continue
+        tags = {t.strip().lower() for t in hit.get("tags", "").split(",")}
+        if tags & BLOCKED_TAGS:
+            continue
         vertical = any(v["height"] > v["width"] for v in sizes)
         # vertical clips first for Reels; prefer ~1080p files (4K is slow to download)
         good = [v for v in sizes if 1000 <= min(v["height"], v["width"]) <= 1440] or sizes
         best = max(good, key=lambda v: v["height"])
-        candidates.append(((vertical == portrait), best["height"], key, best["url"]))
-    if not candidates:
+        thumb = next((v.get("thumbnail") for v in sizes if v.get("thumbnail")), None)
+        candidates.append(((vertical == portrait), best["height"], key, best["url"], thumb))
+    candidates.sort(key=lambda c: (c[0], c[1]), reverse=True)
+    # Claude looks at up to 8 previews and picks one that suits the audience (or none)
+    shortlist = [(c, t) for c in candidates[:12] if c[4] and (t := _thumb(c[4]))][:8]
+    if not shortlist:
         return None
-    _, _, key, url = max(candidates, key=lambda c: (c[0], c[1]))
+    pick = brain.pick_clip(scene_text or query, [t for _, t in shortlist])
+    if pick < 0:
+        return None
+    _, _, key, url, _ = shortlist[pick][0]
     _download(url, dest)
     _mark_used(key)
     return dest
@@ -103,11 +135,11 @@ def _pexels(query: str, portrait: bool, dest: Path) -> Path | None:
     return None
 
 
-def find_footage(query: str, portrait: bool, dest: Path) -> Path | None:
-    """Free-to-use stock clip: Pixabay first, Pexels if configured, else None."""
-    for source in (_pixabay, _pexels):
+def find_footage(query: str, portrait: bool, dest: Path, scene_text: str = "") -> Path | None:
+    """Free-to-use stock clip that passed the audience check, or None (brand background is used)."""
+    for source in (_pixabay,):  # Pexels has no preview check yet, so it is not used for now
         try:
-            clip = source(query, portrait, dest)
+            clip = source(query, portrait, dest, scene_text)
         except requests.RequestException:
             clip = None
         if clip:
@@ -137,7 +169,7 @@ def _fallback_background(w: int, h: int, seconds: float, out: Path, seed: int):
 # --- Composition -----------------------------------------------------------
 def render_scene(scene: Scene, w: int, h: int, work: Path, i: int, arrows: bool) -> Path:
     seconds = max(3, min(8, scene.seconds))
-    clip = find_footage(scene.footage_query, portrait=h > w, dest=work / f"src_{i}.mp4")
+    clip = find_footage(scene.footage_query, portrait=h > w, dest=work / f"src_{i}.mp4", scene_text=scene.text)
     if clip is None:
         clip = _fallback_background(w, h, seconds, work / f"bg_{i}.mp4", seed=i + len(scene.text))
     overlay = work / f"ov_{i}.png"

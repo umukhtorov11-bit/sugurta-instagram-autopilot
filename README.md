@@ -22,7 +22,10 @@ Fully automatic Instagram posting for **@sugurtaolami**. Nobody touches it after
 
 Footage comes only from free stock libraries: Pixabay (main source) and, optionally, Pexels. Both
 licenses allow reuse without attribution. Clips from other accounts, films or TV are never used.
-If nothing suitable is found, an animated brand background is used.
+Every clip is checked for an Uzbek audience before use: Pixabay tags are filtered (no foreign money,
+children, women in casual/revealing clothes, parties, alcohol, flags, foreign cities), then Claude looks at
+the preview frames and picks one that fits the scene, preferring shots without faces (hands, documents,
+cars, buildings). If no clip passes, an animated brand background is used instead.
 Music: put licensed-for-reuse .mp3 files in `assets/music/` (see the note there); otherwise silent.
 
 ## Runs on
