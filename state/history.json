@@ -1,0 +1,63 @@
+[
+  {
+    "slot": "2026-12-20T09:00",
+    "category": "regulation",
+    "format": "reel",
+    "topic": "Ishsizlikdan sug‘urta: 2029-yilda sinov, 2031-yilda butun respublikada (loyiha)",
+    "approved": false,
+    "issues": [
+      "Scene 4 ('Reja: qamrov iqtisodiy faol aholining 61%idan 75%iga yetadi') comes right after the unemployment-payment scenes and does not name what is being covered. Viewers may read it as 75% getting unemployment insurance. The source figure is for state social insurance (davlat ijtimoiy sug‘urtasi) overall. Name it, e.g. 'Reja: davlat ijtimoiy sug‘urtasi qamrovi 2033-yilgacha 61%dan 75%ga'.",
+      "Hashtags include Russian Cyrillic tags (#страхование, #социальноестрахование, #безработица, #Узбекистан). This breaks the rule that all post text is in Uzbek Latin script. Remove them or replace them with Uzbek Latin equivalents.",
+      "Scene 3 ('To‘lov sug‘urta staji va oldingi maoshga qarab hisoblanadi') states the draft as settled fact. Add a qualifier such as 'Loyihaga ko‘ra' or 'hisoblanishi taklif qilinmoqda' so the scene stays accurate when watched on its own."
+    ],
+    "post": {
+      "category": "regulation",
+      "topic": "Ishsizlikdan sug‘urta: 2029-yilda sinov, 2031-yilda butun respublikada (loyiha)",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "job search office worried",
+          "text": "Ishsizlikdan *sug‘urta* joriy etiladimi? Hozircha bu *loyiha*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calendar pages turning",
+          "text": "Loyiha: *2029*-yilda sinov, *2031*-yilda butun respublikada",
+          "seconds": 5
+        },
+        {
+          "footage_query": "salary calculation documents",
+          "text": "To‘lov sug‘urta *staji* va oldingi *maosh*ga qarab hisoblanadi",
+          "seconds": 6
+        },
+        {
+          "footage_query": "workers factory crowd",
+          "text": "Reja: qamrov iqtisodiy faol aholining *61%idan 75%iga* yetadi (2033-yilgacha)",
+          "seconds": 6
+        },
+        {
+          "footage_query": "people discussion meeting",
+          "text": "Muhokama *25-dekabrgacha* davom etadi. Saqlang va kuzatib boring",
+          "seconds": 5
+        }
+      ],
+      "caption": "Ishdan ayrilsangiz, davlat sug‘urtasi to‘lov beradimi? Loyiha shunday tizimni taklif qilmoqda.\n\nMuhim: bu hali qabul qilingan qaror emas. 2027–2033-yillarga mo‘ljallangan ijtimoiy himoya strategiyasi bo‘yicha Prezident farmoni loyihasi muhokamaga qo‘yilgan.\n\nLoyihaga ko‘ra:\n— ishsizlikdan sug‘urta 2029-yilda sinov tariqasida, 2031-yildan butun respublikada joriy etilishi taklif qilinmoqda;\n— to‘lov miqdori sug‘urta staji va oldingi maoshga qarab hisoblanadi;\n— davlat ijtimoiy sug‘urtasi qamrovi 2033-yilgacha iqtisodiy faol aholining 61 foizidan 75 foiziga oshirilishi rejalashtirilgan;\n— bola parvarishi va boquvchisini yo‘qotish bilan bog‘liq xavflar ham qamrab olinishi, kamida yana ikki xavf bo‘yicha to‘lovlar 2032-yilgacha boshlanishi kutilmoqda.\n\nLoyiha muhokamasi 25-dekabrgacha davom etadi. Yakuniy matn va sanalar o‘zgarishi mumkin.\n\nSug‘urta stajingiz haqida o‘ylab ko‘rganmisiz? Postni saqlang va do‘stlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#ijtimoiysugurta",
+        "#ishsizlik",
+        "#Ozbekiston",
+        "#moliyaviysavodxonlik",
+        "#страхование",
+        "#социальноестрахование",
+        "#безработица",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031",
+        "https://www.uzdaily.uz/en/uzbekistan-proposes-introducing-unemployment-insurance/"
+      ]
+    }
+  }
+]
