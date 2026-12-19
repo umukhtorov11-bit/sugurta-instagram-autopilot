@@ -1,0 +1,75 @@
+name: Instagram autopilot
+
+on:
+  schedule:
+    - cron: "0 15 * * 0"   # Sunday 20:00 Tashkent: research + learn + plan next week
+    - cron: "0 4 * * *"    # 09:00 Tashkent: post
+    - cron: "0 14 * * *"   # 19:00 Tashkent: post
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "weekly, post or accounts"
+        default: "post"
+      slot:
+        description: "Optional slot YYYY-MM-DDTHH:MM (post only)"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency: autopilot
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      LIVE_POSTING: ${{ vars.LIVE_POSTING || 'false' }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Git identity
+        run: |
+          git config user.name "autopilot-bot"
+          git config user.email "autopilot-bot@users.noreply.github.com"
+      - name: Pick command
+        id: cmd
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "c=${{ inputs.command }}" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "0 15 * * 0" ]; then
+            echo "c=weekly" >> $GITHUB_OUTPUT
+          else
+            echo "c=post" >> $GITHUB_OUTPUT
+          fi
+      - name: Run
+        run: |
+          SLOT="${{ inputs.slot }}"
+          python -m autopilot.main ${{ steps.cmd.outputs.c }} ${SLOT:+--slot "$SLOT"}
+      - name: Renew Instagram token (weekly, only for 60-day IGAA tokens)
+        if: steps.cmd.outputs.c == 'weekly' && startsWith(env.IG_ACCESS_TOKEN, 'IG')
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::GH_PAT secret missing: the Instagram token will expire in 60 days unless renewed"
+            exit 0
+          fi
+          NEW=$(python -m autopilot.main refresh-token)
+          echo "::add-mask::$NEW"
+          gh secret set IG_ACCESS_TOKEN --body "$NEW" --repo "${{ github.repository }}"
+          echo "Instagram token renewed for another 60 days"
+      - name: Save state and media
+        if: always()
+        run: |
+          git add state media || true
+          git diff --cached --quiet || git commit -m "autopilot: ${{ steps.cmd.outputs.c }} $(date -u +%F)"
+          git pull --rebase && git push

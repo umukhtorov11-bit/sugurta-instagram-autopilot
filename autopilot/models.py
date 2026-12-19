@@ -1,0 +1,61 @@
+"""Shapes of the data Claude returns (validated with structured outputs)."""
+from typing import List, Literal
+from pydantic import BaseModel, Field
+
+Category = Literal["news", "literacy", "stats", "regulation"]
+Icon = Literal[
+    "shield", "shield-check", "umbrella", "car", "house", "heart-pulse", "stethoscope",
+    "plane", "briefcase", "landmark", "scale", "gavel", "file-text", "scroll", "newspaper",
+    "chart-column", "chart-line", "trending-up", "trending-down", "percent", "wallet",
+    "banknote", "coins", "piggy-bank", "calculator", "hand-coins", "users", "user", "baby",
+    "flame", "droplets", "cloud-lightning", "tractor", "building-2", "factory", "ship",
+    "truck", "lightbulb", "circle-help", "triangle-alert", "circle-check", "calendar",
+    "clock", "globe", "badge-percent", "handshake", "award", "graduation-cap", "book-open",
+    "info", "siren", "activity",
+]
+
+
+class Slide(BaseModel):
+    kind: Literal["cover", "text", "stat", "list", "cta"]
+    icon: Icon
+    title: str = Field(description="Short headline, max ~60 characters")
+    body: str = Field(default="", description="Max ~220 characters. Empty for cover/stat if not needed")
+    stat_value: str = Field(default="", description="Only for kind=stat, e.g. '12,4 trln' or '+18%'")
+    stat_label: str = Field(default="", description="Only for kind=stat, 1-4 words")
+    bullets: List[str] = Field(default_factory=list, description="Only for kind=list, 2-5 short items")
+
+
+class Scene(BaseModel):
+    footage_query: str = Field(description="2-4 English words to search free stock video, e.g. 'car traffic city night'. Concrete, visual, no brands or people's names")
+    text: str = Field(description="On-screen headline, max ~90 characters. Wrap 1-3 key words in *asterisks* to highlight them in gold")
+    seconds: int = Field(description="3-8 seconds")
+
+
+class Post(BaseModel):
+    category: Category
+    topic: str
+    slides: List[Slide] = Field(description="1 slide = single image post; 3-7 = carousel. First is cover. For video_carousel: the text slides that follow the video (2-4, kind text). For reel: empty list.")
+    scenes: List[Scene] = Field(default_factory=list, description="video_carousel: exactly 1 scene (the opening video). reel: 3-6 scenes telling the story. Otherwise empty.")
+    caption: str = Field(description="Instagram caption, hook in first line, max ~1500 chars")
+    hashtags: List[str] = Field(description="5-12 hashtags without spaces, Uzbek + Russian mix")
+    sources: List[str] = Field(description="URLs the facts come from. Empty only for evergreen literacy posts")
+
+
+class PlanItem(BaseModel):
+    date: str = Field(description="YYYY-MM-DD")
+    time: str = Field(description="HH:MM Tashkent time")
+    category: Category
+    topic: str
+    angle: str = Field(description="What makes this post useful or interesting, one sentence")
+    format: Literal["single", "carousel", "video_carousel", "reel"]
+    source_urls: List[str]
+
+
+class Plan(BaseModel):
+    week_theme: str
+    items: List[PlanItem]
+
+
+class Review(BaseModel):
+    approved: bool
+    issues: List[str] = Field(description="Concrete problems; empty if approved")

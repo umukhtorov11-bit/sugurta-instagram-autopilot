@@ -1,0 +1,151 @@
+"""Everything Claude does: research, plan, write, review, learn."""
+import json
+from datetime import date, timedelta
+
+import anthropic
+
+from . import config
+from .models import Plan, Post, Review
+
+client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY
+
+FALLBACK_BETA = "server-side-fallback-2026-07-01"
+
+VOICE = f"""You run the Instagram channel {config.HANDLE} ("Sug'urta olami" - "World of Insurance"),
+an Uzbekistan channel about insurance: financial literacy, industry news, regulatory documents
+and statistics. Audience: ordinary people in Uzbekistan plus finance professionals.
+Style reference: the Uzbek finance-news channel @bankirnews - short punchy headlines, one idea
+per slide, numbers up front, clean news-card visuals, no fluff.
+Write all post text in {config.LANGUAGE}. Use correct Uzbek apostrophes (o', g').
+Never invent numbers, laws, dates or company facts: every fact must come from a source you were
+given. If unsure, leave it out. No insurance sales pitches for specific companies, no investment
+or legal advice framed as guarantees."""
+
+
+def _parse(model_cls, prompt: str, effort: str = "medium", max_tokens: int = 16000):
+    resp = client.beta.messages.parse(
+        model=config.MODEL,
+        max_tokens=max_tokens,
+        betas=[FALLBACK_BETA],
+        fallbacks="default",
+        output_config={"effort": effort},
+        system=VOICE,
+        messages=[{"role": "user", "content": prompt}],
+        output_format=model_cls,
+    )
+    if resp.stop_reason == "refusal" or resp.parsed_output is None:
+        raise RuntimeError(f"Claude did not return a {model_cls.__name__} (stop_reason={resp.stop_reason})")
+    return resp.parsed_output
+
+
+# 1. COLLECT ----------------------------------------------------------------
+def research(days: int = 7) -> str:
+    """Search the web for fresh insurance news, regulations and statistics."""
+    prompt = f"""Today is {date.today().isoformat()}. Research what happened in the last {days} days
+that matters for insurance in Uzbekistan, plus useful global insurance context.
+Look for: regulator decisions and new laws/decrees (lex.uz, the insurance market regulator,
+Ministry of Economy and Finance, Central Bank), market statistics (premiums, payouts, number of
+insurers), notable company news, new products (OSAGO/OSGO auto, health, property, agro, travel),
+and practical consumer topics people are searching for.
+Return a briefing: a numbered list of items, each with a one-line summary, key numbers, the date,
+and the source URL. Then 5 evergreen financial-literacy ideas suited to this audience."""
+    messages = [{"role": "user", "content": prompt}]
+    tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": 15}]
+    for _ in range(5):  # continue if the server pauses a long search turn
+        resp = client.beta.messages.create(
+            model=config.MODEL, max_tokens=32000, betas=[FALLBACK_BETA], fallbacks="default",
+            output_config={"effort": "medium"}, system=VOICE, tools=tools, messages=messages,
+        )
+        if resp.stop_reason != "pause_turn":
+            break
+        messages.append({"role": "assistant", "content": resp.content})
+    return "\n".join(b.text for b in resp.content if b.type == "text")
+
+
+# 2-3. PICK TOPICS + PLAN ----------------------------------------------------
+def make_plan(briefing: str, learnings: str, start: date, days: int = 7) -> Plan:
+    times = ", ".join(config.POST_TIMES)
+    mix = ", ".join(f"{k} {int(v * 100)}%" for k, v in config.CONTENT_MIX.items())
+    prompt = f"""Build the content plan for {days} days starting {start.isoformat()}.
+Exactly {config.POSTS_PER_DAY} posts per day at these Tashkent times: {times}.
+Category mix: {mix}. Formats:
+- video_carousel (news style: short video with the headline, then 2-4 text slides) for most news
+  and regulation items - about 1 per day;
+- reel (15-30 s vertical video, 3-6 captioned scenes) for the most shareable topic - 3 to 4 per week;
+- carousel (icon cards) for literacy explainers; single for one striking number.
+Do not repeat a topic within the week.
+Every news/stats/regulation item must cite source_urls from the briefing.
+
+What has worked so far on this channel (use it to choose topics and formats):
+{learnings or "No data yet."}
+
+Briefing:
+{briefing}"""
+    return _parse(Plan, prompt, effort="high")
+
+
+FORMAT_RULES = {
+    "single": "exactly 1 slide (kind cover or stat), no scenes",
+    "carousel": "4-7 slides: cover first, cta last, no scenes",
+    "video_carousel": "exactly 1 scene (opening video, its text is the news headline, like a news channel) "
+                      "plus 2-4 slides of kind text that explain the news in short paragraphs (body up to 220 chars); "
+                      "last slide may name the source",
+    "reel": "3-6 scenes, 15-30 seconds total, first scene is a hook, last scene invites to follow/save; slides empty",
+}
+
+
+# 4-5. WRITE CAPTIONS + SLIDE TEXT --------------------------------------------
+def write_post(item: dict, briefing: str, feedback: list[str] | None = None) -> Post:
+    fix = ""
+    if feedback:
+        fix = "\nA reviewer rejected the previous draft. Fix these issues:\n- " + "\n- ".join(feedback)
+    prompt = f"""Create this Instagram post.
+Plan item: {json.dumps(item, ensure_ascii=False)}
+Rules: format '{item['format']}' -> {FORMAT_RULES[item['format']]}.
+Slide titles max 60 characters, bodies max 220. Pick an icon that matches each slide.
+Caption: strong first line, short paragraphs, end with a question or a call to save/share.
+Hashtags: always include #sugurtaolami and #sugurta (no apostrophes in hashtags), 5-12 total.{fix}
+
+Briefing for facts and sources:
+{briefing}"""
+    return _parse(Post, prompt, effort="medium")
+
+
+# 6. AUTO CHECK ---------------------------------------------------------------
+def review_post(post: Post, briefing: str) -> Review:
+    prompt = f"""You are the fact-checker and editor. Approve only if ALL hold:
+1. Every number, date, law and company fact is supported by the briefing or the cited sources.
+2. Language is natural {config.LANGUAGE}, no spelling errors, no mixed scripts mid-word.
+3. Nothing is misleading, defamatory, a guarantee of payouts, or advertising one insurer.
+4. Slide texts fit the limits (title <= 60 chars, body <= 220) and read well on a phone.
+5. Useful to an ordinary person in Uzbekistan.
+Post: {post.model_dump_json()}
+
+Briefing:
+{briefing}"""
+    return _parse(Review, prompt, effort="high", max_tokens=8000)
+
+
+# 8. ANALYZE ------------------------------------------------------------------
+def learn(metrics: list[dict], old: str) -> str:
+    if not metrics:
+        return old
+    prompt = f"""Here are stats for our recent Instagram posts (reach, likes, saves, shares,
+comments) with their category, format and topic:
+{json.dumps(metrics, ensure_ascii=False)[:60000]}
+
+Previous learnings:
+{old or 'none'}
+
+Write updated learnings in English, max 12 bullet points: which categories, formats, topics,
+hooks and posting times perform best and worst, and what to do more or less of next week.
+Return only the bullets."""
+    resp = client.beta.messages.create(
+        model=config.MODEL, max_tokens=4000, betas=[FALLBACK_BETA], fallbacks="default",
+        output_config={"effort": "low"}, messages=[{"role": "user", "content": prompt}],
+    )
+    return "\n".join(b.text for b in resp.content if b.type == "text").strip() or old
+
+
+def next_monday(today: date) -> date:
+    return today + timedelta(days=(7 - today.weekday()) % 7 or 7)

@@ -1,0 +1,93 @@
+"""SCHEDULE & POST + read stats, through the official Instagram API."""
+import time
+
+import requests
+
+from . import config
+
+BASE = f"https://{config.GRAPH_HOST}/{config.GRAPH_VERSION}"
+
+
+def _call(method: str, path: str, **params):
+    params["access_token"] = config.IG_ACCESS_TOKEN
+    r = requests.request(method, f"{BASE}/{path}", params=params, timeout=60)
+    data = r.json()
+    if r.status_code >= 400 or "error" in data:
+        raise RuntimeError(f"Instagram API error on {path}: {data.get('error', data)}")
+    return data
+
+
+def _wait_ready(container_id: str, tries: int = 30):
+    for _ in range(tries):
+        status = _call("GET", container_id, fields="status_code").get("status_code")
+        if status == "FINISHED":
+            return
+        if status in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"Container {container_id} failed: {status}")
+        time.sleep(5)
+    raise TimeoutError(f"Container {container_id} not ready")
+
+
+def _item(uid: str, url: str, **extra) -> str:
+    if url.lower().endswith(".mp4"):
+        return _call("POST", f"{uid}/media", media_type="VIDEO", video_url=url, **extra)["id"]
+    return _call("POST", f"{uid}/media", image_url=url, **extra)["id"]
+
+
+def publish(media_urls: list[str], caption: str) -> str:
+    """Publish one image, or a carousel of images and/or .mp4 videos. Returns the media id."""
+    uid = config.IG_USER_ID
+    if len(media_urls) == 1:
+        cid = _item(uid, media_urls[0], caption=caption)
+    else:
+        children = []
+        for url in media_urls[:10]:
+            child = _item(uid, url, is_carousel_item="true")
+            _wait_ready(child, tries=60)
+            children.append(child)
+        cid = _call("POST", f"{uid}/media", media_type="CAROUSEL",
+                    children=",".join(children), caption=caption)["id"]
+    _wait_ready(cid, tries=60)
+    return _call("POST", f"{uid}/media_publish", creation_id=cid)["id"]
+
+
+def publish_reel(video_url: str, caption: str, cover_url: str | None = None) -> str:
+    uid = config.IG_USER_ID
+    extra = {"cover_url": cover_url} if cover_url else {}
+    cid = _call("POST", f"{uid}/media", media_type="REELS", video_url=video_url,
+                caption=caption, share_to_feed="true", **extra)["id"]
+    _wait_ready(cid, tries=90)
+    return _call("POST", f"{uid}/media_publish", creation_id=cid)["id"]
+
+
+def insights(media_id: str) -> dict:
+    out = {}
+    try:
+        data = _call("GET", f"{media_id}/insights", metric="reach,likes,comments,saved,shares,views")
+        for m in data.get("data", []):
+            out[m["name"]] = (m.get("values") or [{}])[0].get("value", m.get("total_value", {}).get("value"))
+    except RuntimeError as e:
+        out["error"] = str(e)[:200]
+    return out
+
+
+def assigned_accounts() -> list[dict]:
+    """Instagram account(s) this token can manage (to check IG_USER_ID)."""
+    if config.TOKEN_KIND == "instagram":
+        me = _call("GET", "me", fields="user_id,username")
+        return [{"id": me.get("user_id", me.get("id")), "username": me.get("username")}]
+    return _call("GET", "me/assigned_instagram_accounts", fields="id,username").get("data", [])
+
+
+def refresh_token() -> str | None:
+    """Instagram user tokens last 60 days; refreshing (allowed once the token is
+    24 h old) returns a new 60-day token. Facebook system-user tokens need nothing."""
+    if config.TOKEN_KIND != "instagram":
+        return None
+    r = requests.get(f"https://{config.GRAPH_HOST}/refresh_access_token",
+                     params={"grant_type": "ig_refresh_token", "access_token": config.IG_ACCESS_TOKEN},
+                     timeout=60)
+    data = r.json()
+    if r.status_code >= 400 or "access_token" not in data:
+        raise RuntimeError(f"Token refresh failed: {data.get('error', data)}")
+    return data["access_token"]
