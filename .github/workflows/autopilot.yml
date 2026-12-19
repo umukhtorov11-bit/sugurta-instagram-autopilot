@@ -8,10 +8,10 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "weekly, post or accounts"
+        description: "preview (build next post, never publishes), post, weekly or accounts"
         default: "post"
       slot:
-        description: "Optional slot YYYY-MM-DDTHH:MM (post only; empty = next planned post)"
+        description: "Optional slot YYYY-MM-DDTHH:MM (empty = next planned post)"
         default: ""
 
 permissions:

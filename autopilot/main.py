@@ -3,6 +3,7 @@
   python -m autopilot.main weekly   # research + learn from stats + build next 7-day plan
   python -m autopilot.main post     # create, check and publish the post due now
   python -m autopilot.main post --slot 2026-12-22T09:00   # a specific slot (testing)
+  python -m autopilot.main preview  # build the next post without publishing; the live run then posts it as is
   python -m autopilot.main accounts # show the Instagram account(s) the token can use (IG_USER_ID)
   python -m autopilot.main refresh-token  # print a renewed 60-day token (Instagram user tokens only)
 """
@@ -54,15 +55,15 @@ def weekly():
     print(f"Planned {len(plan.items)} posts. Theme: {plan.week_theme}")
 
 
-def _due_item(slot: str | None):
+def _due_item(slot: str | None, previewing: bool = False):
     plan = _load(PLAN, [])
-    # In live mode a slot is done only once it was published; trial (dry-run) drafts never block it,
-    # so every live post is made fresh with the current rules.
     history = _load(HISTORY, [])
-    if config.LIVE:
-        done = {h["slot"] for h in history if h.get("media_id")}
+    published = {h["slot"] for h in history if h.get("media_id")}
+    if previewing or not config.LIVE:
+        # trial/preview: skip slots already published or already made in this mode
+        done = published | {h["slot"] for h in history if h.get("approved") and (h.get("preview") or not previewing)}
     else:
-        done = {h["slot"] for h in history if h.get("approved")}
+        done = published  # live: trial drafts never block a slot
     now = datetime.now(TZ)
     for item in plan:
         key = f"{item['date']}T{item['time']}"
@@ -72,57 +73,83 @@ def _due_item(slot: str | None):
             if key == slot:
                 return key, item
             continue
+        if previewing:
+            continue
         when = datetime.fromisoformat(key).replace(tzinfo=TZ)
         if timedelta(0) <= now - when <= timedelta(hours=3):
             return key, item
-    # A manual run with no slot means "make the next planned post now" (trial runs).
-    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+    # A manual run with no slot means "the next planned post that hasn't gone out yet".
+    if not slot and (previewing or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"):
         pending = sorted((f"{i['date']}T{i['time']}", i) for i in plan
-                         if f"{i['date']}T{i['time']}" not in done)
+                         if f"{i['date']}T{i['time']}" not in done
+                         and datetime.fromisoformat(f"{i['date']}T{i['time']}").replace(tzinfo=TZ) > now - timedelta(hours=3))
         if pending:
-            print(f"Manual run: making the next planned post ({pending[0][0]})")
+            print(f"Manual run: next planned post ({pending[0][0]})")
             return pending[0]
     return None, None
 
 
-def post(slot: str | None):
-    key, item = _due_item(slot)
+def _approved_preview(key: str):
+    """The latest preview of this slot, if one was made and passed the check."""
+    for h in reversed(_load(HISTORY, [])):
+        if h["slot"] == key and h.get("preview"):
+            folder = config.ROOT / "media" / key.replace(":", "-")
+            return h if h.get("approved") and (folder / "caption.txt").exists() else None
+    return None
+
+
+def post(slot: str | None, preview: bool = False):
+    live = config.LIVE and not preview
+    key, item = _due_item(slot, previewing=preview)
     if not item:
         print("Nothing due right now.")
         return
-    briefing = BRIEF.read_text() if BRIEF.exists() else ""
-
-    # 4-5. WRITE  ->  6. AUTO CHECK (one rewrite allowed)
-    feedback, draft, review = None, None, None
-    for _attempt in range(3):  # first draft + up to two rewrites
-        draft = brain.write_post(item, briefing, feedback)
-        review = brain.review_post(draft, briefing)
-        if review.approved:
-            break
-        feedback = (feedback or []) + review.issues  # keep earlier fixes in view
-    record = {"slot": key, "live": config.LIVE, "category": item["category"], "format": item["format"], "topic": item["topic"],
-              "approved": review.approved, "issues": review.issues, "post": draft.model_dump()}
-
-    if not review.approved:
-        print("Skipped: failed the quality check:", review.issues)
-        _append_history(record)
-        return
-
-    # 7. DESIGN VISUALS (images and/or video)
     folder_name = key.replace(":", "-")
     folder = config.ROOT / "media" / folder_name
     fmt = item["format"]
-    if fmt == "reel":
-        media = [make_video(draft.scenes, folder / "reel.mp4", reel=True)]
-    elif fmt == "video_carousel":
-        media = [make_video(draft.scenes[:1], folder / "slide_1.mp4", reel=False)]
-        media += render_news_slides(draft, folder)
+
+    # A slot that was previewed goes out exactly as previewed.
+    prev = _approved_preview(key) if live else None
+    if prev:
+        print(f"Publishing the approved preview of {key}")
+        draft = Post(**prev["post"])
+        media = sorted(p for p in folder.iterdir() if p.suffix in (".jpg", ".mp4"))
+        caption = (folder / "caption.txt").read_text()
+        record = {k: prev[k] for k in ("slot", "category", "format", "topic", "post")}
+        record.update(live=True, approved=True, issues=[], from_preview=True)
     else:
-        media = render_post(draft, folder)
-    caption = draft.caption.strip() + "\n\n" + " ".join(draft.hashtags)
+        briefing = BRIEF.read_text() if BRIEF.exists() else ""
+        # 4-5. WRITE  ->  6. AUTO CHECK (up to two rewrites)
+        feedback, draft, review = None, None, None
+        for _attempt in range(3):
+            draft = brain.write_post(item, briefing, feedback)
+            review = brain.review_post(draft, briefing)
+            if review.approved:
+                break
+            feedback = (feedback or []) + review.issues  # keep earlier fixes in view
+        record = {"slot": key, "live": live, "preview": preview, "category": item["category"],
+                  "format": fmt, "topic": item["topic"], "approved": review.approved,
+                  "issues": review.issues, "post": draft.model_dump()}
+        if not review.approved:
+            print("Skipped: failed the quality check:", review.issues)
+            _append_history(record)
+            return
+        # 7. DESIGN VISUALS (images and/or video)
+        if folder.exists():
+            for old in folder.iterdir():
+                old.unlink()
+        if fmt == "reel":
+            media = [make_video(draft.scenes, folder / "reel.mp4", reel=True)]
+        elif fmt == "video_carousel":
+            media = [make_video(draft.scenes[:1], folder / "slide_1.mp4", reel=False)]
+            media += render_news_slides(draft, folder)
+        else:
+            media = render_post(draft, folder)
+        caption = draft.caption.strip() + "\n\n" + " ".join(draft.hashtags)
+        (folder / "caption.txt").write_text(caption)
 
     # SCHEDULE & POST
-    if config.LIVE:
+    if live:
         base = _push_media(folder_name)
         urls = [f"{base}/{folder_name}/{p.name}" for p in media]
         if fmt == "reel":
@@ -131,8 +158,8 @@ def post(slot: str | None):
             record["media_id"] = instagram.publish(urls, caption)
         print("Published:", record["media_id"])
     else:
-        print(f"DRY RUN - would publish {[p.name for p in media]} from media/{folder_name}")
-        (folder / "caption.txt").write_text(caption)
+        label = "PREVIEW" if preview else "DRY RUN"
+        print(f"{label} - made {[p.name for p in media]} in media/{folder_name}; nothing was published")
     _append_history(record)
 
 
@@ -142,8 +169,9 @@ def _push_media(folder_name: str):
     import time
     run = lambda *c: subprocess.run(c, cwd=config.ROOT, check=True)
     run("git", "add", f"media/{folder_name}")
-    run("git", "commit", "-m", f"media: {folder_name}")
-    run("git", "push")
+    if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=config.ROOT).returncode:
+        run("git", "commit", "-m", f"media: {folder_name}")
+        run("git", "push")
     if config.PUBLIC_MEDIA_BASE:
         time.sleep(10)
         return config.PUBLIC_MEDIA_BASE.rstrip("/")
@@ -167,7 +195,7 @@ def _append_history(record):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=["weekly", "post", "accounts", "refresh-token"])
+    ap.add_argument("command", choices=["weekly", "post", "preview", "accounts", "refresh-token"])
     ap.add_argument("--slot", help="YYYY-MM-DDTHH:MM to force a specific plan slot")
     a = ap.parse_args()
     if a.command == "accounts":
@@ -179,6 +207,8 @@ def main():
             print(new)
     elif a.command == "weekly":
         weekly()
+    elif a.command == "preview":
+        post(a.slot, preview=True)
     else:
         post(a.slot)
 
