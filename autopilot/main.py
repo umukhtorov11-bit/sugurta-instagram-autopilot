@@ -61,7 +61,8 @@ def _due_item(slot: str | None, previewing: bool = False):
     published = {h["slot"] for h in history if h.get("media_id")}
     if previewing or not config.LIVE:
         # trial/preview: skip slots already published or already made in this mode
-        done = published | {h["slot"] for h in history if h.get("approved") and (h.get("preview") or not previewing)}
+        # preview: only published slots are off-limits, so running preview again rebuilds the next post
+        done = published if previewing else published | {h["slot"] for h in history if h.get("approved")}
     else:
         done = published  # live: trial drafts never block a slot
     now = datetime.now(TZ)
