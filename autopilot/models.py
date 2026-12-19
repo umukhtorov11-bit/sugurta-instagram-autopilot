@@ -26,7 +26,7 @@ class Slide(BaseModel):
 
 
 class Scene(BaseModel):
-    footage_query: str = Field(description="2-4 English words to search free stock video, e.g. 'car traffic city night'. Concrete, visual, no brands or people's names")
+    footage_query: str = Field(description="2-4 English words to search free stock video, e.g. 'car traffic city night'. Concrete and visual, matching the scene's meaning. Avoid queries that bring up foreign money (dollar bills), flags or famous foreign cities; prefer neutral close-ups (hands, documents, phone, car, hospital, family). No brands or people's names")
     text: str = Field(description="On-screen headline, max ~90 characters. Wrap 1-3 key words in *asterisks* to highlight them in gold")
     seconds: int = Field(description="3-8 seconds")
 
