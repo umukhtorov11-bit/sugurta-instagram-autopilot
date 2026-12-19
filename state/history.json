@@ -323,5 +323,63 @@
         "https://tafs.uz/en/2026/12/01/uzbekistan-proposes-extending-mandatory-social-insurance-to-individual-entrepreneurs-and-self-employed-persons"
       ]
     }
+  },
+  {
+    "slot": "2026-12-20T09:00",
+    "live": false,
+    "preview": true,
+    "category": "regulation",
+    "format": "reel",
+    "topic": "Ishsizlikdan sug‘urta: 2029-yilda sinov, 2031-yilda butun respublikada (loyiha)",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "regulation",
+      "topic": "Ishsizlikdan sug'urta: 2029-yilda sinov, 2031-yilda butun respublikada (loyiha)",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "empty office chair desk",
+          "text": "Ishini yo'qotganlarga *sug'urta to'lovi*: yangi loyiha e'lon qilindi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calendar pages turning",
+          "text": "2029-yilda *sinov*, 2031-yilda *butun respublikada* joriy etish taklif qilinmoqda",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator documents hands",
+          "text": "To'lov *sug'urta staji* va *oldingi maosh*ga qarab hisoblanadi",
+          "seconds": 6
+        },
+        {
+          "footage_query": "office building city",
+          "text": "Ijtimoiy sug'urta qamrovi 2033-yilgacha 61% dan *75%* gacha oshishi rejalashtirilgan",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands writing notebook",
+          "text": "Bu hali *loyiha*: muhokama *25-dekabrgacha*. Saqlang va obuna bo'ling!",
+          "seconds": 6
+        }
+      ],
+      "caption": "Ishsizlikdan sug'urta O'zbekistonda paydo bo'lishi mumkin. Lekin bu hali LOYIHA.\n\nPrezident farmoni loyihasi — 2027–2033-yillarga mo'ljallangan ijtimoiy himoya strategiyasi doirasida ishsizlikdan sug'urtani joriy etish taklif qilinmoqda.\n\n📅 Loyihaga ko'ra: 2029-yilda sinov tariqasida, 2031-yildan butun respublikada.\n\n💰 To'lov miqdori insonning sug'urta staji va oldingi maoshiga qarab hisoblanadi.\n\n📈 Davlat ijtimoiy sug'urtasi qamrovini 2033-yilgacha iqtisodiy faol aholining 61% idan 75% iga yetkazish rejalashtirilgan. Bolani parvarishlash va boquvchisini yo'qotish bilan bog'liq xatarlar ham qamrovga kiritilishi ko'zda tutilgan.\n\n⚠️ Muhim: hujjat hali qabul qilinmagan. Muhokama 25-dekabrgacha davom etadi, sanalar va shartlar o'zgarishi mumkin.\n\nNega bu siz uchun muhim? Rasmiy ishlash va sug'urta stajingiz kelajakdagi to'lovlarga bevosita ta'sir qilishi mumkin.\n\nSizningcha, ishsizlikdan sug'urta kerakmi? Fikringizni yozing va postni saqlab qo'ying 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#ishsizlik",
+        "#ijtimoiysugurta",
+        "#loyiha",
+        "#страхование",
+        "#безработица",
+        "#социальноестрахование",
+        "#узбекистан"
+      ],
+      "sources": [
+        "https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031",
+        "https://www.uzdaily.uz/en/uzbekistan-proposes-introducing-unemployment-insurance/"
+      ]
+    }
   }
 ]
