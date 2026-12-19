@@ -116,5 +116,112 @@
         "https://www.uzdaily.uz/en/uzbekistan-proposes-introducing-unemployment-insurance/"
       ]
     }
+  },
+  {
+    "slot": "2026-12-20T19:00",
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Ijtimoiy sug‘urta nima va u sizga nima beradi?",
+    "approved": false,
+    "issues": [
+      "Three hashtags are in Russian Cyrillic ('социальноестрахование', 'страхование', 'Узбекистан'). The rules require all post text in Uzbek Latin script, so replace them with Latin Uzbek tags (e.g. 'ozbekiston', 'ijtimoiyhimoya') or remove them.",
+      "Slide 6 list is logically inconsistent. The lead-in says 'Majburiy ijtimoiy sug‘urtani kengaytirish taklif qilinmoqda:', but the last bullet ('Mehnat muhojirlari uchun ixtiyoriy qoladi') is an exception, not a group being added. Move the exception into the body (e.g. 'Mehnat muhojirlari uchun esa ixtiyoriy qoladi.') and keep only the three covered groups as bullets.",
+      "Slide 6 title says the draft is 'YaTT va o‘zini o‘zi band qilganlar uchun', but the list also covers foreigners working in Uzbekistan. Use a neutral title such as 'Majburiy sug‘urta kimlarga kengayishi mumkin (loyiha)'.",
+      "The topic/cover promises to explain what social insurance is and why staj matters, but the slides are almost entirely news about the drafts. Add one short neutral slide explaining what sug‘urta staji is, without numbers or legal claims beyond the sources, or change the topic and cover to match the news framing.",
+      "Slide 5 (2027 childcare benefit) says 'Rejaga ko‘ra' but, unlike the other slides, does not say it is not yet final. For consistency and to avoid implying a guaranteed payment, add that it is still a plan or draft."
+    ],
+    "post": {
+      "category": "literacy",
+      "topic": "Ijtimoiy sug‘urta nima va u sizga nima beradi?",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield-check",
+          "title": "Ijtimoiy sug‘urta: staj nega muhim?",
+          "body": "Yangi loyihada ishsizlik to‘lovi sug‘urta staji va oldingi maoshga bog‘lanmoqda. Qisqacha tushuntiramiz.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "Ishsizlik sug‘urtasi hozircha faqat loyiha",
+          "body": "Prezident farmoni loyihasiga ko‘ra, ishsizlik sug‘urtasi 2029-yilda sinov tariqasida, 2031-yildan butun respublikada joriy etilishi taklif qilinmoqda. Muhokama 25-dekabrgacha davom etadi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "calculator",
+          "title": "To‘lov staj va oldingi maoshga bog‘liq",
+          "body": "Loyihaga ko‘ra, ishsizlik sug‘urtasi to‘lovi insonning sug‘urta staji va oldingi maoshi asosida belgilanadi. Ya’ni bu tizimda staj to‘lov hajmiga bevosita ta’sir qiladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "stat",
+          "icon": "users",
+          "title": "Qamrov kengaytirilishi rejalashtirilgan",
+          "body": "Loyihaga ko‘ra, davlat ijtimoiy sug‘urtasi qamrovi 2033-yilgacha iqtisodiy faol aholining 61 foizidan 75 foizigacha oshiriladi.",
+          "stat_value": "75%",
+          "stat_label": "2033-yilgacha qamrov",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "baby",
+          "title": "2027-yildan: bola parvarishi uchun nafaqa",
+          "body": "Rejaga ko‘ra, 2027-yildan ijtimoiy sug‘urta bilan qamrab olingan ishlayotgan onalarga bola bir yoshga to‘lgunga qadar parvarish nafaqasi to‘lanadi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "list",
+          "icon": "briefcase",
+          "title": "YaTT va o‘zini o‘zi band qilganlar uchun loyiha",
+          "body": "Majburiy ijtimoiy sug‘urtani kengaytirish taklif qilinmoqda:",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": [
+            "Yakka tartibdagi tadbirkorlar",
+            "O‘zini o‘zi band qilganlar",
+            "O‘zbekistonda ishlayotgan chet elliklar",
+            "Mehnat muhojirlari uchun ixtiyoriy qoladi"
+          ]
+        },
+        {
+          "kind": "cta",
+          "icon": "circle-check",
+          "title": "Saqlab qo‘ying va yaqinlaringizga ulashing",
+          "body": "Hujjatlar hali loyiha bosqichida. Yakuniy qarorlarni rasmiy manbalar va lex.uz orqali kuzatib boring.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Loyihaga ko‘ra, ishsizlik sug‘urtasi to‘lovi stajingizga bog‘liq bo‘ladi.\n\nPrezident farmoni loyihasida ishsizlik sug‘urtasini 2029-yilda sinovdan o‘tkazish, 2031-yildan esa butun respublikada joriy etish taklif qilinmoqda. Bu hali loyiha, muhokama 25-dekabrgacha davom etadi.\n\nLoyihaga ko‘ra, to‘lov sug‘urta staji va oldingi maosh asosida hisoblanadi.\n\nYana rejalar:\n— ijtimoiy sug‘urta qamrovini 2033-yilgacha iqtisodiy faol aholining 61 foizidan 75 foizigacha oshirish;\n— 2027-yildan sug‘urta qilingan ishlayotgan onalarga bola bir yoshga to‘lguncha parvarish nafaqasi;\n— majburiy ijtimoiy sug‘urtani YaTT, o‘zini o‘zi band qilganlar va chet ellik ishchilarga kengaytirish (mehnat muhojirlari uchun ixtiyoriy).\n\nYakuniy qarorlarni rasmiy manbalardan kuzatib boring.\n\nSiz o‘z sug‘urta stajingizni tekshirib ko‘rganmisiz? Postni saqlab qo‘ying va ulashing!",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "ijtimoiysugurta",
+        "sugurtastaji",
+        "ishsizliksugurtasi",
+        "moliyaviysavodxonlik",
+        "социальноестрахование",
+        "страхование",
+        "Узбекистан"
+      ],
+      "sources": [
+        "https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031",
+        "https://www.uzdaily.uz/en/uzbekistan-proposes-introducing-unemployment-insurance/",
+        "https://www.gazeta.uz/oz/2026/12/14/benefits-for-children/",
+        "https://tafs.uz/en/2026/12/01/uzbekistan-proposes-extending-mandatory-social-insurance-to-individual-entrepreneurs-and-self-employed-persons"
+      ]
+    }
   }
 ]
