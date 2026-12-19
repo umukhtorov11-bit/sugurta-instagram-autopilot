@@ -381,5 +381,108 @@
         "https://www.uzdaily.uz/en/uzbekistan-proposes-introducing-unemployment-insurance/"
       ]
     }
+  },
+  {
+    "slot": "2026-12-20T19:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Ijtimoiy sug‘urta nima va u sizga nima beradi?",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Ijtimoiy sug‘urta nima va u sizga nima beradi?",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield",
+          "title": "Sug‘urta staji nima va u nega muhim?",
+          "body": "Ijtimoiy sug‘urta haqida oddiy tilda, bir slaydda bir g‘oya",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "users",
+          "title": "Ijtimoiy sug‘urta nima?",
+          "body": "Bu davlat tizimi. Rasmiy ishlaganingizda badallar to‘lanadi. Hayotda ma’lum xavf yuz berganda shu tizim orqali to‘lov va nafaqa olasiz.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "calendar",
+          "title": "Sug‘urta staji nima?",
+          "body": "Bu siz uchun ijtimoiy sug‘urta badallari to‘langan davrlarning umumiy muddati. Rasmiy ishlagan har bir oy stajingizga qo‘shiladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "trending-up",
+          "title": "Staj nega muhim?",
+          "body": "Kelajakdagi nafaqa va to‘lovlarni olish huquqi va ularning miqdori ko‘pincha stajga bog‘liq. Staj qancha uzoq va uzluksiz bo‘lsa, himoya shuncha mustahkam.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "Loyiha: ishsizlik sug‘urtasi ham stajga bog‘liq",
+          "body": "Farmon loyihasiga ko‘ra, ishsizlik to‘lovi sug‘urta staji va oldingi ish haqiga qarab hisoblanadi. Sinov 2029-yilda, butun respublikada 2031-yildan. Hali loyiha.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "list",
+          "icon": "circle-check",
+          "title": "Stajingizni qanday asrash mumkin?",
+          "body": "",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": [
+            "Rasmiy, shartnoma asosida ishlang",
+            "Ish haqingiz rasmiy ko‘rsatilganini tekshiring",
+            "Ish joyi hujjatlarini saqlab qo‘ying",
+            "O‘zini o‘zi band qilganlar: yangi qoidalarni kuzating"
+          ]
+        },
+        {
+          "kind": "cta",
+          "icon": "handshake",
+          "title": "Saqlab qo‘ying va yaqinlaringizga ulashing",
+          "body": "Sug‘urta va moliyaviy savodxonlik haqida ko‘proq — @sugurtaolami sahifasida.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Ishlayapsiz, lekin sug‘urta stajingiz to‘planyaptimi? 🤔\n\nIjtimoiy sug‘urta — bu kelajakdagi himoyangiz. Rasmiy ishlaganingizda badallar to‘lanadi va shu davrlar sug‘urta stajingizni tashkil qiladi.\n\nNega bu muhim? Nafaqa va to‘lovlarni olish huquqi hamda ularning miqdori ko‘pincha aynan stajga bog‘liq.\n\nYangilik: ijtimoiy himoya strategiyasi (2027–2033) bo‘yicha farmon loyihasida ishsizlik sug‘urtasi taklif qilingan. Loyihaga ko‘ra, to‘lov sug‘urta staji va oldingi ish haqiga qarab belgilanadi: 2029-yilda sinov, 2031-yilda butun respublikada. Loyihada o‘zini o‘zi band qilganlar va yakka tartibdagi tadbirkorlarni ham majburiy ijtimoiy sug‘urtaga qamrab olish taklif etilgan. Bular hali loyiha va muhokama bosqichida.\n\nXulosa: rasmiy ishlash — bugungi maosh emas, ertangi himoya ham.\n\nSiz stajingizni oxirgi marta qachon tekshirgansiz? Izohlarda yozing va postni saqlab qo‘ying 📌",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "ijtimoiysugurta",
+        "sugurtastaji",
+        "nafaqa",
+        "moliyaviysavodxonlik",
+        "страхование",
+        "социальноестрахование",
+        "финграмотность",
+        "Узбекистан"
+      ],
+      "sources": [
+        "https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031",
+        "https://www.uzdaily.uz/en/uzbekistan-proposes-introducing-unemployment-insurance/",
+        "https://tafs.uz/en/2026/12/01/uzbekistan-proposes-extending-mandatory-social-insurance-to-individual-entrepreneurs-and-self-employed-persons"
+      ]
+    }
   }
 ]
