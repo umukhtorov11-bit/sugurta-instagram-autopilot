@@ -94,7 +94,7 @@ def post(slot: str | None):
         review = brain.review_post(draft, briefing)
         if review.approved:
             break
-        feedback = review.issues
+        feedback = (feedback or []) + review.issues  # keep earlier fixes in view
     record = {"slot": key, "category": item["category"], "format": item["format"], "topic": item["topic"],
               "approved": review.approved, "issues": review.issues, "post": draft.model_dump()}
 

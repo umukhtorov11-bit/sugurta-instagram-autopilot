@@ -120,9 +120,12 @@ def review_post(post: Post, briefing: str) -> Review:
     prompt = f"""You are the fact-checker and editor. Approve only if ALL hold:
 1. Every number, date, law and company fact is supported by the briefing or the cited sources.
 2. Language is natural {config.LANGUAGE}, no spelling errors, no mixed scripts mid-word.
+   Exception: a few Russian (Cyrillic) hashtags are intended for reach and are fine.
 3. Nothing is misleading, defamatory, a guarantee of payouts, or advertising one insurer.
 4. Slide texts fit the limits (title <= 60 chars, body <= 220) and read well on a phone.
 5. Useful to an ordinary person in Uzbekistan.
+Set approved=false only for blocking problems (rules 1-4, or a post that would embarrass the channel).
+Small style suggestions are not a reason to reject: approve and leave issues empty.
 Post: {post.model_dump_json()}
 
 Briefing:
