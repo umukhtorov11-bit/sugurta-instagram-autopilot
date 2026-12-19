@@ -56,8 +56,13 @@ def weekly():
 
 def _due_item(slot: str | None):
     plan = _load(PLAN, [])
-    # a slot counts as done only once a post passed the check; rejected drafts can be retried
-    done = {h["slot"] for h in _load(HISTORY, []) if h.get("approved")}
+    # In live mode a slot is done only once it was published; trial (dry-run) drafts never block it,
+    # so every live post is made fresh with the current rules.
+    history = _load(HISTORY, [])
+    if config.LIVE:
+        done = {h["slot"] for h in history if h.get("media_id")}
+    else:
+        done = {h["slot"] for h in history if h.get("approved")}
     now = datetime.now(TZ)
     for item in plan:
         key = f"{item['date']}T{item['time']}"
@@ -95,7 +100,7 @@ def post(slot: str | None):
         if review.approved:
             break
         feedback = (feedback or []) + review.issues  # keep earlier fixes in view
-    record = {"slot": key, "category": item["category"], "format": item["format"], "topic": item["topic"],
+    record = {"slot": key, "live": config.LIVE, "category": item["category"], "format": item["format"], "topic": item["topic"],
               "approved": review.approved, "issues": review.issues, "post": draft.model_dump()}
 
     if not review.approved:

@@ -181,7 +181,8 @@ def render_scene(scene: Scene, w: int, h: int, work: Path, i: int, arrows: bool)
         f"eq=brightness=-0.04:saturation=0.9[bg];"
         f"[bg][1:v]overlay=0:0,fade=t=in:st=0:d=0.25,format=yuv420p[v]",
         "-map", "[v]", "-t", str(seconds), "-an",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", str(FPS), str(out))
+        "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "4M", "-bufsize", "8M",
+        "-r", str(FPS), str(out))
     return out
 
 
