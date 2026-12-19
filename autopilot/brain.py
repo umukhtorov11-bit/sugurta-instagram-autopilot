@@ -50,7 +50,7 @@ and practical consumer topics people are searching for.
 Return a briefing: a numbered list of items, each with a one-line summary, key numbers, the date,
 and the source URL. Then 5 evergreen financial-literacy ideas suited to this audience."""
     messages = [{"role": "user", "content": prompt}]
-    tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": 15}]
+    tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": 30}]
     for _ in range(5):  # continue if the server pauses a long search turn
         # streaming: long web-research turns can run past the SDK's non-streaming limit
         with client.beta.messages.stream(
