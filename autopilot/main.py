@@ -69,6 +69,13 @@ def _due_item(slot: str | None):
         when = datetime.fromisoformat(key).replace(tzinfo=TZ)
         if timedelta(0) <= now - when <= timedelta(hours=3):
             return key, item
+    # A manual run with no slot means "make the next planned post now" (trial runs).
+    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+        pending = sorted((f"{i['date']}T{i['time']}", i) for i in plan
+                         if f"{i['date']}T{i['time']}" not in done)
+        if pending:
+            print(f"Manual run: making the next planned post ({pending[0][0]})")
+            return pending[0]
     return None, None
 
 

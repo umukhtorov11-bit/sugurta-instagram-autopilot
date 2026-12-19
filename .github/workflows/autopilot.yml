@@ -11,7 +11,7 @@ on:
         description: "weekly, post or accounts"
         default: "post"
       slot:
-        description: "Optional slot YYYY-MM-DDTHH:MM (post only)"
+        description: "Optional slot YYYY-MM-DDTHH:MM (post only; empty = next planned post)"
         default: ""
 
 permissions:
