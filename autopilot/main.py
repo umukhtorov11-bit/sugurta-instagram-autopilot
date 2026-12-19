@@ -56,7 +56,8 @@ def weekly():
 
 def _due_item(slot: str | None):
     plan = _load(PLAN, [])
-    done = {h["slot"] for h in _load(HISTORY, [])}
+    # a slot counts as done only once a post passed the check; rejected drafts can be retried
+    done = {h["slot"] for h in _load(HISTORY, []) if h.get("approved")}
     now = datetime.now(TZ)
     for item in plan:
         key = f"{item['date']}T{item['time']}"
@@ -88,7 +89,7 @@ def post(slot: str | None):
 
     # 4-5. WRITE  ->  6. AUTO CHECK (one rewrite allowed)
     feedback, draft, review = None, None, None
-    for _attempt in range(2):
+    for _attempt in range(3):  # first draft + up to two rewrites
         draft = brain.write_post(item, briefing, feedback)
         review = brain.review_post(draft, briefing)
         if review.approved:
