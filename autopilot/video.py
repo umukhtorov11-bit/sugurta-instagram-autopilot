@@ -1,4 +1,4 @@
-"""Video maker: free stock footage (Pexels) + branded text overlays + music -> MP4.
+"""Video maker: free stock footage (Pixabay, optional Pexels) + branded text overlays + music -> MP4.
 
 Reel:            1080x1920, several captioned scenes, 15-30 s.
 Video carousel:  1080x1350 opening clip with the headline (news style), then image slides.
@@ -16,6 +16,7 @@ from . import config
 from .models import Scene
 from .render import ICONS, ICON_FONT, video_overlay
 
+PIXABAY_KEY = os.getenv("PIXABAY_API_KEY", "")
 PEXELS_KEY = os.getenv("PEXELS_API_KEY", "")
 USED = config.STATE / "used_footage.json"
 MUSIC_DIR = config.ASSETS / "music"
@@ -27,33 +28,90 @@ def _ff(*args):
 
 
 # --- Footage ---------------------------------------------------------------
-def find_footage(query: str, portrait: bool, dest: Path) -> Path | None:
-    """Download a free-to-use Pexels clip for the query. None if nothing suitable."""
+def _used() -> set:
+    return set(json.loads(USED.read_text())) if USED.exists() else set()
+
+
+def _mark_used(key: str):
+    used = _used()
+    used.add(key)
+    USED.parent.mkdir(parents=True, exist_ok=True)
+    USED.write_text(json.dumps(sorted(used)))
+
+
+def _download(url: str, dest: Path) -> Path:
+    with requests.get(url, stream=True, timeout=180) as resp:
+        resp.raise_for_status()
+        with open(dest, "wb") as fh:
+            for chunk in resp.iter_content(1 << 20):
+                fh.write(chunk)
+    return dest
+
+
+def _pixabay(query: str, portrait: bool, dest: Path) -> Path | None:
+    """Pixabay videos (Pixabay Content License: free to use, no attribution)."""
+    if not PIXABAY_KEY:
+        return None
+    r = requests.get("https://pixabay.com/api/videos/", timeout=30,
+                     params={"key": PIXABAY_KEY, "q": query[:100], "per_page": 30,
+                             "safesearch": "true", "video_type": "film"})
+    if r.status_code != 200:
+        return None
+    used = _used()
+    candidates = []
+    for hit in r.json().get("hits", []):
+        key = f"pixabay:{hit['id']}"
+        if key in used or hit.get("duration", 0) < 4:
+            continue
+        sizes = [v for v in (hit.get("videos") or {}).values() if v.get("url") and v.get("height")]
+        if not sizes:
+            continue
+        vertical = any(v["height"] > v["width"] for v in sizes)
+        # vertical clips first for Reels; prefer ~1080p files (4K is slow to download)
+        good = [v for v in sizes if 1000 <= min(v["height"], v["width"]) <= 1440] or sizes
+        best = max(good, key=lambda v: v["height"])
+        candidates.append(((vertical == portrait), best["height"], key, best["url"]))
+    if not candidates:
+        return None
+    _, _, key, url = max(candidates, key=lambda c: (c[0], c[1]))
+    _download(url, dest)
+    _mark_used(key)
+    return dest
+
+
+def _pexels(query: str, portrait: bool, dest: Path) -> Path | None:
+    """Optional second source (Pexels License, free to use)."""
     if not PEXELS_KEY:
         return None
-    used = set(json.loads(USED.read_text())) if USED.exists() else set()
     r = requests.get("https://api.pexels.com/videos/search", timeout=30,
                      headers={"Authorization": PEXELS_KEY},
                      params={"query": query, "orientation": "portrait" if portrait else "landscape",
                              "per_page": 20, "size": "medium"})
     if r.status_code != 200:
         return None
+    used = _used()
     for v in r.json().get("videos", []):
-        if v["id"] in used or v.get("duration", 0) < 4:
+        key = f"pexels:{v['id']}"
+        if key in used or v.get("duration", 0) < 4:
             continue
         files = [f for f in v["video_files"] if f.get("file_type") == "video/mp4" and (f.get("height") or 0) >= 1000]
         if not files:
             continue
-        best = min(files, key=lambda f: f["height"])
-        with requests.get(best["link"], stream=True, timeout=120) as resp:
-            resp.raise_for_status()
-            with open(dest, "wb") as fh:
-                for chunk in resp.iter_content(1 << 20):
-                    fh.write(chunk)
-        used.add(v["id"])
-        USED.parent.mkdir(parents=True, exist_ok=True)
-        USED.write_text(json.dumps(sorted(used)))
+        _download(min(files, key=lambda f: f["height"])["link"], dest)
+        _mark_used(key)
         return dest
+    return None
+
+
+def find_footage(query: str, portrait: bool, dest: Path) -> Path | None:
+    """Free-to-use stock clip: Pixabay first, Pexels if configured, else None."""
+    for source in (_pixabay, _pexels):
+        try:
+            clip = source(query, portrait, dest)
+        except requests.RequestException:
+            clip = None
+        if clip:
+            return clip
     return None
 
 

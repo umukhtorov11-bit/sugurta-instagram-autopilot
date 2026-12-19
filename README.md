@@ -15,13 +15,14 @@ Fully automatic Instagram posting for **@sugurtaolami**. Nobody touches it after
 
 ## Post formats
 - **Reel** (3–4 a week): 15–30 s vertical video. Claude writes 3–6 scenes; each scene gets a free
-  stock clip from Pexels, a dark gradient, and a headline with key words in gold.
+  stock clip from Pixabay, a dark gradient, and a headline with key words in gold.
 - **Video carousel** (about 1 a day, news): opening clip with the headline, like a news channel,
   then 2–4 plain navy text slides with the details and the source.
 - **Icon carousel** (literacy explainers) and **single image** (one striking number).
 
-Footage comes only from Pexels (free to use, no attribution needed); clips from other accounts,
-films or TV are never used. If Pexels has nothing suitable, an animated brand background is used.
+Footage comes only from free stock libraries: Pixabay (main source) and, optionally, Pexels. Both
+licenses allow reuse without attribution. Clips from other accounts, films or TV are never used.
+If nothing suitable is found, an animated brand background is used.
 Music: put licensed-for-reuse .mp3 files in `assets/music/` (see the note there); otherwise silent.
 
 ## Runs on
@@ -44,11 +45,12 @@ Everything the bot decides is saved in `state/` and every image in `media/`, so 
      if the `GH_PAT` secret below is set.
    - **`EAA...`** (system-user token from a Unified login configuration): never expires, nothing to renew.
 3. **Claude API key** from console.anthropic.com (this is what writes the posts).
-   **Pexels API key** (free) from pexels.com/api (this is where the video clips come from).
+   **Pixabay API key** (free): sign up at pixabay.com, then the key is shown at pixabay.com/api/docs
+   (this is where the video clips come from). A Pexels key is optional as a second source.
 4. **GitHub**: put this folder in a **public** repository (Instagram must be able to download the media,
    which is served through jsDelivr from the repo;
    no secrets are in the code). Then in *Settings → Secrets and variables → Actions* add:
-   - Secrets: `ANTHROPIC_API_KEY`, `PEXELS_API_KEY`, `IG_ACCESS_TOKEN`
+   - Secrets: `ANTHROPIC_API_KEY`, `PIXABAY_API_KEY`, `IG_ACCESS_TOKEN` (optional: `PEXELS_API_KEY`)
    - Secret `GH_PAT` (needed for `IGAA...` tokens): a GitHub fine-grained personal access token for this repo
      with permission *Secrets: Read and write*. The bot uses it only to save its renewed Instagram token.
    - To check the token: run the workflow with command `accounts`; the log should show `@sugurtaolami`.
