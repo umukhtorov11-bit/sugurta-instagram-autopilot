@@ -767,5 +767,62 @@
         "https://www.gazeta.uz/"
       ]
     }
+  },
+  {
+    "slot": "2026-12-21T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "2 500 so'mlik kolbasa va 'arzon' sug'urta",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "2 500 so'mlik kolbasa va 'arzon' sug'urta",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "beef sausage grill",
+          "text": "2 500 so'mlik *kolbasa* va *arzon* sug'urta: ikkalasida ham ichida nima borligini o'qing!",
+          "seconds": 5
+        },
+        {
+          "footage_query": "magnifying glass document",
+          "text": "1. Polis nimani *qoplaydi* va nima *istisno*? Ro'yxatni oxirigacha o'qing",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator hands desk",
+          "text": "2. To'lov *limiti* va *franshiza*: zararning qancha qismini o'zingiz to'laysiz?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands reading contract",
+          "text": "3. Sug'urtachining *litsenziyasi* bormi va to'lov *qanday* amalga oshiriladi?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "supermarket shelf price tags",
+          "text": "Arzon yaxshi, lekin avval *tarkibini* o'qing. *Saqlab* qo'ying va obuna bo'ling!",
+          "seconds": 5
+        }
+      ],
+      "caption": "Juda arzonmi? Demak, avval ichida nima borligini o'qing 🧐\n\nToshkentda 2 500 so'mlik kolbasa haqidagi videolar katta muhokamaga sabab bo'ldi: hamma \"ichida nima bor?\" deb so'rayapti. Sug'urta polisiga ham xuddi shu savolni bering!\n\nEng arzon polisni olishdan oldin 3 narsani tekshiring:\n\n1️⃣ Nimani qoplaydi va nima istisno qilingan. Istisnolar ro'yxati ko'pincha eng muhim qism.\n\n2️⃣ To'lov limiti va franshiza. Limit qancha, zararning qaysi qismini o'zingiz to'laysiz?\n\n3️⃣ Sug'urtachining litsenziyasi va to'lov tartibi. Hodisa yuz bersa, qanday hujjatlar kerak va to'lov qancha muddatda amalga oshiriladi?\n\nArzon narx o'zi yomon emas. Faqat nima sotib olayotganingizni bilib oling.\n\nSiz polisni olishdan oldin shartlarini o'qiysizmi? Izohda yozing va bu videoni saqlab qo'ying 📌",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#sugurtapolisi",
+        "#franshiza",
+        "#ozbekiston",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#страховойполис"
+      ],
+      "sources": [
+        "https://zamin.uz/"
+      ]
+    }
   }
 ]
