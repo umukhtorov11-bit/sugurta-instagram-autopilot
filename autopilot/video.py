@@ -14,7 +14,7 @@ import requests
 
 from . import brain, config
 from .models import Scene
-from .render import ICONS, ICON_FONT, video_overlay
+from .render import ICONS, ICON_FONT, reel_cover, video_overlay
 
 PIXABAY_KEY = os.getenv("PIXABAY_API_KEY", "")
 PEXELS_KEY = os.getenv("PEXELS_API_KEY", "")
@@ -175,11 +175,16 @@ def render_scene(scene: Scene, w: int, h: int, work: Path, i: int, arrows: bool)
     overlay = work / f"ov_{i}.png"
     video_overlay(scene.text, w, h, show_arrows=arrows).save(overlay)
     out = work / f"scene_{i}.mp4"
+    # no fade on the first scene: its first frame is what Instagram shows before the cover loads
+    fade = "" if i == 0 else ",fade=t=in:st=0:d=0.25"
+    if i == 0:  # clean background still (no text) for the cover image
+        _ff("-ss", "1", "-i", str(clip), "-frames:v", "1", "-vf",
+            f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}", str(work / "cover_bg.jpg"))
     _ff("-stream_loop", "-1", "-i", str(clip), "-loop", "1", "-i", str(overlay),
         "-filter_complex",
         f"[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps={FPS},"
         f"eq=brightness=-0.04:saturation=0.9[bg];"
-        f"[bg][1:v]overlay=0:0,fade=t=in:st=0:d=0.25,format=yuv420p[v]",
+        f"[bg][1:v]overlay=0:0{fade},format=yuv420p[v]",
         "-map", "[v]", "-t", str(seconds), "-an",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "4M", "-bufsize", "8M",
         "-r", str(FPS), str(out))
@@ -213,4 +218,8 @@ def make_video(scenes: list[Scene], out: Path, reel: bool) -> Path:
         joined = work / "joined.mp4"
         _ff("-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(joined))
         _add_audio(joined, out)
+        bg = work / "cover_bg.jpg"
+        if reel and bg.exists():
+            from PIL import Image
+            reel_cover(Image.open(bg), scenes[0].text).save(out.parent / "cover.jpg", "JPEG", quality=92)
     return out

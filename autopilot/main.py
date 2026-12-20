@@ -114,7 +114,8 @@ def post(slot: str | None, preview: bool = False):
     if prev:
         print(f"Publishing the approved preview of {key}")
         draft = Post(**prev["post"])
-        media = sorted(p for p in folder.iterdir() if p.suffix in (".jpg", ".mp4"))
+        media = sorted(p for p in folder.iterdir()
+                       if p.suffix in (".jpg", ".mp4") and not p.name.startswith("cover"))
         caption = (folder / "caption.txt").read_text()
         record = {k: prev[k] for k in ("slot", "category", "format", "topic", "post")}
         record.update(live=True, approved=True, issues=[], from_preview=True)
@@ -154,7 +155,9 @@ def post(slot: str | None, preview: bool = False):
         base = _push_media(folder_name)
         urls = [f"{base}/{folder_name}/{p.name}" for p in media]
         if fmt == "reel":
-            record["media_id"] = instagram.publish_reel(urls[0], caption)
+            cover = folder / "cover.jpg"
+            cover_url = f"{base}/{folder_name}/cover.jpg" if cover.exists() else None
+            record["media_id"] = instagram.publish_reel(urls[0], caption, cover_url)
         else:
             record["media_id"] = instagram.publish(urls, caption)
         print("Published:", record["media_id"])

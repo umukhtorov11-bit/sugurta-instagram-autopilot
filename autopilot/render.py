@@ -319,3 +319,23 @@ def render_news_slides(post: Post, folder: Path) -> list[Path]:
         render_news_text_slide(s, i, len(post.slides) + 1).save(p, "JPEG", quality=92)
         paths.append(p)
     return paths
+
+
+def reel_cover(bg: Image.Image, text: str) -> Image.Image:
+    """1080x1920 Reel cover. The headline sits in the middle so it survives the profile grid's
+    3:4 crop (the grid shows roughly y 240-1680)."""
+    w, h = 1080, 1920
+    img = bg.convert("RGBA").resize((w, h))
+    shade = Image.new("RGBA", (w, h), C["bg_top"] + (175,))
+    img = Image.alpha_composite(img, shade)
+    d = ImageDraw.Draw(img)
+    logo(d, (w - 420) // 2, 330, 40)
+    # gold bar + headline, centred vertically
+    top = draw_highlighted_centered(d, text, w // 2, 1180, w - 150, start=96, minimum=60, max_lines=5)
+    d.rectangle((w // 2 - 70, top - 60, w // 2 + 70, top - 48), fill=C["accent"])
+    tag = font(34, "Bold")
+    label = "REELS"
+    tw = d.textlength(label, font=tag)
+    d.rounded_rectangle(((w - tw) / 2 - 28, 1290, (w + tw) / 2 + 28, 1350), radius=30, fill=C["accent"])
+    d.text(((w - tw) / 2, 1300), label, font=tag, fill=C["bg_top"])
+    return img.convert("RGB")
