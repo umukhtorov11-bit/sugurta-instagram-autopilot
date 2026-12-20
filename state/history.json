@@ -547,7 +547,9 @@
     "youtube_privacy": "public",
     "stats": {
       "error": "Instagram API error on 18005529162107616/insights: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'AqoAjrphEq65hrTePzqNMLP'}"
-    }
+    },
+    "telegram_tries": 1,
+    "telegram_error": "Telegram sendVideo failed (400): Bad Request: chat not found"
   },
   {
     "slot": "2026-12-20T19:00",
@@ -656,7 +658,9 @@
     "youtube_privacy": "public",
     "stats": {
       "error": "Instagram API error on 18181886728459157/insights: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'AVvVCxNTFcuHfOxjOSWceRM'}"
-    }
+    },
+    "telegram_tries": 1,
+    "telegram_error": "Telegram sendMediaGroup failed (400): Bad Request: chat not found"
   },
   {
     "slot": "2026-12-21T12:00",
