@@ -68,3 +68,9 @@ YT_PRIVACY = os.getenv("YT_PRIVACY", "public")
 YT_CATEGORY = os.getenv("YT_CATEGORY", "27")  # 27 = Education
 # Only posts published on Instagram in the last N hours are cross-posted (so old posts aren't dumped at once).
 YT_LOOKBACK_HOURS = int(os.getenv("YT_LOOKBACK_HOURS", "48"))
+
+# --- Telegram (cross-posting) ------------------------------------------------
+# Every post published on Instagram also goes to the channel when both are set.
+TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
+TELEGRAM_CHANNEL = os.getenv("TELEGRAM_CHANNEL", "")  # @username or -100... id; the bot must be an admin
+TG_LOOKBACK_HOURS = int(os.getenv("TG_LOOKBACK_HOURS", "24"))

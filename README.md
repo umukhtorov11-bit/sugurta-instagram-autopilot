@@ -91,6 +91,18 @@ Without the three secrets below nothing is uploaded and Instagram posting is una
 Test without uploading: `python -m autopilot.main short --slot 2026-12-20T19:00` builds `media/<slot>/short.mp4`.
 Upload what is pending now: run the workflow with command `youtube`.
 
+## Telegram (every Instagram post also goes to the channel)
+Reels go as a video with their cover, single posts as a photo, carousels as an album (video carousels as an
+album with the clip first). The caption follows with the first 3 hashtags and the Instagram link; if it is
+longer than Telegram's 1,024-character caption limit, it is sent as a reply under the media.
+Only posts from the last 24 h are sent (`TG_LOOKBACK_HOURS`); failures are retried in the next hourly runs.
+
+1. In Telegram, open @BotFather → `/newbot` → pick a name and a username ending in `bot`. Copy the token.
+2. Channel → *Administrators* → *Add admin* → find the bot → allow **Post messages** → Save.
+3. GitHub secrets: `TELEGRAM_BOT_TOKEN` (the token) and `TELEGRAM_CHANNEL` (the channel's `@username`,
+   or its `-100…` id if the channel is private).
+4. Run the workflow with command `crosspost` to send the latest posts now.
+
 ## Settings (env vars)
 `POSTS_PER_DAY` (default 2), `POST_TIMES` (default `09:00,19:00`; also change the cron lines),
 `CLAUDE_MODEL` (default `claude-opus-5-5`), `IG_USER_ID` (default @sugurtaolami's ID), and `GRAPH_HOST` /

@@ -7,7 +7,7 @@
   python -m autopilot.main trends   # nightly: add 2-3 trend Reels for tomorrow and pre-build them
   python -m autopilot.main accounts # show the Instagram account(s) the token can use (IG_USER_ID)
   python -m autopilot.main refresh-token  # print a renewed 60-day token (Instagram user tokens only)
-  python -m autopilot.main youtube  # upload recent Instagram posts to YouTube as Shorts (also runs after each post)
+  python -m autopilot.main crosspost  # send recent Instagram posts to YouTube (Reels) and Telegram (also runs after each post)
   python -m autopilot.main short --slot 2026-12-20T19:00  # build the YouTube Short for a slot, no upload
 """
 import argparse
@@ -17,7 +17,7 @@ import sys
 from datetime import date, datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import brain, config, instagram, youtube
+from . import brain, config, instagram, telegram, youtube
 from .models import Post
 from .render import render_news_slides, render_post
 from .video import make_video
@@ -208,32 +208,41 @@ def post(slot: str | None, preview: bool = False):
     _append_history(record)
 
 
-def youtube_sync():
-    """Uploads to YouTube, as Shorts, every recent Instagram Reel that isn't there yet (also retries failures)."""
-    if not (config.LIVE and youtube.enabled()):
+def crosspost_sync():
+    """Sends recent Instagram posts to the other channels (also retries failures, 3 tries each).
+    YouTube: Reels only (as Shorts). Telegram: every post."""
+    if not config.LIVE:
+        return
+    targets = []
+    if youtube.enabled():
+        targets.append(("youtube", config.YT_LOOKBACK_HOURS, lambda r: r.get("format") == "reel",
+                        lambda f, r: youtube.crosspost(f, r)["id"]))
+    if telegram.enabled():
+        targets.append(("telegram", config.TG_LOOKBACK_HOURS, lambda r: True, telegram.crosspost))
+    if not targets:
         return
     history = _load(HISTORY, [])
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=config.YT_LOOKBACK_HOURS)
+    now = datetime.now(timezone.utc)
     changed = False
-    for rec in history:
-        if rec.get("format") != "reel":  # only Reels go to YouTube (person's choice)
-            continue
-        if not rec.get("media_id") or rec.get("youtube_id") or rec.get("youtube_tries", 0) >= 3:
-            continue
-        when = rec.get("published_at") or rec["slot"] + ":00+05:00"
-        if datetime.fromisoformat(when) < cutoff:
-            continue
-        folder = config.ROOT / "media" / rec["slot"].replace(":", "-")
-        if not (folder / "caption.txt").exists():
-            continue
-        try:
-            res = youtube.crosspost(folder, rec)
-            rec["youtube_id"], rec["youtube_privacy"] = res["id"], res["privacy"]
-        except Exception as e:  # never let YouTube break Instagram posting
-            rec["youtube_tries"] = rec.get("youtube_tries", 0) + 1
-            rec["youtube_error"] = str(e)[:300]
-            print(f"::warning::YouTube upload for {rec['slot']} failed: {e}")
-        changed = True
+    for name, hours, wanted, send in targets:
+        for rec in history:
+            if not rec.get("media_id") or not wanted(rec) or rec.get(f"{name}_id"):
+                continue
+            if rec.get(f"{name}_tries", 0) >= 3:
+                continue
+            when = rec.get("published_at") or rec["slot"] + ":00+05:00"
+            if datetime.fromisoformat(when) < now - timedelta(hours=hours):
+                continue
+            folder = config.ROOT / "media" / rec["slot"].replace(":", "-")
+            if not (folder / "caption.txt").exists():
+                continue
+            try:
+                rec[f"{name}_id"] = send(folder, rec)
+            except Exception as e:  # never let another channel break Instagram posting
+                rec[f"{name}_tries"] = rec.get(f"{name}_tries", 0) + 1
+                rec[f"{name}_error"] = str(e)[:300]
+                print(f"::warning::{name} post for {rec['slot']} failed: {e}")
+            changed = True
     if changed:
         _save(HISTORY, history)
 
@@ -286,7 +295,7 @@ def _append_history(record):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=["weekly", "post", "preview", "trends", "accounts", "refresh-token", "youtube", "short"])
+    ap.add_argument("command", choices=["weekly", "post", "preview", "trends", "accounts", "refresh-token", "youtube", "crosspost", "short"])
     ap.add_argument("--slot", help="YYYY-MM-DDTHH:MM to force a specific plan slot")
     a = ap.parse_args()
     if a.command == "accounts":
@@ -302,8 +311,8 @@ def main():
         trends()
     elif a.command == "preview":
         post(a.slot, preview=True)
-    elif a.command == "youtube":
-        youtube_sync()
+    elif a.command in ("youtube", "crosspost"):
+        crosspost_sync()
     elif a.command == "short":
         rec = next(h for h in reversed(_load(HISTORY, [])) if h["slot"] == a.slot and h.get("post"))
         folder = config.ROOT / "media" / a.slot.replace(":", "-")
@@ -313,7 +322,7 @@ def main():
         print("Built", out, "| title:", youtube.title_for(rec["post"], (folder / "caption.txt").read_text()))
     else:
         post(a.slot)
-        youtube_sync()
+        crosspost_sync()
 
 
 if __name__ == "__main__":

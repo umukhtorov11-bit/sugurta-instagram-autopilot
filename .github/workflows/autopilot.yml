@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "preview (build next post, never publishes), post, trends, weekly, accounts or youtube"
+        description: "preview (build next post, never publishes), post, trends, weekly, accounts or crosspost (YouTube + Telegram)"
         default: "post"
       slot:
         description: "Optional slot YYYY-MM-DDTHH:MM (empty = next planned post)"
@@ -35,6 +35,8 @@ jobs:
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
