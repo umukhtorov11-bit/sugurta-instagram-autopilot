@@ -4,6 +4,7 @@
   python -m autopilot.main post     # create, check and publish the post due now
   python -m autopilot.main post --slot 2026-12-22T09:00   # a specific slot (testing)
   python -m autopilot.main preview  # build the next post without publishing; the live run then posts it as is
+  python -m autopilot.main trends   # nightly: add 2-3 trend Reels for tomorrow and pre-build them
   python -m autopilot.main accounts # show the Instagram account(s) the token can use (IG_USER_ID)
   python -m autopilot.main refresh-token  # print a renewed 60-day token (Instagram user tokens only)
 """
@@ -51,8 +52,36 @@ def weekly():
     # 2-3. PICK TOPICS + PLAN
     today = datetime.now(TZ).date()
     plan = brain.make_plan(briefing, learnings, today + timedelta(days=1))
-    _save(PLAN, [i.model_dump() for i in plan.items])
+    # keep trend Reels that were already added for the coming days
+    trends = [i for i in _load(PLAN, []) if i.get("trend") and i["date"] > today.isoformat()]
+    _save(PLAN, [i.model_dump() for i in plan.items] + trends)
     print(f"Planned {len(plan.items)} posts. Theme: {plan.week_theme}")
+
+
+def trends():
+    """Nightly: find today's Uzbek trends, add 2-3 trend Reels for tomorrow and build them as previews."""
+    tomorrow = datetime.now(TZ).date() + timedelta(days=1)
+    plan = _load(PLAN, [])
+    recent = [i["topic"] for i in plan if i.get("trend")]
+    n = config.TREND_REELS_PER_DAY
+    ideas = brain.find_trends(tomorrow, n, recent).ideas[:n]
+    taken = {(i["date"], i["time"]) for i in plan}
+    times = [t for t in config.TREND_TIMES if (tomorrow.isoformat(), t) not in taken]
+    added = []
+    for idea, t in zip(ideas, times):
+        item = {"date": tomorrow.isoformat(), "time": t, "category": "literacy", "topic": idea.topic,
+                "angle": idea.idea, "format": "reel", "source_urls": idea.source_urls, "trend": True,
+                "brief": f"TREND: {idea.what_happened}\nSources: {', '.join(idea.source_urls)}\n"
+                         f"Reel idea: {idea.idea}"}
+        plan.append(item)
+        added.append(f"{item['date']}T{t}")
+    _save(PLAN, plan)
+    print("Added trend Reels:", added)
+    for key in added:  # build now, so the posting run publishes exactly what passed the checks
+        try:
+            post(key, preview=True)
+        except Exception as e:  # one failed build must not stop the others
+            print(f"Preview of {key} failed: {e}")
 
 
 def _due_item(slot: str | None, previewing: bool = False):
@@ -121,6 +150,8 @@ def post(slot: str | None, preview: bool = False):
         record.update(live=True, approved=True, issues=[], from_preview=True)
     else:
         briefing = BRIEF.read_text() if BRIEF.exists() else ""
+        if item.get("brief"):  # trend Reels carry their own facts and sources
+            briefing = item["brief"] + "\n\n" + briefing
         # 4-5. WRITE  ->  6. AUTO CHECK (up to two rewrites)
         feedback, draft, review = None, None, None
         for _attempt in range(3):
@@ -199,7 +230,7 @@ def _append_history(record):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=["weekly", "post", "preview", "accounts", "refresh-token"])
+    ap.add_argument("command", choices=["weekly", "post", "preview", "trends", "accounts", "refresh-token"])
     ap.add_argument("--slot", help="YYYY-MM-DDTHH:MM to force a specific plan slot")
     a = ap.parse_args()
     if a.command == "accounts":
@@ -211,6 +242,8 @@ def main():
             print(new)
     elif a.command == "weekly":
         weekly()
+    elif a.command == "trends":
+        trends()
     elif a.command == "preview":
         post(a.slot, preview=True)
     else:

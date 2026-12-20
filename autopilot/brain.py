@@ -7,7 +7,7 @@ import anthropic
 from . import config
 import base64
 
-from .models import ClipChoice, Plan, Post, Review
+from .models import ClipChoice, Plan, Post, Review, TrendList
 
 client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY
 
@@ -139,7 +139,8 @@ REJECT a clip if it shows any of: foreign money (dollars, euros) or any banknote
 so'm; children or people who clearly do not look Central Asian / Uzbek; women or men in revealing or
 very casual clothing (tank tops, T-shirts in intimate/bedroom settings, swimwear); alcohol, bars,
 parties, kissing or romance; churches, Christmas or other religious symbols; flags or recognisable
-foreign cities and street signs in foreign scripts (e.g. Japanese, Chinese, English shop signs).
+foreign cities and street signs in foreign scripts (e.g. Japanese, Chinese, English shop signs);
+pork or anything that looks like pork; real celebrities or athletes (we never use people's likeness).
 PREFER: no visible faces at all - hands, documents, calculators, phones, cars, roads, buildings,
 hospitals, nature, office desks; or modestly dressed adults in professional settings."""
 
@@ -163,6 +164,39 @@ If every candidate breaks a rule or is clearly unrelated, choose -1."""})
     except Exception:
         return -1
     return choice.index if -1 <= choice.index < len(thumbs) else -1
+
+
+# TRENDS (nightly) -----------------------------------------------------------
+def find_trends(day: date, n: int, recent_topics: list[str]) -> TrendList:
+    """Find what Uzbek social media is talking about and turn the brand-safe topics into Reel ideas."""
+    prompt = f"""Today is {date.today().isoformat()} (Tashkent). Find what people in Uzbekistan are talking
+about right now on Instagram, Telegram and in the news (last 1-3 days): viral videos, prices, sports wins
+(chess, football, boxing), holidays and seasonal moments (e.g. New Year, winter, weddings), memes, everyday
+money and city life topics. Good sources: kun.uz, daryo.uz, gazeta.uz, zamin.uz, uznews, podrobno.uz,
+sports.uz, and Uzbek Telegram/Instagram trend roundups.
+Then pick the {n} best topics that this insurance channel can turn into a light, clever, useful Reel for
+{day.isoformat()}: link the trend to a real insurance or money-protection lesson (car, home, health,
+travel, life, policy fine print, fraud, savings), with humour or national pride where it fits.
+SKIP: politics, criticism of officials, accidents with victims, deaths, crime victims, religion,
+ethnic topics, anything mocking a real private person or company. Never use a real person's image.
+Do not repeat these recent topics: {recent_topics[-30:]}
+For each pick give the verifiable facts with dates, source URLs, and the Reel idea."""
+    messages = [{"role": "user", "content": prompt}]
+    tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": 20}]
+    for _ in range(5):
+        with client.beta.messages.stream(
+            model=config.MODEL, max_tokens=32000, betas=[FALLBACK_BETA], fallbacks="default",
+            output_config={"effort": "medium"}, system=VOICE, tools=tools, messages=messages,
+        ) as stream:
+            resp = stream.get_final_message()
+        if resp.stop_reason != "pause_turn":
+            break
+        messages.append({"role": "assistant", "content": resp.content})
+    notes = "\n".join(b.text for b in resp.content if b.type == "text")
+    return _parse(TrendList, f"""Turn these trend notes into exactly {n} Reel ideas (fewer only if
+fewer are brand-safe and well sourced). Keep facts exactly as in the notes.
+
+{notes}""", effort="low")
 
 
 # 8. ANALYZE ------------------------------------------------------------------

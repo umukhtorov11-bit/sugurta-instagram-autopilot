@@ -51,6 +51,18 @@ class PlanItem(BaseModel):
     source_urls: List[str]
 
 
+class TrendIdea(BaseModel):
+    topic: str = Field(description="Short name of the trend, English")
+    what_happened: str = Field(description="2-3 sentences with the verifiable facts, dates and numbers")
+    source_urls: List[str]
+    idea: str = Field(description="How Sug'urta olami turns it into a light, useful insurance Reel: hook line in Uzbek, the 3-5 scenes in brief, the lesson")
+    fit: Literal["high", "medium"]
+
+
+class TrendList(BaseModel):
+    ideas: List[TrendIdea]
+
+
 class Plan(BaseModel):
     week_theme: str
     items: List[PlanItem]

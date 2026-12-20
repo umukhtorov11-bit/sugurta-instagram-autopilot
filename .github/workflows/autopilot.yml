@@ -2,17 +2,15 @@ name: Instagram autopilot
 
 on:
   schedule:
-    # GitHub delays or drops scheduled runs at busy times (on the hour), so runs start a few
-    # minutes past and each post slot has a backup run 30 min later (it does nothing if already posted).
+    # Off the hour (GitHub delays/drops runs at :00). Posting runs every hour: each run publishes
+    # whatever plan slot is due (up to 3 h late), so a skipped run is caught by the next one.
     - cron: "23 15 * * 0"  # Sunday 20:23 Tashkent: research + learn + plan next week
-    - cron: "7 4 * * *"    # 09:07 Tashkent: post the 09:00 slot
-    - cron: "37 4 * * *"   # 09:37 backup
-    - cron: "7 14 * * *"   # 19:07 Tashkent: post the 19:00 slot
-    - cron: "37 14 * * *"  # 19:37 backup
+    - cron: "23 17 * * *"  # 22:23 Tashkent daily: find trends, prepare tomorrow's trend Reels
+    - cron: "7 * * * *"    # hourly: post what is due
   workflow_dispatch:
     inputs:
       command:
-        description: "preview (build next post, never publishes), post, weekly or accounts"
+        description: "preview (build next post, never publishes), post, trends, weekly or accounts"
         default: "post"
       slot:
         description: "Optional slot YYYY-MM-DDTHH:MM (empty = next planned post)"
@@ -26,7 +24,7 @@ concurrency: autopilot
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
@@ -52,6 +50,8 @@ jobs:
             echo "c=${{ inputs.command }}" >> $GITHUB_OUTPUT
           elif [ "${{ github.event.schedule }}" = "23 15 * * 0" ]; then
             echo "c=weekly" >> $GITHUB_OUTPUT
+          elif [ "${{ github.event.schedule }}" = "23 17 * * *" ]; then
+            echo "c=trends" >> $GITHUB_OUTPUT
           else
             echo "c=post" >> $GITHUB_OUTPUT
           fi
