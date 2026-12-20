@@ -64,9 +64,10 @@ Everything the bot decides is saved in `state/` and every image in `media/`, so 
 With `LIVE_POSTING=false` the bot does everything except publishing: posts land in `media/<slot>/`
 with their `caption.txt`. Look them over; when happy, set `LIVE_POSTING=true`. From then on it runs alone.
 
-## YouTube (every Instagram post also goes out as a Short)
-After each post is published on Instagram, the same run uploads it to YouTube: Reels as they are,
-image posts and carousels as a vertical slideshow Short (slides on the brand background, with music).
+## YouTube (every Instagram Reel also goes out as a Short)
+After each Reel is published on Instagram, the same run uploads it to YouTube as a Short.
+Image posts and carousels stay on Instagram only (`python -m autopilot.main short` can still turn one into a
+vertical slideshow Short if that is ever wanted).
 Failed uploads are retried in the next hourly runs (3 tries); only posts from the last 48 h are sent.
 Without the three secrets below nothing is uploaded and Instagram posting is unaffected.
 

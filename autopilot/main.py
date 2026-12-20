@@ -209,13 +209,15 @@ def post(slot: str | None, preview: bool = False):
 
 
 def youtube_sync():
-    """Uploads to YouTube every recent Instagram post that isn't there yet (also retries failures)."""
+    """Uploads to YouTube, as Shorts, every recent Instagram Reel that isn't there yet (also retries failures)."""
     if not (config.LIVE and youtube.enabled()):
         return
     history = _load(HISTORY, [])
     cutoff = datetime.now(timezone.utc) - timedelta(hours=config.YT_LOOKBACK_HOURS)
     changed = False
     for rec in history:
+        if rec.get("format") != "reel":  # only Reels go to YouTube (person's choice)
+            continue
         if not rec.get("media_id") or rec.get("youtube_id") or rec.get("youtube_tries", 0) >= 3:
             continue
         when = rec.get("published_at") or rec["slot"] + ":00+05:00"
