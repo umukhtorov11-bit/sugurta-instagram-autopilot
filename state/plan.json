@@ -161,7 +161,14 @@
     "source_urls": [
       "https://zamin.uz/"
     ],
-    "brief": "TREND: Videos of 2,500 so'm sausages back on sale in Tashkent started a heated public debate about what is inside them and whether they are safe (reported by Zamin, Dec 2026). Do NOT state any facts about the sausages' ingredients, makers or safety; only use the 'too cheap to be true' theme and the debate itself.\nReel idea: Hook '2 500 so'mlik kolbasa va arzon sug'urta: ikkalasida ham ichida nima borligini o'qing'. Then 3 things to check in a policy before buying the cheapest one (e.g. what is covered and what is excluded; the payout limit and deductible/franchise; the insurer's licence and how claims are paid). Light humour, no attacks on any company or seller. Footage: shop shelves, price tags, magnifying glass on documents, hands reading a contract. No pork imagery.\nSources: zamin.uz (trend report)"
+    "brief": "TREND: Videos of 2,500 so'm sausages back on sale in Tashkent started a heated public debate about what is inside them and whether they are safe (reported by Zamin, Dec 2026). Do NOT state any facts about the sausages' ingredients, makers or safety; only use the 'too cheap to be true' theme and the debate itself.\nReel idea: Hook '2 500 so'mlik kolbasa va arzon sug'urta: ikkalasida ham ichida nima borligini o'qing'. Then 3 things to check in a policy before buying the cheapest one (e.g. what is covered and what is excluded; the payout limit and deductible/franchise; the insurer's licence and how claims are paid). Light humour, no attacks on any company or seller. Footage: shop shelves, price tags, magnifying glass on documents, hands reading a contract. The FIRST scene and the cover show a real, appetizing photo of sausage (beef/halal-looking, never pork) with the hook text. No pork imagery.\nSources: zamin.uz (trend report)",
+    "images": [
+      {
+        "scene": 0,
+        "source": "pixabay:sausage",
+        "cover": true
+      }
+    ]
   },
   {
     "date": "2026-12-21",
@@ -175,6 +182,14 @@
       "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer",
       "https://www.gazeta.uz/"
     ],
-    "brief": "TREND: Uzbek grandmaster Nodirbek Abdusattorov reached the quarter-final of the 2026 Speed Chess Championship (chess.com) and played Magnus Carlsen there on Dec 19, 2026, losing the match (reported by Gazeta). Chess is a big national-pride topic in Uzbekistan. Do not state scores or other details beyond this.\nReel idea: Hook 'Grossmeyster 5 yurish oldinni o'ylaydi. Siz-chi?'. Scenes: chess pieces as risks - car (avtomobil), home (uy), health (sog'liq), travel (sayohat); final move: an insurance policy protecting the king = your family. One scene congratulates Nodirbek on reaching the quarter-final ('Nodirbek, ajoyib natija uchun rahmat!' style), no photos or likeness of any player. Footage: chessboards, chess pieces close-up, hands moving pieces.\nSources: chess.com Speed Chess Championship 2026 round of 16 report; Gazeta (Dec 19 match report)"
+    "brief": "TREND: Uzbek grandmaster Nodirbek Abdusattorov reached the quarter-final of the 2026 Speed Chess Championship (chess.com) and played Magnus Carlsen there on Dec 19, 2026, losing the match (reported by Gazeta). Chess is a big national-pride topic in Uzbekistan. Do not state scores or other details beyond this.\nReel idea: Hook 'Grossmeyster 5 yurish oldinni o'ylaydi. Siz-chi?'. Scenes: chess pieces as risks - car (avtomobil), home (uy), health (sog'liq), travel (sayohat); final move: an insurance policy protecting the king = your family. One scene congratulates Nodirbek on reaching the quarter-final ('Nodirbek, ajoyib natija uchun rahmat!' style), that scene (its text must contain the word 'Nodirbek') shows a freely licensed photo of him with credit; it must be a pure congratulation and must not mention insurance, so it never looks like he endorses the channel. Footage: chessboards, chess pieces close-up, hands moving pieces.\nSources: chess.com Speed Chess Championship 2026 round of 16 report; Gazeta (Dec 19 match report)",
+    "images": [
+      {
+        "match": "Nodirbek",
+        "source": "commons:Nodirbek Abdusattorov",
+        "person": "Nodirbek Abdusattorov",
+        "cover": true
+      }
+    ]
   }
 ]

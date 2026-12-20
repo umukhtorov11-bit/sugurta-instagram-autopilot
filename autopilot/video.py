@@ -135,6 +135,105 @@ def _pexels(query: str, portrait: bool, dest: Path) -> Path | None:
     return None
 
 
+# --- Still photos (Ken Burns) ---------------------------------------------------
+UA = {"User-Agent": "SugurtaOlamiAutopilot/1.0 (Instagram content bot; contact via GitHub repo)"}
+OK_LICENSES = ("cc0", "public domain", "cc by", "cc-by", "pd")
+
+
+def _strip_html(x: str) -> str:
+    import re
+    return re.sub(r"<[^>]+>", "", x or "").strip()
+
+
+def _pixabay_photo(query: str, scene_text: str, dest: Path, person: str | None):
+    if not PIXABAY_KEY:
+        return None
+    r = requests.get("https://pixabay.com/api/", timeout=30,
+                     params={"key": PIXABAY_KEY, "q": query[:100], "image_type": "photo",
+                             "orientation": "vertical", "safesearch": "true", "per_page": 30})
+    if r.status_code != 200:
+        return None
+    blocked = BLOCKED_TAGS | {"pork", "bacon", "ham", "salami", "pig", "beer"}
+    hits = [h for h in r.json().get("hits", [])
+            if not ({t.strip().lower() for t in h.get("tags", "").split(",")} & blocked)]
+    shortlist = [(h, t) for h in hits[:12] if (t := _thumb(h.get("webformatURL", "")))][:8]
+    if not shortlist:
+        return None
+    pick = brain.pick_clip(scene_text, [t for _, t in shortlist], person=person)
+    if pick < 0:
+        return None
+    _download(shortlist[pick][0]["largeImageURL"], dest)
+    return dest, ""  # Pixabay Content License: no attribution required
+
+
+def _commons_photo(search: str, scene_text: str, dest: Path, person: str | None):
+    """Freely licensed photo from Wikimedia Commons, with the credit its licence requires."""
+    r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+        "action": "query", "format": "json", "generator": "search", "gsrsearch": search,
+        "gsrnamespace": 6, "gsrlimit": 25, "prop": "imageinfo",
+        "iiprop": "url|mime|extmetadata", "iiurlwidth": 1080})
+    if r.status_code != 200:
+        return None
+    pages = (r.json().get("query") or {}).get("pages", {}).values()
+    cands = []
+    for pg in pages:
+        ii = (pg.get("imageinfo") or [{}])[0]
+        meta = ii.get("extmetadata") or {}
+        lic = _strip_html((meta.get("LicenseShortName") or {}).get("value", ""))
+        if ii.get("mime") not in ("image/jpeg", "image/png") or not lic.lower().startswith(OK_LICENSES):
+            continue
+        if "nd" in lic.lower().replace("-", " ").split():  # no-derivatives licences can't take text overlays
+            continue
+        author = _strip_html((meta.get("Artist") or {}).get("value", "")) or "Wikimedia Commons"
+        cands.append((ii.get("thumburl") or ii["url"], f"Foto: {author[:40]}, {lic}, Wikimedia Commons"))
+    shortlist = [(c, t) for c in cands[:12] if (t := _thumb_ua(c[0]))][:8]
+    if not shortlist:
+        return None
+    pick = brain.pick_clip(scene_text, [t for _, t in shortlist], person=person)
+    if pick < 0:
+        return None
+    url, credit = shortlist[pick][0]
+    with requests.get(url, headers=UA, timeout=60) as resp:
+        resp.raise_for_status()
+        dest.write_bytes(resp.content)
+    return dest, credit
+
+
+def _thumb_ua(url: str):
+    try:
+        r = requests.get(url, headers=UA, timeout=20)
+        mime = r.headers.get("content-type", "").split(";")[0].strip()
+        if r.status_code == 200 and mime in ("image/jpeg", "image/png"):
+            return r.content, mime
+    except requests.RequestException:
+        pass
+    return None
+
+
+def find_still(spec: dict, scene_text: str, dest: Path):
+    """spec: {"source": "pixabay:<query>" | "commons:<search>", "person": optional name}."""
+    kind, _, q = spec.get("source", "").partition(":")
+    person = spec.get("person")
+    try:
+        if kind == "pixabay":
+            return _pixabay_photo(q, scene_text, dest, person)
+        if kind == "commons":
+            return _commons_photo(q, scene_text, dest, person)
+    except requests.RequestException as e:
+        print(f"Photo source failed ({kind}): {e}")
+    return None
+
+
+def _still_to_clip(img: Path, w: int, h: int, seconds: float, out: Path) -> Path:
+    """Slow push-in on a photo."""
+    frames = int(seconds * FPS)
+    _ff("-loop", "1", "-i", str(img), "-vf",
+        f"scale={w * 2}:{h * 2}:force_original_aspect_ratio=increase,crop={w * 2}:{h * 2},"
+        f"zoompan=z='1+0.08*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={FPS}",
+        "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(out))
+    return out
+
+
 def find_footage(query: str, portrait: bool, dest: Path, scene_text: str = "") -> Path | None:
     """Free-to-use stock clip that passed the audience check, or None (brand background is used)."""
     for source in (_pixabay,):  # Pexels has no preview check yet, so it is not used for now
@@ -167,28 +266,41 @@ def _fallback_background(w: int, h: int, seconds: float, out: Path, seed: int):
 
 
 # --- Composition -----------------------------------------------------------
-def render_scene(scene: Scene, w: int, h: int, work: Path, i: int, arrows: bool) -> Path:
+def render_scene(scene: Scene, w: int, h: int, work: Path, i: int, arrows: bool,
+                 still: dict | None = None) -> tuple[Path, str]:
+    """Returns the scene video and the photo credit to show (empty if none)."""
     seconds = max(3, min(8, scene.seconds))
-    clip = find_footage(scene.footage_query, portrait=h > w, dest=work / f"src_{i}.mp4", scene_text=scene.text)
+    clip, credit = None, ""
+    if still:
+        got = find_still(still, scene.text, work / f"still_{i}.jpg")
+        if got:
+            img, credit = got
+            clip = _still_to_clip(img, w, h, seconds, work / f"stillclip_{i}.mp4")
+            from shutil import copyfile
+            copyfile(img, work / f"still_src_{i}.jpg")
+        else:
+            print(f"No acceptable photo for scene {i} ({still.get('source')}); using video footage")
+    if clip is None:
+        clip = find_footage(scene.footage_query, portrait=h > w, dest=work / f"src_{i}.mp4", scene_text=scene.text)
     if clip is None:
         clip = _fallback_background(w, h, seconds, work / f"bg_{i}.mp4", seed=i + len(scene.text))
     overlay = work / f"ov_{i}.png"
-    video_overlay(scene.text, w, h, show_arrows=arrows).save(overlay)
+    video_overlay(scene.text, w, h, show_arrows=arrows, credit=credit).save(overlay)
     out = work / f"scene_{i}.mp4"
-    # no fade on the first scene: its first frame is what Instagram shows before the cover loads
-    fade = ""  # hard cuts: a dip to black between scenes looks like a glitch on Reels
-    if i == 0:  # clean background still (no text) for the cover image
+    # clean still (no text) of every scene, so the cover can use any of them
+    src = work / f"still_src_{i}.jpg"
+    if not src.exists():
         _ff("-ss", "1", "-i", str(clip), "-frames:v", "1", "-vf",
-            f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}", str(work / "cover_bg.jpg"))
+            f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}", str(src))
     _ff("-stream_loop", "-1", "-i", str(clip), "-loop", "1", "-i", str(overlay),
         "-filter_complex",
         f"[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps={FPS},"
         f"eq=brightness=-0.04:saturation=0.9[bg];"
-        f"[bg][1:v]overlay=0:0{fade},format=yuv420p[v]",
+        f"[bg][1:v]overlay=0:0,format=yuv420p[v]",
         "-map", "[v]", "-t", str(seconds), "-an",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "4M", "-bufsize", "8M",
         "-r", str(FPS), str(out))
-    return out
+    return out, credit
 
 
 def _add_audio(video: Path, out: Path):
@@ -207,19 +319,32 @@ def _add_audio(video: Path, out: Path):
             "-movflags", "+faststart", str(out))
 
 
-def make_video(scenes: list[Scene], out: Path, reel: bool) -> Path:
+def make_video(scenes: list[Scene], out: Path, reel: bool, stills: dict | None = None,
+               cover_scene: int = 0) -> list[str]:
+    """Builds the MP4 (and cover.jpg for Reels). stills: {scene index: photo spec}.
+    Returns the photo credits used, for the caption."""
     w, h = (1080, 1920) if reel else (1080, 1350)
     out.parent.mkdir(parents=True, exist_ok=True)
+    stills = stills or {}
+    credits = []
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp)
-        parts = [render_scene(s, w, h, work, i, arrows=not reel) for i, s in enumerate(scenes)]
+        parts, scene_credits = [], {}
+        for i, s in enumerate(scenes):
+            part, credit = render_scene(s, w, h, work, i, arrows=not reel, still=stills.get(i))
+            parts.append(part)
+            scene_credits[i] = credit
+            if credit and credit not in credits:
+                credits.append(credit)
         listing = work / "list.txt"
         listing.write_text("".join(f"file '{p}'\n" for p in parts))
         joined = work / "joined.mp4"
         _ff("-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(joined))
         _add_audio(joined, out)
-        bg = work / "cover_bg.jpg"
+        ci = cover_scene if 0 <= cover_scene < len(scenes) else 0
+        bg = work / f"still_src_{ci}.jpg"
         if reel and bg.exists():
             from PIL import Image
-            reel_cover(Image.open(bg), scenes[0].text).save(out.parent / "cover.jpg", "JPEG", quality=92)
-    return out
+            reel_cover(Image.open(bg), scenes[ci].text, scene_credits.get(ci, "")).save(
+                out.parent / "cover.jpg", "JPEG", quality=92)
+    return credits

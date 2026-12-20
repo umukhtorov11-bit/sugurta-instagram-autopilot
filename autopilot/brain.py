@@ -145,8 +145,9 @@ PREFER: no visible faces at all - hands, documents, calculators, phones, cars, r
 hospitals, nature, office desks; or modestly dressed adults in professional settings."""
 
 
-def pick_clip(scene_text: str, thumbs: list[tuple[bytes, str]]) -> int:
-    """Look at candidate stock-clip previews; return the index of the best acceptable one, or -1."""
+def pick_clip(scene_text: str, thumbs: list[tuple[bytes, str]], person: str | None = None) -> int:
+    """Look at candidate stock-clip/photo previews; return the index of the best acceptable one, or -1.
+    person: for a licensed photo of a named public figure (e.g. a congratulation), allow that person."""
     if not thumbs:
         return -1
     content = []
@@ -154,11 +155,17 @@ def pick_clip(scene_text: str, thumbs: list[tuple[bytes, str]]) -> int:
         content.append({"type": "text", "text": f"Candidate {i}:"})
         content.append({"type": "image", "source": {"type": "base64", "media_type": mime,
                                                     "data": base64.b64encode(data).decode()}})
-    content.append({"type": "text", "text": f"""These are preview frames of stock videos for one scene of an
-Instagram Reel. On-screen text of the scene (Uzbek): "{scene_text}"
-{AUDIENCE_RULES}
-Choose the candidate that fits the scene's meaning best AND breaks none of the reject rules.
-If every candidate breaks a rule or is clearly unrelated, choose -1."""})
+    rules = AUDIENCE_RULES
+    if person:
+        rules += f"""
+EXCEPTION for this scene: it congratulates {person}. Choose a clear, flattering, well-lit photo where
+{person} is the main subject (a portrait or at the chessboard), in modest dress. Reject group shots where
+he is hard to see, unflattering or blurry photos, and photos that do not seem to show him."""
+    content.append({"type": "text", "text": f"""These are preview images (stock video frames or photos) for one
+scene of an Instagram Reel. On-screen text of the scene (Uzbek): "{scene_text}"
+{rules}
+Choose the candidate that fits the scene's meaning best AND breaks none of the reject rules. Prefer sharp,
+bright, eye-catching images. If every candidate breaks a rule or is clearly unrelated, choose -1."""})
     try:
         choice = _parse(ClipChoice, "", effort="low", max_tokens=4000, content=content)
     except Exception:

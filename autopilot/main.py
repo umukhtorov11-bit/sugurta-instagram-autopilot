@@ -171,14 +171,21 @@ def post(slot: str | None, preview: bool = False):
         if folder.exists():
             for old in folder.iterdir():
                 old.unlink()
+        credits = []
         if fmt == "reel":
-            media = [make_video(draft.scenes, folder / "reel.mp4", reel=True)]
+            stills, cover_scene = _photo_overrides(item, draft)
+            credits = make_video(draft.scenes, folder / "reel.mp4", reel=True,
+                                 stills=stills, cover_scene=cover_scene)
+            media = [folder / "reel.mp4"]
         elif fmt == "video_carousel":
-            media = [make_video(draft.scenes[:1], folder / "slide_1.mp4", reel=False)]
-            media += render_news_slides(draft, folder)
+            make_video(draft.scenes[:1], folder / "slide_1.mp4", reel=False)
+            media = [folder / "slide_1.mp4"] + render_news_slides(draft, folder)
         else:
             media = render_post(draft, folder)
-        caption = draft.caption.strip() + "\n\n" + " ".join(draft.hashtags)
+        caption = draft.caption.strip()
+        if credits:  # licences like CC BY require the credit next to the post too
+            caption += "\n\n📷 " + "; ".join(credits)
+        caption += "\n\n" + " ".join(draft.hashtags)
         (folder / "caption.txt").write_text(caption)
 
     # SCHEDULE & POST
@@ -196,6 +203,22 @@ def post(slot: str | None, preview: bool = False):
         label = "PREVIEW" if preview else "DRY RUN"
         print(f"{label} - made {[p.name for p in media]} in media/{folder_name}; nothing was published")
     _append_history(record)
+
+
+def _photo_overrides(item: dict, draft: Post):
+    """Plan items may ask for specific photos: "images": [{"scene": 0 | "match": "<word in scene text>",
+    "source": "pixabay:<query>" | "commons:<search>", "person": "<name>", "cover": true}]."""
+    stills, cover_scene = {}, 0
+    for spec in item.get("images", []):
+        idx = spec.get("scene")
+        if idx is None and spec.get("match"):
+            idx = next((i for i, sc in enumerate(draft.scenes) if spec["match"].lower() in sc.text.lower()), None)
+        if idx is None or not 0 <= idx < len(draft.scenes):
+            continue
+        stills[idx] = spec
+        if spec.get("cover"):
+            cover_scene = idx
+    return stills, cover_scene
 
 
 def _push_media(folder_name: str):

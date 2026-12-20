@@ -263,7 +263,14 @@ def draw_highlighted_centered(draw, text, cx, y_bottom, max_w, start=72, minimum
     return y_bottom - lh * len(lines)
 
 
-def video_overlay(text: str, w: int, h: int, show_arrows: bool = True) -> Image.Image:
+def _credit(d, credit: str, w: int, y: int):
+    if credit:
+        f = font(22, "Medium")
+        txt = credit if len(credit) <= 70 else credit[:67] + "..."
+        d.text((w - 60 - d.textlength(txt, font=f), y), txt, font=f, fill=(225, 232, 245))
+
+
+def video_overlay(text: str, w: int, h: int, show_arrows: bool = True, credit: str = "") -> Image.Image:
     """Transparent PNG laid over stock footage: logo, bottom gradient, headline."""
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     # bottom gradient (navy) for legibility, slight top shade for the logo
@@ -279,6 +286,7 @@ def video_overlay(text: str, w: int, h: int, show_arrows: bool = True) -> Image.
     img = Image.alpha_composite(img, shade)
     d = ImageDraw.Draw(img)
     logo(d, 70, 110 if h > 1500 else 70, 44 if h > 1500 else 34)
+    _credit(d, credit, w, 185 if h > 1500 else 125)
     bottom = h - (300 if h > 1500 else 170)  # keep clear of Reels UI at the bottom
     draw_highlighted_centered(d, text, w // 2, bottom, w - 140)
     if show_arrows:
@@ -321,21 +329,29 @@ def render_news_slides(post: Post, folder: Path) -> list[Path]:
     return paths
 
 
-def reel_cover(bg: Image.Image, text: str) -> Image.Image:
-    """1080x1920 Reel cover. The headline sits in the middle so it survives the profile grid's
-    3:4 crop (the grid shows roughly y 240-1680)."""
+def reel_cover(bg: Image.Image, text: str, credit: str = "") -> Image.Image:
+    """1080x1920 Reel cover: the photo/clip still stays bright and visible, a navy gradient rises from
+    the bottom, headline in large type. Everything important sits inside y 240-1680, the part the
+    profile grid's 3:4 crop shows."""
     w, h = 1080, 1920
-    img = bg.convert("RGBA").resize((w, h))
-    shade = Image.new("RGBA", (w, h), C["bg_top"] + (175,))
+    img = bg.convert("RGBA")
+    scale = max(w / img.width, h / img.height)
+    img = img.resize((int(img.width * scale) + 1, int(img.height * scale) + 1))
+    left, top = (img.width - w) // 2, (img.height - h) // 2
+    img = img.crop((left, top, left + w, top + h))
+    grad = Image.new("L", (1, h))
+    for y in range(h):
+        t = y / h
+        a = 0 if t < 0.38 else min(245, int(((t - 0.38) / 0.40) ** 1.2 * 245))
+        if t < 0.2:
+            a = max(a, int((0.2 - t) / 0.2 * 150))
+        grad.putpixel((0, y), a)
+    shade = Image.new("RGBA", (w, h), C["bg_top"] + (255,))
+    shade.putalpha(grad.resize((w, h)))
     img = Image.alpha_composite(img, shade)
     d = ImageDraw.Draw(img)
-    logo(d, (w - 420) // 2, 330, 40)
-    # gold bar + headline, centred vertically
-    top = draw_highlighted_centered(d, text, w // 2, 1180, w - 150, start=96, minimum=60, max_lines=5)
-    d.rectangle((w // 2 - 70, top - 60, w // 2 + 70, top - 48), fill=C["accent"])
-    tag = font(34, "Bold")
-    label = "REELS"
-    tw = d.textlength(label, font=tag)
-    d.rounded_rectangle(((w - tw) / 2 - 28, 1290, (w + tw) / 2 + 28, 1350), radius=30, fill=C["accent"])
-    d.text(((w - tw) / 2, 1300), label, font=tag, fill=C["bg_top"])
+    logo(d, 80, 270, 40)
+    _credit(d, credit, w, 335)
+    head_top = draw_highlighted_centered(d, text, w // 2, 1600, w - 130, start=92, minimum=58, max_lines=5)
+    d.rectangle((w // 2 - 70, head_top - 46, w // 2 + 70, head_top - 34), fill=C["accent"])
     return img.convert("RGB")
