@@ -64,10 +64,37 @@ Everything the bot decides is saved in `state/` and every image in `media/`, so 
 With `LIVE_POSTING=false` the bot does everything except publishing: posts land in `media/<slot>/`
 with their `caption.txt`. Look them over; when happy, set `LIVE_POSTING=true`. From then on it runs alone.
 
+## YouTube (every Instagram post also goes out as a Short)
+After each post is published on Instagram, the same run uploads it to YouTube: Reels as they are,
+image posts and carousels as a vertical slideshow Short (slides on the brand background, with music).
+Failed uploads are retried in the next hourly runs (3 tries); only posts from the last 48 h are sent.
+Without the three secrets below nothing is uploaded and Instagram posting is unaffected.
+
+1. Create the YouTube channel with the Google account that will own it.
+2. https://console.cloud.google.com : create a project, then *APIs & Services → Library* →
+   **YouTube Data API v3** → Enable.
+3. *Google Auth Platform* (OAuth consent screen): user type **External**, fill in app name and emails.
+   *Data access*: add scope `https://www.googleapis.com/auth/youtube.upload`.
+   *Audience*: press **Publish app** so it is "In production" (in "Testing", the sign-in expires every 7 days).
+4. *Clients → Create client*: type **Web application**, authorised redirect URI
+   `https://developers.google.com/oauthplayground`. Copy the Client ID and Client secret.
+5. https://developers.google.com/oauthplayground : gear icon → *Use your own OAuth credentials* → paste both.
+   In step 1 type the scope `https://www.googleapis.com/auth/youtube.upload` → *Authorize APIs* → sign in,
+   pick the channel, *Advanced → Go to (app)* → *Continue*. In step 2 press *Exchange authorization code
+   for tokens* and copy the **Refresh token**.
+6. GitHub secrets: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
+7. YouTube keeps every API upload **private** until the Google Cloud project passes YouTube's API audit
+   (projects made after July 2020). Request it at https://support.google.com/youtube/contact/yt_api_form .
+   Until then, make each Short public in YouTube Studio, or set `YT_PRIVACY` to `private`/`unlisted`.
+
+Test without uploading: `python -m autopilot.main short --slot 2026-12-20T19:00` builds `media/<slot>/short.mp4`.
+Upload what is pending now: run the workflow with command `youtube`.
+
 ## Settings (env vars)
 `POSTS_PER_DAY` (default 2), `POST_TIMES` (default `09:00,19:00`; also change the cron lines),
 `CLAUDE_MODEL` (default `claude-opus-5-5`), `IG_USER_ID` (default @sugurtaolami's ID), and `GRAPH_HOST` /
-`GRAPH_VERSION` (picked automatically from the token type).
+`GRAPH_VERSION` (picked automatically from the token type), `YT_PRIVACY` (default `public`),
+`YT_CATEGORY` (default 27, Education), `YT_LOOKBACK_HOURS` (default 48).
 
 Brand colours, name and handle: `autopilot/config.py`. Card layout: `autopilot/render.py`.
 

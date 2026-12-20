@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "preview (build next post, never publishes), post, trends, weekly or accounts"
+        description: "preview (build next post, never publishes), post, trends, weekly, accounts or youtube"
         default: "post"
       slot:
         description: "Optional slot YYYY-MM-DDTHH:MM (empty = next planned post)"
@@ -32,6 +32,9 @@ jobs:
       LIVE_POSTING: ${{ vars.LIVE_POSTING || 'false' }}
       PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
       PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

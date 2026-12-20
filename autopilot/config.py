@@ -58,3 +58,13 @@ PUBLIC_MEDIA_BASE = os.getenv("PUBLIC_MEDIA_BASE", "")
 
 # Safety switch: nothing is published unless LIVE_POSTING=true.
 LIVE = os.getenv("LIVE_POSTING", "false").lower() == "true"
+
+# --- YouTube (cross-posting) -------------------------------------------------
+# Every post published on Instagram is also uploaded to YouTube as a Short when these are set.
+YT_CLIENT_ID = os.getenv("YT_CLIENT_ID", "")
+YT_CLIENT_SECRET = os.getenv("YT_CLIENT_SECRET", "")
+YT_REFRESH_TOKEN = os.getenv("YT_REFRESH_TOKEN", "")
+YT_PRIVACY = os.getenv("YT_PRIVACY", "public")
+YT_CATEGORY = os.getenv("YT_CATEGORY", "27")  # 27 = Education
+# Only posts published on Instagram in the last N hours are cross-posted (so old posts aren't dumped at once).
+YT_LOOKBACK_HOURS = int(os.getenv("YT_LOOKBACK_HOURS", "48"))
