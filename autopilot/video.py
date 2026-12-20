@@ -176,7 +176,7 @@ def render_scene(scene: Scene, w: int, h: int, work: Path, i: int, arrows: bool)
     video_overlay(scene.text, w, h, show_arrows=arrows).save(overlay)
     out = work / f"scene_{i}.mp4"
     # no fade on the first scene: its first frame is what Instagram shows before the cover loads
-    fade = "" if i == 0 else ",fade=t=in:st=0:d=0.25"
+    fade = ""  # hard cuts: a dip to black between scenes looks like a glitch on Reels
     if i == 0:  # clean background still (no text) for the cover image
         _ff("-ss", "1", "-i", str(clip), "-frames:v", "1", "-vf",
             f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}", str(work / "cover_bg.jpg"))
