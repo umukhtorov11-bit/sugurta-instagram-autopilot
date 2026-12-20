@@ -542,7 +542,9 @@
     "approved": true,
     "issues": [],
     "from_preview": true,
-    "media_id": "18005529162107616"
+    "media_id": "18005529162107616",
+    "youtube_id": "7TuRqah7y_M",
+    "youtube_privacy": "public"
   },
   {
     "slot": "2026-12-20T19:00",
@@ -646,7 +648,9 @@
     "approved": true,
     "issues": [],
     "from_preview": true,
-    "media_id": "18181886728459157"
+    "media_id": "18181886728459157",
+    "youtube_id": "3Ux9gudWm68",
+    "youtube_privacy": "public"
   },
   {
     "slot": "2026-12-21T12:00",
