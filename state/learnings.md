@@ -1,0 +1,11 @@
+- **No performance data this week:** Both posts returned "API access blocked" (OAuthException code 200, subcode 5258005), so no reach, likes, saves, shares or comments are available and no performance conclusions can be drawn.
+- **Top priority, fix API access:** Re-authorize the Instagram/Meta app token and check the app's permissions (instagram_manage_insights) and app review status. Also check whether Meta has restricted the app or account, since subcode 5258005 indicates blocked access, not missing data.
+- **Pull stats manually meanwhile:** Record this week's numbers from Instagram's in-app Insights so the 2026-12-20 posts aren't lost from the dataset.
+- **Re-fetch once access is restored:** Pull insights for posts 18005529162107616 (reel, regulation) and 18181886728459157 (carousel, literacy) and backfill these learnings.
+- **Categories:** Untested. Regulation and literacy each have one post and no data, so keep both in the mix next week.
+- **Formats:** Untested. Keep alternating reels and carousels so they can be compared once data flows.
+- **Posting times:** Untested. Keep both the 09:00 and 19:00 slots to build a morning vs. evening baseline.
+- **Topics to keep testing:** Policy news (e.g., the unemployment insurance draft: pilot in 2029, nationwide in 2031) and explainers ("What is social insurance and what does it give you?").
+- **Hooks:** Nothing to evaluate yet. Try clearly different hook styles, such as a question, a key date or number, or a "what this means for you" angle, so they can be compared later.
+- **Hold strategy steady:** Avoid big shifts next week, since changes now would be based on guesswork, not results.
+- **Add monitoring:** Set up an alert for insight-fetch errors so data gaps are caught within a day, not at the weekly review.
