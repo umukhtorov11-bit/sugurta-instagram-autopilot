@@ -145,7 +145,7 @@ def _strip_html(x: str) -> str:
     return re.sub(r"<[^>]+>", "", x or "").strip()
 
 
-def _pixabay_photo(query: str, scene_text: str, dest: Path, person: str | None):
+def _pixabay_photo(query: str, scene_text: str, dest: Path, person: str | None, note: str = ""):
     if not PIXABAY_KEY:
         return None
     r = requests.get("https://pixabay.com/api/", timeout=30,
@@ -159,7 +159,7 @@ def _pixabay_photo(query: str, scene_text: str, dest: Path, person: str | None):
     shortlist = [(h, t) for h in hits[:12] if (t := _thumb(h.get("webformatURL", "")))][:8]
     if not shortlist:
         return None
-    pick = brain.pick_clip(scene_text, [t for _, t in shortlist], person=person)
+    pick = brain.pick_clip(scene_text, [t for _, t in shortlist], person=person, note=note)
     if pick < 0:
         return None
     _download(shortlist[pick][0]["largeImageURL"], dest)
@@ -216,7 +216,11 @@ def find_still(spec: dict, scene_text: str, dest: Path):
     person = spec.get("person")
     try:
         if kind == "pixabay":
-            return _pixabay_photo(q, scene_text, dest, person)
+            for query in q.split("|"):  # "a|b" = try several searches in order
+                got = _pixabay_photo(query.strip(), scene_text, dest, person, spec.get("note", ""))
+                if got:
+                    return got
+            return None
         if kind == "commons":
             return _commons_photo(q, scene_text, dest, person)
     except requests.RequestException as e:

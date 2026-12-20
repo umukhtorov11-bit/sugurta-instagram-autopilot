@@ -165,8 +165,9 @@
     "images": [
       {
         "scene": 0,
-        "source": "pixabay:sausage",
-        "cover": true
+        "source": "pixabay:sausages|beef sausage|grilled sausages|sausage",
+        "cover": true,
+        "note": "This scene is ABOUT sausages, so a sausage photo is exactly what we want. Pick the most appetizing, sharp photo of sausages (on a plate, grill or board). Reject only bacon, ham, pork cuts, beer or alcohol in the shot, or people."
       }
     ]
   },

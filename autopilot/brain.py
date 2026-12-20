@@ -145,7 +145,8 @@ PREFER: no visible faces at all - hands, documents, calculators, phones, cars, r
 hospitals, nature, office desks; or modestly dressed adults in professional settings."""
 
 
-def pick_clip(scene_text: str, thumbs: list[tuple[bytes, str]], person: str | None = None) -> int:
+def pick_clip(scene_text: str, thumbs: list[tuple[bytes, str]], person: str | None = None,
+              note: str = "") -> int:
     """Look at candidate stock-clip/photo previews; return the index of the best acceptable one, or -1.
     person: for a licensed photo of a named public figure (e.g. a congratulation), allow that person."""
     if not thumbs:
@@ -161,6 +162,8 @@ def pick_clip(scene_text: str, thumbs: list[tuple[bytes, str]], person: str | No
 EXCEPTION for this scene: it congratulates {person}. Choose a clear, flattering, well-lit photo where
 {person} is the main subject (a portrait or at the chessboard), in modest dress. Reject group shots where
 he is hard to see, unflattering or blurry photos, and photos that do not seem to show him."""
+    if note:
+        rules += f"\nNOTE for this scene: {note}"
     content.append({"type": "text", "text": f"""These are preview images (stock video frames or photos) for one
 scene of an Instagram Reel. On-screen text of the scene (Uzbek): "{scene_text}"
 {rules}
