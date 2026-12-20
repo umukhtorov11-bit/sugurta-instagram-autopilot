@@ -72,5 +72,16 @@ YT_LOOKBACK_HOURS = int(os.getenv("YT_LOOKBACK_HOURS", "48"))
 # --- Telegram (cross-posting) ------------------------------------------------
 # Every post published on Instagram also goes to the channel when both are set.
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
-TELEGRAM_CHANNEL = os.getenv("TELEGRAM_CHANNEL", "")  # @username or -100... id; the bot must be an admin
+def _tg_channel(v: str) -> str:
+    """Accepts @name, name, t.me/name links or a -100... id."""
+    v = v.strip().rstrip("/")
+    for pre in ("https://", "http://", "t.me/", "telegram.me/"):
+        if v.lower().startswith(pre):
+            v = v[len(pre):]
+    if v and not v.lstrip("-").isdigit() and not v.startswith("@"):
+        v = "@" + v
+    return v
+
+
+TELEGRAM_CHANNEL = _tg_channel(os.getenv("TELEGRAM_CHANNEL", ""))  # the bot must be an admin
 TG_LOOKBACK_HOURS = int(os.getenv("TG_LOOKBACK_HOURS", "24"))
