@@ -704,5 +704,68 @@
         "https://zamin.uz/"
       ]
     }
+  },
+  {
+    "slot": "2026-12-21T15:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Grossmeyster 5 yurish oldinni o'ylaydi. Siz-chi?",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Grossmeyster 5 yurish oldinni o'ylaydi. Siz-chi?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "chessboard close up",
+          "text": "Grossmeyster *5 yurish* oldinni o'ylaydi. *Siz-chi?*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chess knight piece closeup",
+          "text": "Har bir dona – bitta xavf: ot – *avtomobil*, rux – *uy*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hand moving chess piece",
+          "text": "Fil – *sog'liq*, farzin – *sayohat*. Kutilmagan yurishga tayyormisiz?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chess king piece board",
+          "text": "Hal qiluvchi yurish – *sug'urta polisi*. U shohni, ya'ni *oilangizni* himoya qiladi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chess pieces slow motion",
+          "text": "Nodirbek, Speed Chess Championship *chorak finali* uchun rahmat! *Faxrlanamiz*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chessboard top view",
+          "text": "Oldindan o'ylang. *Saqlab qo'ying* va @sugurtaolami'ga *obuna bo'ling*",
+          "seconds": 4
+        }
+      ],
+      "caption": "Shaxmatda yutqazish ko'pincha bitta o'ylanmagan yurishdan boshlanadi. Hayotda ham shunday. ♟️\n\nGrossmeyster bir necha yurish oldinni hisoblaydi. Biz-chi? Avtomobil, uy, sog'liq, sayohat – har biri doskadagi dona kabi. Har birida kutilmagan xavf bor.\n\nSug'urta – bu \"hal qiluvchi yurish\". U har qanday xavfni yo'qotmaydi, lekin katta yo'qotish bo'lganda shohni – oilangiz byudjetini – himoya qilishga yordam beradi. Polis olishdan oldin nimalarni qoplashini va nimalarni qoplamasligini albatta o'qing.\n\n🇺🇿 Alohida tabrik: Nodirbek Abdusattorov 2026-yilgi Speed Chess Championship chorak finaliga chiqdi va 19-dekabr kuni Magnus Karlsen bilan o'ynadi. Uchrashuv mag'lubiyat bilan yakunlangan bo'lsa ham, chorak finalgacha yetib borishning o'zi katta natija. Rahmat, Nodirbek, biz faxrlanamiz!\n\nSizning doskangizdagi qaysi \"dona\" hali himoyasiz? Izohda yozing va postni saqlab qo'ying 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#shaxmat",
+        "#NodirbekAbdusattorov",
+        "#oilabyudjeti",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#шахматы"
+      ],
+      "sources": [
+        "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer",
+        "https://www.gazeta.uz/"
+      ]
+    }
   }
 ]
