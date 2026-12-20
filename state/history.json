@@ -647,5 +647,62 @@
     "issues": [],
     "from_preview": true,
     "media_id": "18181886728459157"
+  },
+  {
+    "slot": "2026-12-21T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "2 500 so'mlik kolbasa va 'arzon' sug'urta",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "2 500 so'mlik kolbasa va 'arzon' sug'urta: polis olishdan oldin 3 ta tekshiruv",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "supermarket shelf price tags",
+          "text": "2 500 so'mlik kolbasa va *arzon sug'urta*: ikkalasida ham *ichida nima* borligini o'qing",
+          "seconds": 5
+        },
+        {
+          "footage_query": "magnifying glass document",
+          "text": "1. Nimani *qoplaydi*, nimani *qoplamaydi*? Istisnolar ro'yxatini o'qing",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator hands paper",
+          "text": "2. *To'lov limiti* va *franshiza*: zararning qancha qismini o'zingiz to'laysiz?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands reading contract",
+          "text": "3. Sug'urtachining *litsenziyasi* bormi va to'lov qanday tartibda olinadi?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "office desk notebook",
+          "text": "Eng arzonini emas, *tushunarlisini* tanlang. *Saqlab qo'ying* va obuna bo'ling!",
+          "seconds": 4
+        }
+      ],
+      "caption": "Arzon narx yoqadi, lekin ichida nima borligini bilasizmi? 🧐\n\nToshkentda 2 500 so'mlik kolbasa haqidagi videolar qizg'in bahsga sabab bo'ldi: hamma \"ichida nima bor?\" deb so'rayapti. Sug'urtada ham xuddi shu savolni berish kerak, ayniqsa polis juda arzon bo'lsa.\n\nEng arzon polisni olishdan oldin 3 narsani tekshiring:\n\n1️⃣ Qoplash va istisnolar. Qaysi holatlar qoplanadi, qaysilari yo'q? Istisnolar ro'yxati odatda kichik shriftda bo'ladi, aynan uni o'qing.\n\n2️⃣ To'lov limiti va franshiza. Sug'urta eng ko'pi bilan qancha to'laydi? Zararning qancha qismini o'zingiz ko'tarasiz?\n\n3️⃣ Litsenziya va to'lov tartibi. Sug'urtachining litsenziyasi bormi? Hodisa yuz berganda qanday hujjatlar kerak, ariza qanday topshiriladi va to'lov qancha muddatda amalga oshiriladi?\n\nArzon narx o'z-o'zidan yomon emas. Faqat nimaga pul to'layotganingizni bilib oling.\n\nSaqlab qo'ying 📌 va polis tanlayotgan do'stingizga yuboring. Siz polis olishdan oldin shartnomani to'liq o'qiysizmi?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#polis",
+        "#franshiza",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#страховойполис",
+        "#uzbekistan"
+      ],
+      "sources": [
+        "https://zamin.uz/"
+      ]
+    }
   }
 ]
