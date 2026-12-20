@@ -2,9 +2,13 @@ name: Instagram autopilot
 
 on:
   schedule:
-    - cron: "0 15 * * 0"   # Sunday 20:00 Tashkent: research + learn + plan next week
-    - cron: "0 4 * * *"    # 09:00 Tashkent: post
-    - cron: "0 14 * * *"   # 19:00 Tashkent: post
+    # GitHub delays or drops scheduled runs at busy times (on the hour), so runs start a few
+    # minutes past and each post slot has a backup run 30 min later (it does nothing if already posted).
+    - cron: "23 15 * * 0"  # Sunday 20:23 Tashkent: research + learn + plan next week
+    - cron: "7 4 * * *"    # 09:07 Tashkent: post the 09:00 slot
+    - cron: "37 4 * * *"   # 09:37 backup
+    - cron: "7 14 * * *"   # 19:07 Tashkent: post the 19:00 slot
+    - cron: "37 14 * * *"  # 19:37 backup
   workflow_dispatch:
     inputs:
       command:
@@ -46,7 +50,7 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "c=${{ inputs.command }}" >> $GITHUB_OUTPUT
-          elif [ "${{ github.event.schedule }}" = "0 15 * * 0" ]; then
+          elif [ "${{ github.event.schedule }}" = "23 15 * * 0" ]; then
             echo "c=weekly" >> $GITHUB_OUTPUT
           else
             echo "c=post" >> $GITHUB_OUTPUT
