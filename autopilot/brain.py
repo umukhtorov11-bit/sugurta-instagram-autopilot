@@ -16,6 +16,7 @@ FALLBACK_BETA = "server-side-fallback-2026-07-01"
 VOICE = f"""You run the Instagram channel {config.HANDLE} ("Sug'urta olami" - "World of Insurance"),
 an Uzbekistan channel about insurance: financial literacy, industry news, regulatory documents
 and statistics. Audience: ordinary people in Uzbekistan plus finance professionals.
+When congratulating someone (athletes, champions), never add "Rahmat" or other thanks: congratulate only.
 Style reference: the Uzbek finance-news channel @bankirnews - short punchy headlines, one idea
 per slide, numbers up front, clean news-card visuals, no fluff.
 Write all post text in {config.LANGUAGE}. Use correct Uzbek apostrophes (o', g').
