@@ -1233,5 +1233,68 @@
     "published_at": "2026-12-21T07:25:53+00:00",
     "youtube_id": "kMpbdXf_vDk",
     "telegram_id": 104
+  },
+  {
+    "slot": "2026-12-21T15:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Grossmeyster 5 yurish oldinni o'ylaydi. Siz-chi?",
+    "post": {
+      "category": "literacy",
+      "topic": "Grossmeyster 5 yurish oldinni o'ylaydi. Siz-chi?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "chess pieces close up",
+          "text": "Grossmeyster *5 yurish* oldinni o'ylaydi. *Siz-chi?*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chessboard game tournament",
+          "text": "*Nodirbek*, Speed Chess Championship 2026 *chorak finali* bilan tabriklaymiz! Rahmat!",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands moving chess pieces",
+          "text": "Hayotda har bir dona — xavf: *avtomobil*, *uy*, sog'liq, sayohat",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chess king piece",
+          "text": "Oxirgi yurish — *polis*. U shohni, ya'ni *oilangizni* himoya qiladi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chessboard top view",
+          "text": "Oldindan o'ylang. *Saqlab qo'ying* va @sugurtaolami'ga obuna bo'ling",
+          "seconds": 4
+        }
+      ],
+      "caption": "Grossmeyster 5 yurish oldinni o'ylaydi. Siz o'z hayotingizda nechta yurish oldinni ko'rasiz? ♟️\n\nAvvalo, tabrik! Nodirbek Abdusattorov 2026-yilgi Speed Chess Championship musobaqasida chorak finalgacha yetib bordi. Ajoyib natija va O'zbekiston shaxmatini dunyoga tanitganingiz uchun rahmat, Nodirbek! 🇺🇿\n\nEndi shaxmat taxtasiga boshqacha qaraylik.\n\nHayotda ham har bir dona — bu xavf:\n🚗 Avtomobil — yo'ldagi kutilmagan holatlar\n🏠 Uy — yong'in, suv toshishi\n❤️ Sog'liq — kutilmagan davolanish xarajatlari\n✈️ Sayohat — chet elda kasallik yoki baxtsiz hodisa\n\nShaxmatda asosiy maqsad — shohni himoya qilish. Hayotda shoh — bu oilangiz.\n\nSug'urta polisi xavfni yo'q qilmaydi, lekin katta zarar kelganda oilangiz byudjetini himoya qiladi. Polis olishdan oldin nimani qoplashi va nimani qoplamasligini albatta o'qing.\n\nSizning taxtangizda qaysi dona hali himoyasiz? Izohlarda yozing va postni saqlab qo'ying 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#shaxmat",
+        "#NodirbekAbdusattorov",
+        "#Ozbekiston",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#шахматы"
+      ],
+      "sources": [
+        "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer",
+        "https://www.gazeta.uz/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "instagram_error": "Instagram API error on 17841480314520714/media: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'AVQwRIn3nfpZyMgc7Biicdj'}",
+    "done": true,
+    "published_at": "2026-12-21T10:01:37+00:00",
+    "youtube_id": "dSSwHLkp7_A",
+    "telegram_id": 106
   }
 ]
