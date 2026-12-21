@@ -278,7 +278,13 @@ def _push_media(folder_name: str):
     run("git", "add", f"media/{folder_name}")
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=config.ROOT).returncode:
         run("git", "commit", "-m", f"media: {folder_name}")
-        run("git", "push")
+        for attempt in range(4):  # another run (or a code update) may have pushed meanwhile
+            if subprocess.run(["git", "push"], cwd=config.ROOT).returncode == 0:
+                break
+            run("git", "pull", "--rebase", "--autostash")
+            time.sleep(3 * (attempt + 1))
+        else:
+            sys.exit("Could not push the media to GitHub")
     if config.PUBLIC_MEDIA_BASE:
         time.sleep(10)
         return config.PUBLIC_MEDIA_BASE.rstrip("/")
