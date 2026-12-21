@@ -1,6 +1,6 @@
 """Everything Claude does: research, plan, write, review, learn."""
 import json
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 import anthropic
 
@@ -210,6 +210,25 @@ fewer are brand-safe and well sourced). Keep facts exactly as in the notes.
 
 
 # 8. ANALYZE ------------------------------------------------------------------
+def check_condition(condition: str) -> "ConditionCheck":
+    """Web search: has this event (e.g. a match result) been confirmed yet?"""
+    from .models import ConditionCheck
+    prompt = f"""Now is {datetime.now(timezone.utc).isoformat(timespec='minutes')} UTC.
+Check with a web search whether this is CONFIRMED by reliable, current sources (official site, major news,
+live results): "{condition}".
+Answer yes only if the final result is reported. If the event has not finished yet or sources disagree,
+the answer is unknown. If the opposite result is confirmed, the answer is no."""
+    messages = [{"role": "user", "content": prompt}]
+    tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": 8}]
+    with client.beta.messages.stream(
+        model=config.MODEL, max_tokens=8000, betas=[FALLBACK_BETA], fallbacks="default",
+        output_config={"effort": "low"}, tools=tools, messages=messages,
+    ) as stream:
+        resp = stream.get_final_message()
+    notes = "\n".join(b.text for b in resp.content if b.type == "text")
+    return _parse(ConditionCheck, f"Condition: {condition}\n\nFindings:\n{notes}", effort="low")
+
+
 def learn(metrics: list[dict], old: str) -> str:
     if not metrics:
         return old

@@ -113,7 +113,7 @@ def _due_item(slot: str | None, previewing: bool = False):
             if key == slot:
                 return key, item
             continue
-        if previewing:
+        if previewing or item.get("condition"):  # conditional posts go out only via watch_conditions()
             continue
         when = datetime.fromisoformat(key).replace(tzinfo=TZ)
         # GitHub often starts scheduled runs late or skips them, so a run may also take a slot
@@ -123,7 +123,7 @@ def _due_item(slot: str | None, previewing: bool = False):
     # A manual run with no slot means "the next planned post that hasn't gone out yet".
     if not slot and (previewing or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"):
         pending = sorted((f"{i['date']}T{i['time']}", i) for i in plan
-                         if f"{i['date']}T{i['time']}" not in done
+                         if f"{i['date']}T{i['time']}" not in done and not i.get("condition")
                          and datetime.fromisoformat(f"{i['date']}T{i['time']}").replace(tzinfo=TZ) > now - timedelta(hours=3))
         if pending:
             print(f"Manual run: next planned post ({pending[0][0]})")
@@ -239,6 +239,37 @@ def post(slot: str | None, preview: bool = False, reuse_text: bool = False):
         label = "PREVIEW" if preview else "DRY RUN"
         print(f"{label} - made {[p.name for p in media]} in media/{folder_name}; nothing was published")
     _append_history(record)
+
+
+def watch_conditions():
+    """Posts prepared for an event (e.g. "X wins the match") go out as soon as the event is confirmed,
+    and never if the opposite happens. Checked on every posting run until the item's deadline."""
+    if not config.LIVE:
+        return
+    plan = _load(PLAN, [])
+    for item in plan:
+        if not item.get("condition") or item.get("status") in ("expired", "cancelled", "posted"):
+            continue
+        key = f"{item['date']}T{item['time']}"
+        if item.get("status") == "publishing":  # confirmed earlier, publishing failed: try again
+            pass
+        elif datetime.now(TZ) > datetime.fromisoformat(item["deadline"]).replace(tzinfo=TZ):
+            item["status"] = "expired"
+            print(f"Conditional post {key} expired: never confirmed")
+        elif item.get("not_before") and datetime.now(TZ) < datetime.fromisoformat(item["not_before"]).replace(tzinfo=TZ):
+            continue  # the event can't be over yet
+        else:
+            check = brain.check_condition(item["condition"])
+            print(f"Condition for {key}: {check.answer} - {check.evidence}")
+            if check.answer == "unknown":
+                continue
+            item["evidence"] = check.evidence
+            item["status"] = "cancelled" if check.answer == "no" else "publishing"
+        _save(PLAN, plan)
+        if item["status"] == "publishing":
+            post(key)
+            item["status"] = "posted"
+            _save(PLAN, plan)
 
 
 def crosspost_sync():
@@ -363,6 +394,10 @@ def main():
         print("Built", out, "| title:", youtube.title_for(rec["post"], (folder / "caption.txt").read_text()))
     else:
         post(a.slot)
+        try:
+            watch_conditions()
+        except Exception as e:
+            print(f"::warning::conditional post check failed: {e}")
         crosspost_sync()
 
 

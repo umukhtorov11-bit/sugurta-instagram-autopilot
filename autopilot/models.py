@@ -76,3 +76,8 @@ class ClipChoice(BaseModel):
 class Review(BaseModel):
     approved: bool
     issues: List[str] = Field(description="Concrete problems; empty if approved")
+
+
+class ConditionCheck(BaseModel):
+    answer: Literal["yes", "no", "unknown"] = Field(description="yes = confirmed true by reliable sources; no = confirmed false; unknown = not decided yet or unclear")
+    evidence: str = Field(description="One or two sentences with the result found and its source URL")

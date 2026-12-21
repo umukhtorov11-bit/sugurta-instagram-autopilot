@@ -305,5 +305,29 @@
         "note": "Pills or tablets in a pack. Not a syringe. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "time": "23:30",
+    "category": "literacy",
+    "format": "reel",
+    "trend": true,
+    "owner": true,
+    "topic": "Tabriklaymiz: Javohir Sindarov Speed Chess yarim finalida",
+    "angle": "Congratulate Sindarov, then: champions plan ahead, so should you",
+    "source_urls": [],
+    "brief": "PREPARED IN ADVANCE: this Reel is published ONLY after Javokhir Sindarov's win over Alireza Firouzja is confirmed, so write it as a congratulation on a win that has happened. Do NOT give a score or any detail of the games (unknown in advance). Facts you may use: Javokhir (Javohir) Sindarov, Uzbek grandmaster and the 19th world chess champion, beat Alireza Firouzja in the quarterfinal of Chess.com's Speed Chess Championship 2026 (night of 21-22 December, online) and goes to the semifinal (semifinals and final in London, February 2027). Sources: https://uza.uz/uz/posts/speed-chess-chorak-finalida-sindarov-bugun-firuzzha-bilan-kuch-sinashadi_961666 , https://zamin.uz/en/sport/230062-javohir-sindarov-defeated-another-chess-giant-at-the-speed-chess-championship.html\nRULES: Scene 1 is ONLY the congratulation (his name, 'Tabriklaymiz!', semifinal) with no mention of insurance, so it never looks like he endorses us. The insurance lesson starts in a separate scene and must not mention him: champions think several moves ahead -> in life too, plan ahead for risks (car, home, health, travel) -> a policy is the move made in advance. End card: 'Sug'urta Olami' + follow. 4-5 scenes, 3-5 s each, on-screen texts in Uzbek Latin. Caption: short congratulation first (no insurance in the first paragraph), then the lesson, then a question to followers. Hashtags: #Sindarov #shaxmat #SpeedChess #Ozbekiston #sugurta #sugurtaolami. No people other than Sindarov's photo; other scenes: chess pieces and boards only.",
+    "condition": "Javokhir Sindarov won his Speed Chess Championship 2026 quarterfinal match against Alireza Firouzja (played 21-22 December 2026)",
+    "not_before": "2026-12-22T00:30",
+    "deadline": "2026-12-22T12:00",
+    "images": [
+      {
+        "match": "Sindarov",
+        "source": "commons:Javokhir Sindarov",
+        "person": "Javokhir Sindarov",
+        "cover": true,
+        "note": "Must clearly show Javokhir Sindarov (Uzbek chess grandmaster). Freely licensed only."
+      }
+    ]
   }
 ]
