@@ -1296,5 +1296,84 @@
     "published_at": "2026-12-21T10:01:37+00:00",
     "youtube_id": "dSSwHLkp7_A",
     "telegram_id": 106
+  },
+  {
+    "slot": "2026-12-21T19:00",
+    "category": "news",
+    "format": "video_carousel",
+    "topic": "Markaziy bank asosiy stavkani 14% darajasida saqladi",
+    "post": {
+      "category": "news",
+      "topic": "Markaziy bank asosiy stavkani 14% darajasida saqladi",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "landmark",
+          "title": "Asosiy stavka o'zgarmadi: yillik 14%",
+          "body": "Markaziy bank boshqaruvi 16-dekabr kuni asosiy stavkani yillik 14% darajasida saqlab qolishga qaror qildi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "chart-line",
+          "title": "Inflyatsiya 7%, bazaviy inflyatsiya 5,6%",
+          "body": "Noyabrda yillik inflyatsiya 7% ga yetdi. Sababi: ayrim tartibga solinadigan narxlarning oshishi. Bazaviy inflyatsiya 5,6% da qoldi. 2026-yil oxiri uchun prognoz taxminan 7%.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "wallet",
+          "title": "Oddiy odam uchun nimani anglatadi?",
+          "body": "Omonat yoki jamg'arma foizini inflyatsiya bilan solishtiring: real daromad taxminan foiz minus inflyatsiya. Foiz 7% dan past bo'lsa, pulingizning xarid qobiliyati kamayadi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "newspaper",
+          "title": "Manba",
+          "body": "Gazeta.uz, 2026-yil 16-dekabr. Ma'lumot tanishish uchun berilgan, investitsiya maslahati emas.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "bank building exterior",
+          "text": "Markaziy bank asosiy stavkani *14%* darajasida saqladi",
+          "seconds": 6
+        }
+      ],
+      "caption": "Asosiy stavka – 14%, inflyatsiya – 7%. Jamg'armangiz uchun bu nima degani?\n\nMarkaziy bank 16-dekabr kuni asosiy stavkani yillik 14% darajasida saqlab qoldi.\n\nNoyabrda yillik inflyatsiya 7% ga yetdi – ayrim tartibga solinadigan narxlar oshgani sababli. Bazaviy inflyatsiya esa 5,6% da qoldi. 2026-yil oxiri uchun prognoz – taxminan 7%.\n\nOddiy qoida: omonat yoki jamg'arma foizini inflyatsiya bilan solishtiring. Real daromad taxminan foiz minus inflyatsiyaga teng. Foiz inflyatsiyadan past bo'lsa, pulingizning xarid qobiliyati kamayadi.\n\nBu ma'lumot tanishish uchun, investitsiya maslahati emas.\n\nManba: Gazeta.uz\n\nSiz jamg'armangiz foizini inflyatsiya bilan solishtirib ko'rganmisiz? Postni saqlab qo'ying va do'stlaringizga ulashing!",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#markaziybank",
+        "#asosiystavka",
+        "#inflyatsiya",
+        "#moliyaviysavodxonlik",
+        "#uzbekistan",
+        "#ключеваяставка",
+        "#инфляция",
+        "#страхование"
+      ],
+      "sources": [
+        "https://www.gazeta.uz/oz/2026/12/16/stavka/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "instagram_error": "Instagram API error on 17841480314520714/media: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'ABFMG_6F81Xfrz5aPOwgebq'}",
+    "done": true,
+    "published_at": "2026-12-21T14:06:00+00:00",
+    "telegram_id": 107
   }
 ]
