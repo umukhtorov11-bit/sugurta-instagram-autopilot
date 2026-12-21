@@ -277,7 +277,8 @@ def _credit(d, credit: str, w: int, y: int):
     if credit:
         f = font(22, "Medium")
         txt = credit if len(credit) <= 70 else credit[:67] + "..."
-        d.text((w - 60 - d.textlength(txt, font=f), y), txt, font=f, fill=(225, 232, 245))
+        d.text((w - 60 - d.textlength(txt, font=f), y), txt, font=f, fill=(235, 240, 250),
+               stroke_width=2, stroke_fill=(8, 27, 56))  # readable on bright photos too
 
 
 def video_overlay(text: str, w: int, h: int, show_arrows: bool = True, credit: str = "") -> Image.Image:
