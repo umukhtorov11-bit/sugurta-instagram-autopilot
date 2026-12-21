@@ -2061,5 +2061,60 @@
     "published_at": "2026-12-21T16:01:09+00:00",
     "youtube_id": "MF4UaxS2yZ4",
     "telegram_id": 113
+  },
+  {
+    "slot": "2026-12-21T23:30",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Tabriklaymiz: Javohir Sindarov Speed Chess yarim finalida",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Tabriklaymiz: Javohir Sindarov Speed Chess yarim finalida",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "chess board pieces closeup",
+          "text": "*Javohir Sindarov* Speed Chess *yarim finalida*! Tabriklaymiz!",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chess pieces strategy board",
+          "text": "Chempionlar *bir necha yurish* oldinga o'ylaydi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chess board pieces moving",
+          "text": "Hayotda ham xavflarni oldindan rejalang: *avtomobil, uy, sog'liq, sayohat*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chess king piece board",
+          "text": "Sug'urta polisi – *oldindan qilingan* yurish",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chess pieces dark board",
+          "text": "*Sug'urta Olami* – foydali bo'lsa, kuzatib boring!",
+          "seconds": 4
+        }
+      ],
+      "caption": "Tabriklaymiz, Javohir Sindarov! ♟\n\nO'zbek grossmeysteri, 19-jahon chempioni Javohir Sindarov Chess.com'ning Speed Chess Championship 2026 chorak finalida Alireza Firuzjani mag'lub etib, yarim finalga chiqdi. Yarim final va final 2027-yil fevralida Londonda bo'lib o'tadi. Omad yor bo'lsin!\n\nShaxmatdan bir saboq: kuchli o'yinchilar bir necha yurish oldinga o'ylaydi.\n\nHayotda ham shunday. Avtomobil, uy, sog'liq, sayohat – har birida kutilmagan xavf bor. Ularni oldindan o'ylab qo'ygan odam qiyin vaziyatda xotirjamroq bo'ladi.\n\nSug'urta polisi – xuddi oldindan qilingan yurish. Uni kerak bo'lganda emas, undan oldin o'ylash kerak.\n\nSiz qaysi xavf uchun \"yurishni\" oldindan qilib qo'ygansiz? Izohlarda yozing 👇",
+      "hashtags": [
+        "#Sindarov",
+        "#shaxmat",
+        "#SpeedChess",
+        "#Ozbekiston",
+        "#sugurta",
+        "#sugurtaolami"
+      ],
+      "sources": [
+        "https://uza.uz/uz/posts/speed-chess-chorak-finalida-sindarov-bugun-firuzzha-bilan-kuch-sinashadi_961666",
+        "https://zamin.uz/en/sport/230062-javohir-sindarov-defeated-another-chess-giant-at-the-speed-chess-championship.html"
+      ]
+    }
   }
 ]
