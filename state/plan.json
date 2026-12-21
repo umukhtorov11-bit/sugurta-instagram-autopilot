@@ -208,9 +208,8 @@
     "images": [
       {
         "scene": 1,
-        "source": "pixabay:dented car door|car dent|damaged car|car accident damage",
-        "note": "This scene is ABOUT a damaged/dented car. Accept any car with visible body damage. Reject only people, blood, or foreign licence plates clearly readable.",
-        "cover": false
+        "source": "pixabay:car dent|dented car|car door dent|scratched car|damaged car",
+        "note": "This scene is ABOUT a parked car with a dent or body damage. The damage must be clearly visible; reject clean undamaged cars and abstract reflections. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
       }
     ],
     "date": "2026-12-22",
@@ -241,7 +240,35 @@
     "format": "reel",
     "source_urls": [],
     "trend": true,
-    "owner": true
+    "owner": true,
+    "images": [
+      {
+        "scene": 0,
+        "source": "pixabay:frozen windshield|frost car window|icy car|snow car",
+        "note": "A frosted or icy car windscreen. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic.",
+        "cover": true
+      },
+      {
+        "scene": 1,
+        "source": "pixabay:car battery|battery car engine|car engine",
+        "note": "A car battery or engine bay. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+      },
+      {
+        "scene": 2,
+        "source": "pixabay:fuel pump|petrol station|gas station nozzle|fuel gauge",
+        "note": "Fuel nozzle, petrol pump or fuel gauge. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+      },
+      {
+        "scene": 3,
+        "source": "pixabay:ice scraper|scraping ice windshield|frozen windshield|frost glass",
+        "note": "Ice on a car window or scraping it. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+      },
+      {
+        "scene": 4,
+        "source": "pixabay:handbrake|car interior|parking brake|gear stick",
+        "note": "Car interior, handbrake or gear lever. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+      }
+    ]
   },
   {
     "time": "18:30",
@@ -253,6 +280,19 @@
     "format": "reel",
     "source_urls": [],
     "trend": true,
-    "owner": true
+    "owner": true,
+    "images": [
+      {
+        "scene": 0,
+        "source": "pixabay:thermometer tea|cold flu tea|tissues thermometer|thermometer|herbal tea",
+        "note": "Cold and flu season objects: thermometer, tissues, hot tea, lemon. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic.",
+        "cover": true
+      },
+      {
+        "scene": 4,
+        "source": "pixabay:pills|tablets|medicine pills|blister pack",
+        "note": "Pills or tablets in a pack. Not a syringe. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+      }
+    ]
   }
 ]

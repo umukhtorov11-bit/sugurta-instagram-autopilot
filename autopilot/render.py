@@ -1,5 +1,6 @@
 """7. DESIGN VISUALS: turn slide text into branded 1080x1350 news cards."""
 import json
+import re
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -214,8 +215,17 @@ def logo(draw, x: int, y: int, size: int = 34, anchor_right: bool = False):
     draw.text((x + size * 1.35 + 14, y), config.BRAND_NAME, font=tf, fill=C["text"])
 
 
+_EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D\u20E3]")
+
+
+def no_emoji(text: str) -> str:
+    """The brand font has no emoji (they would show as empty boxes), so on-image text drops them."""
+    return re.sub(r"\s{2,}", " ", _EMOJI.sub("", text)).strip()
+
+
 def _highlight_tokens(text: str):
     """'Taksi *kredit ta'tili*:' -> words, each a list of (piece, highlighted)."""
+    text = no_emoji(text)
     words, on = [], False
     for raw in text.split():
         pieces = []
