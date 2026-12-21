@@ -108,7 +108,9 @@ def _due_item(slot: str | None, previewing: bool = False):
         if previewing:
             continue
         when = datetime.fromisoformat(key).replace(tzinfo=TZ)
-        if timedelta(0) <= now - when <= timedelta(hours=3):
+        # GitHub often starts scheduled runs late or skips them, so a run may also take a slot
+        # starting within the next EARLY_MINUTES; post() then waits for the exact time.
+        if -timedelta(minutes=config.EARLY_MINUTES) <= now - when <= timedelta(hours=3):
             return key, item
     # A manual run with no slot means "the next planned post that hasn't gone out yet".
     if not slot and (previewing or os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"):
@@ -192,6 +194,11 @@ def post(slot: str | None, preview: bool = False):
 
     # SCHEDULE & POST
     if live:
+        wait = (datetime.fromisoformat(key).replace(tzinfo=TZ) - datetime.now(TZ)).total_seconds()
+        if wait > 0:
+            import time
+            print(f"Ready early: waiting {wait / 60:.0f} min to publish at {key}")
+            time.sleep(wait)
         base = _push_media(folder_name)
         urls = [f"{base}/{folder_name}/{p.name}" for p in media]
         if fmt == "reel":

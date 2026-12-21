@@ -28,6 +28,8 @@ POST_TIMES = os.getenv("POST_TIMES", "09:00,19:00").split(",")
 # Extra daily "trend" Reels (found every night, posted the next day at these times)
 TREND_REELS_PER_DAY = int(os.getenv("TREND_REELS_PER_DAY", "3"))
 TREND_TIMES = os.getenv("TREND_TIMES", "12:00,15:00,21:00").split(",")
+# A posting run that starts up to this many minutes before a slot prepares it and publishes on time.
+EARLY_MINUTES = int(os.getenv("EARLY_MINUTES", "40"))
 # Content mix used by the planner (share of posts per week).
 CONTENT_MIX = {
     "news": 0.35,        # industry news

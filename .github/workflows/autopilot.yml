@@ -6,7 +6,7 @@ on:
     # whatever plan slot is due (up to 3 h late), so a skipped run is caught by the next one.
     - cron: "23 15 * * 0"  # Sunday 20:23 Tashkent: research + learn + plan next week
     - cron: "23 17 * * *"  # 22:23 Tashkent daily: find trends, prepare tomorrow's trend Reels
-    - cron: "7 * * * *"    # hourly: post what is due
+    - cron: "7,37 * * * *" # twice an hour: post what is due (a run up to 40 min early waits for the slot)
   workflow_dispatch:
     inputs:
       command:
@@ -24,7 +24,7 @@ concurrency: autopilot
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 80
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
