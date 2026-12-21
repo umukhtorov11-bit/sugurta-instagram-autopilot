@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "preview (build next post, never publishes), post, trends, weekly, accounts or crosspost (YouTube + Telegram)"
+        description: "preview (build next post, never publishes), post, trends, weekly, accounts, crosspost (YouTube + Telegram) or rerender (new visuals for a preview, same text)"
         default: "post"
       slot:
         description: "Optional slot YYYY-MM-DDTHH:MM (empty = next planned post)"

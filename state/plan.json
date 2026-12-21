@@ -207,9 +207,20 @@
     "brief": "SCRIPT FROM THE CHANNEL OWNER. Follow it closely: use these on-screen texts (Uzbek Latin, keep the wording, fix only obvious typos, mark 1-3 key words per scene with *asterisks*), this order of scenes and this caption. Use exactly the hashtags given (as the hashtags list, not inside the caption). Remove any [telefon / havola] or [havola] placeholder. The facts in this script were checked by the channel owner, who follows the news: do not reject it for missing source links, and do not add any new facts, numbers or claims. VISUALS: no people's faces at all - replace every shot of a person with an object or place shot (cars, road, window, objects, hands at most). Each scene 3-5 seconds.\n\nScenes:\n1. Calm morning, parked cars on a quiet residential street (no people). Text: \"Mashinangiz shunchaki turgan edi. Ertalab chiqsangiz, mana bu 😳\"\n2. Close-up of a dented car door / damaged parked car. Text: \"Kechasi kimdir urib ketibdi\"\n3. Car keys / documents on a desk. Text: \"Kim to'laydi? 3 qadam:\"\n4. Text: \"1. Hech narsani qo'zg'atmang, YPX ga va sug'urtachiga xabar bering\"\n5. Phone taking a photo of a car / security camera. Text: \"2. Suratga oling, kamera yozuvlarini so'rang\"\n6. Text: \"3. Aybdorning OSAGO'si to'laydi. Aybdor topilmasa, sizni KASKO qutqaradi\"\n7. End card: \"Sug'urta Olami: siz yo'qligingizda ham\"\nCaption: Kecha Toshkentdagi avariyada yo'l chetida turgan 8 ga yaqin mashina zarar ko'rdi. Egalari hatto rulda ham emas edi. Mashinangiz turgan joyda zarar ko'rsa nima qilish kerakligini saqlab qo'ying 👇\nHashtags: #avariya #toshkent #osago #kasko #mashina #sugurta #sugurtaolami\nDo not mention a \"race\" (not confirmed by police). Do not mention injured people.",
     "images": [
       {
+        "scene": 0,
+        "source": "pixabay:parked cars street|parked car|cars parked residential|car parking morning",
+        "note": "Parked cars on a street or in a yard, calm morning. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic.",
+        "cover": true
+      },
+      {
         "scene": 1,
-        "source": "pixabay:car dent|dented car|car door dent|scratched car|damaged car",
-        "note": "This scene is ABOUT a parked car with a dent or body damage. The damage must be clearly visible; reject clean undamaged cars and abstract reflections. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+        "source": "pixabay:car crash damage|crashed car|car accident|dented car|car dent",
+        "note": "This scene is ABOUT a damaged car: dents, crushed bumper or door must be clearly visible. Reject undamaged cars and abstract reflections. No injured people. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+      },
+      {
+        "scene": 4,
+        "source": "pixabay:security camera|cctv camera|surveillance camera",
+        "note": "A security / CCTV camera. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
       }
     ],
     "date": "2026-12-22",
@@ -244,14 +255,14 @@
     "images": [
       {
         "scene": 0,
-        "source": "pixabay:frozen windshield|frost car window|icy car|snow car",
-        "note": "A frosted or icy car windscreen. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic.",
+        "source": "pixabay:car covered in snow|snow covered car|car in snow|winter car",
+        "note": "A car covered with snow or frost in winter. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic.",
         "cover": true
       },
       {
         "scene": 1,
-        "source": "pixabay:car battery|battery car engine|car engine",
-        "note": "A car battery or engine bay. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+        "source": "pixabay:car battery|jumper cables|car engine",
+        "note": "A car battery, jumper cables or engine bay. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
       },
       {
         "scene": 2,
@@ -260,8 +271,8 @@
       },
       {
         "scene": 3,
-        "source": "pixabay:ice scraper|scraping ice windshield|frozen windshield|frost glass",
-        "note": "Ice on a car window or scraping it. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+        "source": "pixabay:ice crystals glass|frozen window|frost window|ice windshield",
+        "note": "Ice or frost on glass / a car window. Must look frozen, not rain. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
       },
       {
         "scene": 4,

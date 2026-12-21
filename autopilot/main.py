@@ -4,6 +4,7 @@
   python -m autopilot.main post     # create, check and publish the post due now
   python -m autopilot.main post --slot 2026-12-22T09:00   # a specific slot (testing)
   python -m autopilot.main preview  # build the next post without publishing; the live run then posts it as is
+  python -m autopilot.main rerender --slot 2026-12-22T09:00  # rebuild a preview's visuals, same text
   python -m autopilot.main trends   # nightly: add 2-3 trend Reels for tomorrow and pre-build them
   python -m autopilot.main accounts # show the Instagram account(s) the token can use (IG_USER_ID)
   python -m autopilot.main refresh-token  # print a renewed 60-day token (Instagram user tokens only)
@@ -139,7 +140,8 @@ def _approved_preview(key: str):
     return None
 
 
-def post(slot: str | None, preview: bool = False):
+def post(slot: str | None, preview: bool = False, reuse_text: bool = False):
+    """reuse_text (preview only): keep the approved text of the last preview and only rebuild the visuals."""
     live = config.LIVE and not preview
     key, item = _due_item(slot, previewing=preview)
     if not item:
@@ -163,19 +165,26 @@ def post(slot: str | None, preview: bool = False):
         briefing = BRIEF.read_text() if BRIEF.exists() else ""
         if item.get("brief"):  # trend Reels carry their own facts and sources
             briefing = item["brief"] + "\n\n" + briefing
-        # 4-5. WRITE  ->  6. AUTO CHECK (up to two rewrites)
-        feedback, draft, review = None, None, None
-        for _attempt in range(3):
-            draft = brain.write_post(item, briefing, feedback)
-            review = brain.review_post(draft, briefing)
-            if review.approved:
-                break
-            feedback = (feedback or []) + review.issues  # keep earlier fixes in view
-        record = {"slot": key, "live": live, "preview": preview, "category": item["category"],
-                  "format": fmt, "topic": item["topic"], "approved": review.approved,
-                  "issues": review.issues, "post": draft.model_dump()}
-        if not review.approved:
-            print("Skipped: failed the quality check:", review.issues)
+        old_prev = _approved_preview(key) if reuse_text else None
+        if old_prev:
+            print(f"Rebuilding the visuals of {key} with its approved text")
+            draft = Post(**old_prev["post"])
+            record = {k: old_prev[k] for k in ("slot", "category", "format", "topic", "post")}
+            record.update(live=False, preview=True, approved=True, issues=[])
+        else:
+            # 4-5. WRITE  ->  6. AUTO CHECK (up to two rewrites)
+            feedback, draft, review = None, None, None
+            for _attempt in range(3):
+                draft = brain.write_post(item, briefing, feedback)
+                review = brain.review_post(draft, briefing)
+                if review.approved:
+                    break
+                feedback = (feedback or []) + review.issues  # keep earlier fixes in view
+            record = {"slot": key, "live": live, "preview": preview, "category": item["category"],
+                      "format": fmt, "topic": item["topic"], "approved": review.approved,
+                      "issues": review.issues, "post": draft.model_dump()}
+        if not record["approved"]:
+            print("Skipped: failed the quality check:", record["issues"])
             _append_history(record)
             return
         # 7. DESIGN VISUALS (images and/or video)
@@ -325,7 +334,7 @@ def _append_history(record):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=["weekly", "post", "preview", "trends", "accounts", "refresh-token", "youtube", "crosspost", "short"])
+    ap.add_argument("command", choices=["weekly", "post", "preview", "trends", "accounts", "refresh-token", "youtube", "crosspost", "short", "rerender"])
     ap.add_argument("--slot", help="YYYY-MM-DDTHH:MM to force a specific plan slot")
     a = ap.parse_args()
     if a.command == "accounts":
@@ -341,6 +350,8 @@ def main():
         trends()
     elif a.command == "preview":
         post(a.slot, preview=True)
+    elif a.command == "rerender":  # new footage/photos for a preview, same approved text (no writing cost)
+        post(a.slot, preview=True, reuse_text=True)
     elif a.command in ("youtube", "crosspost"):
         crosspost_sync()
     elif a.command == "short":
