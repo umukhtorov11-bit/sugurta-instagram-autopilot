@@ -327,6 +327,26 @@
         "person": "Javokhir Sindarov",
         "cover": true,
         "note": "Pick a photo whose file name names Javokhir Sindarov (the files are search results for him). A clear, well-lit portrait or him at the board. Freely licensed only."
+      },
+      {
+        "match": "Chempionlar",
+        "source": "pixabay:chess knight|chess pieces|chess",
+        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
+      },
+      {
+        "match": "Hayotda",
+        "source": "pixabay:chessboard game|chess board|chess strategy",
+        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
+      },
+      {
+        "match": "polisi",
+        "source": "pixabay:chess king|checkmate|chess king piece",
+        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
+      },
+      {
+        "match": "Olami",
+        "source": "pixabay:chess pieces dark|chess pawn|chess",
+        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
       }
     ]
   },
@@ -351,6 +371,26 @@
         "person": "Javokhir Sindarov",
         "cover": true,
         "note": "Pick a photo whose file name names Javokhir Sindarov (the files are search results for him). A clear, well-lit portrait or him at the board. Freely licensed only."
+      },
+      {
+        "match": "Chempionlar",
+        "source": "pixabay:chess knight|chess pieces|chess",
+        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
+      },
+      {
+        "match": "Hayotda",
+        "source": "pixabay:chessboard game|chess board|chess strategy",
+        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
+      },
+      {
+        "match": "polisi",
+        "source": "pixabay:chess king|checkmate|chess king piece",
+        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
+      },
+      {
+        "match": "Olami",
+        "source": "pixabay:chess pieces dark|chess pawn|chess",
+        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
       }
     ]
   }
