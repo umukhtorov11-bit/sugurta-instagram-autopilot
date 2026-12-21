@@ -2226,5 +2226,62 @@
     "preview": true,
     "approved": true,
     "issues": []
+  },
+  {
+    "slot": "2026-12-21T23:31",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Faxrlanamiz: Javohir Sindarov Speed Chess chorak finalida",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Faxrlanamiz: Javohir Sindarov Speed Chess chorak finalida",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "chess king piece board",
+          "text": "*Faxrlanamiz!* Javohir Sindarov Speed Chess *chorak finalida* – dunyoning top-8 taligida!",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chess pieces strategy closeup",
+          "text": "Chempionlar bir necha *yurish oldinga* o'ylaydi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chess board pieces moving",
+          "text": "Hayotda ham xavflar bor: *avtomobil*, uy, *sog'liq*, sayohat",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chess checkmate king board",
+          "text": "Sug'urta polisi – xavfdan *oldin qilingan yurish*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chess pieces dark board",
+          "text": "*Sug'urta Olami* – obuna bo'ling va *saqlab qo'ying*",
+          "seconds": 4
+        }
+      ],
+      "caption": "Faxrlanamiz! Javohir Sindarov – dunyoning eng kuchli 8 nafar tezkor shaxmatchisi qatorida! 🇺🇿♟\n\nO'zbek grossmeysteri, 19-jahon shaxmat chempioni Chess.com Speed Chess Championship 2026 turnirida chorak finalgacha yetib bordi. 1/8 finalda u Fabiano Karuanani 13,5:8,5 hisobida mag'lub etgandi. Tabriklaymiz, Javohir! Butun O'zbekiston siz bilan faxrlanadi.\n\n—\n\nShaxmatdan bir saboq: kuchli o'yinchi faqat bugungi yurishni emas, bir necha yurish oldinni o'ylaydi.\n\nHayotda ham shunday. Avtohalokat, uyga yetgan zarar, kutilmagan kasallik yoki safardagi muammo – bularni oldindan bilib bo'lmaydi, lekin ularga oldindan tayyorlanish mumkin.\n\nSug'urta polisi – aynan shunday \"oldindan qilingan yurish\". Xavf yuz bermasidan oldin qaror qabul qilasiz, oqibatlarini esa yengillashtirasiz.\n\nSiz hayotingizda qaysi xavfga oldindan tayyorgarlik ko'rgansiz? Izohlarda yozing 👇",
+      "hashtags": [
+        "Sindarov",
+        "shaxmat",
+        "SpeedChess",
+        "Ozbekiston",
+        "sugurta",
+        "sugurtaolami",
+        "шахматы",
+        "страхование"
+      ],
+      "sources": [
+        "https://uza.uz/uz/posts/speed-chess-chorak-finalida-sindarov-bugun-firuzzha-bilan-kuch-sinashadi_961666",
+        "https://zamin.uz/en/sport/230062-javohir-sindarov-defeated-another-chess-giant-at-the-speed-chess-championship.html"
+      ]
+    }
   }
 ]
