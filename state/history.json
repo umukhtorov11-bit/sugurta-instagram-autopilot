@@ -1131,5 +1131,46 @@
         "https://www.gazeta.uz/oz/2026/12/16/stavka/"
       ]
     }
+  },
+  {
+    "slot": "2026-12-21T09:00",
+    "category": "regulation",
+    "format": "reel",
+    "topic": "Ishsizlik sug‘urtasi loyihasi: 2029-yilda 3 viloyatda sinov, 2031-yildan butun mamlakatda",
+    "post": {
+      "category": "regulation",
+      "topic": "Ishsizlik sug‘urtasi loyihasi: 2029-yilda 3 viloyatda sinov, 2031-yildan butun mamlakatda",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "",
+          "text": "2031-yildan O'zbekistonda ishsizlik sug'urtasi joriy etilishi mumkin",
+          "seconds": 5
+        }
+      ],
+      "caption": "2031-yildan O'zbekistonda ishsizlik sug'urtasi joriy etilishi mumkin. Lekin bu hali qaror emas, loyiha.\n\nMilliy ijtimoiy himoya agentligi 11-dekabr kuni 2027–2033-yillarga mo'ljallangan ijtimoiy himoya strategiyasi bo'yicha Prezident farmoni loyihasini e'lon qildi.\n\nLoyihada nima bor:\n🔹 2029-yil: 3 ta viloyatda sinov tariqasida joriy etish\n🔹 2031-yil: butun mamlakat bo'ylab ishga tushirish\n🔹 Ishsizlik to'lovi insonning sug'urta staji va oldingi ish haqiga bog'liq bo'ladi\n🔹 2033-yilgacha ijtimoiy sug'urta qamrovini iqtisodiy faol aholining 61% dan 75% gacha oshirish\n\nMuhim: hujjat jamoatchilik muhokamasida, takliflar 25-dekabrgacha qabul qilinadi. Yakuniy matn va muddatlar o'zgarishi mumkin.\n\nSizningcha, ishsizlik to'lovi ish haqi va stajga bog'liq bo'lishi adolatlimi? Fikringizni izohlarda yozing va postni saqlab qo'ying 👇\n\n#sugurtaolami #sugurta #ishsizliksugurtasi #ijtimoiyhimoya #ijtimoiysugurta #страхование #безработица #социальноестрахование",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#ishsizliksugurtasi",
+        "#ijtimoiyhimoya",
+        "#ijtimoiysugurta",
+        "#страхование",
+        "#безработица",
+        "#социальноестрахование"
+      ],
+      "sources": [
+        "https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "instagram_error": "Instagram API error on 17841480314520714/media: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'AgKzHkz3nkidYMmym0ngZxb'}",
+    "done": true,
+    "published_at": "2026-12-21T06:06:18+00:00",
+    "youtube_id": "WWwFKLGo7cA",
+    "telegram_id": 103
   }
 ]
