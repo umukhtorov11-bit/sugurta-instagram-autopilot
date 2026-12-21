@@ -42,7 +42,11 @@ def weekly():
         cutoff = (datetime.now(TZ) - timedelta(days=30)).isoformat()
         for h in history:
             if h.get("media_id") and h["slot"] >= cutoff:
-                h["stats"] = instagram.insights(h["media_id"])
+                try:
+                    h["stats"] = instagram.insights(h["media_id"])
+                except Exception as e:  # keep planning even if Instagram is unreachable
+                    print(f"::warning::Instagram stats unavailable: {e}")
+                    break
         _save(HISTORY, history)
     metrics = [{k: h.get(k) for k in ("slot", "category", "format", "topic", "stats")} for h in history[-60:] if h.get("stats")]
     learnings = brain.learn(metrics, LEARN.read_text() if LEARN.exists() else "")
@@ -89,7 +93,7 @@ def trends():
 def _due_item(slot: str | None, previewing: bool = False):
     plan = _load(PLAN, [])
     history = _load(HISTORY, [])
-    published = {h["slot"] for h in history if h.get("media_id")}
+    published = {h["slot"] for h in history if h.get("media_id") or h.get("done")}
     if previewing or not config.LIVE:
         # trial/preview: skip slots already published or already made in this mode
         # preview: only published slots are off-limits, so running preview again rebuilds the next post
@@ -203,13 +207,21 @@ def post(slot: str | None, preview: bool = False):
             time.sleep(wait)
         base = _push_media(folder_name)
         urls = [f"{base}/{folder_name}/{p.name}" for p in media]
-        if fmt == "reel":
-            cover = folder / "cover.jpg"
-            cover_url = f"{base}/{folder_name}/cover.jpg" if cover.exists() else None
-            record["media_id"] = instagram.publish_reel(urls[0], caption, cover_url)
-        else:
-            record["media_id"] = instagram.publish(urls, caption)
-        print("Published:", record["media_id"])
+        try:
+            if fmt == "reel":
+                cover = folder / "cover.jpg"
+                cover_url = f"{base}/{folder_name}/cover.jpg" if cover.exists() else None
+                record["media_id"] = instagram.publish_reel(urls[0], caption, cover_url)
+            else:
+                record["media_id"] = instagram.publish(urls, caption)
+            print("Published on Instagram:", record["media_id"])
+        except Exception as e:
+            # Instagram down or blocked: the post still goes out on the other channels on schedule
+            if not (telegram.enabled() or youtube.enabled()):
+                raise
+            record["instagram_error"] = str(e)[:300]
+            print(f"::warning::Instagram publish failed, posting to the other channels only: {e}")
+        record["done"] = True
         record["published_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     else:
         label = "PREVIEW" if preview else "DRY RUN"
@@ -235,7 +247,7 @@ def crosspost_sync():
     changed = False
     for name, hours, wanted, send in targets:
         for rec in history:
-            if not rec.get("media_id") or not wanted(rec) or rec.get(f"{name}_id"):
+            if not (rec.get("media_id") or rec.get("done")) or not wanted(rec) or rec.get(f"{name}_id"):
                 continue
             if rec.get(f"{name}_tries", 0) >= 3:
                 continue
