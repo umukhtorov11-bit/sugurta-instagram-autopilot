@@ -208,8 +208,8 @@
     "images": [
       {
         "scene": 0,
-        "source": "pixabay:parked cars snow|parked cars apartment|cars parked courtyard|parked cars street",
-        "note": "Modern parked cars near apartment blocks or on a city street, calm morning. Reject people's faces, foreign banknotes, alcohol, old/vintage cars, and foreign-looking old towns (Latin American, European colonial streets).",
+        "source": "pixabay:parking lot cars|car parking lot|parked cars night|cars parked",
+        "note": "Modern cars standing in a parking lot or along a street (no snow). Reject people's faces, foreign banknotes, alcohol, old/vintage cars, and foreign-looking old towns (Latin American, European colonial streets).",
         "cover": true
       },
       {
