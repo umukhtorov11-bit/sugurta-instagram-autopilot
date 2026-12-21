@@ -1433,5 +1433,46 @@
       ],
       "sources": []
     }
+  },
+  {
+    "slot": "2026-12-22T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Bugundan kunlar uzaya boshlaydi",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Bugundan kunlar uzaya boshlaydi",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "night street single lamp",
+          "text": "21-dekabr: yilning *eng uzun tuni*",
+          "seconds": 3
+        },
+        {
+          "footage_query": "sunrise timelapse sky",
+          "text": "Bugundan har kuni biroz *yorug'roq*",
+          "seconds": 3
+        },
+        {
+          "footage_query": "morning light window room",
+          "text": "Qorong'u kunlarda ham *yoningizdamiz*. *Sug'urta Olami*",
+          "seconds": 4
+        }
+      ],
+      "caption": "Eng uzun tun ortda. 22-dekabrdan kunlar uzaya boshlaydi ☀\n\nQish hali davom etadi, lekin yorug' kunlar yaqin.\n\nYaqinlaringizga ham iliq so'z yuboring 🤍",
+      "hashtags": [
+        "#qish",
+        "#yorugkun",
+        "#motivatsiya",
+        "#toshkent",
+        "#sugurtaolami"
+      ],
+      "sources": []
+    }
   }
 ]
