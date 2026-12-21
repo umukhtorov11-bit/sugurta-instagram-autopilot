@@ -208,19 +208,19 @@
     "images": [
       {
         "scene": 0,
-        "source": "pixabay:parked cars street|parked car|cars parked residential|car parking morning",
-        "note": "Parked cars on a street or in a yard, calm morning. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic.",
+        "source": "pixabay:parked cars snow|parked cars apartment|cars parked courtyard|parked cars street",
+        "note": "Modern parked cars near apartment blocks or on a city street, calm morning. Reject people's faces, foreign banknotes, alcohol, old/vintage cars, and foreign-looking old towns (Latin American, European colonial streets).",
         "cover": true
       },
       {
-        "scene": 1,
-        "source": "pixabay:car crash damage|crashed car|car accident|dented car|car dent",
-        "note": "This scene is ABOUT a damaged car: dents, crushed bumper or door must be clearly visible. Reject undamaged cars and abstract reflections. No injured people. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+        "match": "urib",
+        "source": "pixabay:crashed car|car accident|wrecked car|car crash damage",
+        "note": "This scene is ABOUT a damaged car: a crushed bumper, smashed door or obvious dent must be clearly visible at first glance. Reject shiny undamaged surfaces and reflections. No injured people. Reject people's faces, foreign banknotes, alcohol, old/vintage cars, and foreign-looking old towns (Latin American, European colonial streets)."
       },
       {
-        "scene": 4,
+        "match": "Suratga",
         "source": "pixabay:security camera|cctv camera|surveillance camera",
-        "note": "A security / CCTV camera. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
+        "note": "A security / CCTV camera. Reject people's faces, foreign banknotes, alcohol, old/vintage cars, and foreign-looking old towns (Latin American, European colonial streets)."
       }
     ],
     "date": "2026-12-22",
