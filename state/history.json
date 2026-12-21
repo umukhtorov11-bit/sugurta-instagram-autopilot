@@ -1818,5 +1818,62 @@
     "preview": true,
     "approved": true,
     "issues": []
+  },
+  {
+    "slot": "2026-12-22T16:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "−15°C da mashina o't olmayaptimi?",
+    "post": {
+      "category": "literacy",
+      "topic": "−15°C da mashina o't olmayaptimi?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "frozen car windshield",
+          "text": "Ertaga *−15°C*. Mashinangiz ertalab *o't oladimi*? 🥶 4 ta maslahat",
+          "seconds": 4
+        },
+        {
+          "footage_query": "car battery engine",
+          "text": "1. *Akkumulyatorni* tekshiring: *3 yildan* eski bo'lsa, xavf bor",
+          "seconds": 5
+        },
+        {
+          "footage_query": "fuel pump nozzle",
+          "text": "2. Kechqurun *bakni to'ldirib* qo'ying",
+          "seconds": 4
+        },
+        {
+          "footage_query": "scraping ice windshield",
+          "text": "3. Oynani *qaynoq suv* bilan eritmang, *yorilib* ketadi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "car handbrake interior",
+          "text": "4. *Qo'l tormozini* kechasi tortib qo'ymang, *muzlab* qoladi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "tow truck snowy road",
+          "text": "*Evakuator* va *yo'lda yordam*: polisingizda bormi? Sug'urta Olami",
+          "seconds": 4
+        }
+      ],
+      "caption": "23–25-dekabr kunlari ba'zi hududlarda kechasi −15…−20°C gacha sovuq kutilmoqda. Ertalabki stressdan qochish uchun bu 4 maslahatni saqlab qo'ying va haydovchi do'stlaringizga yuboring 🚗",
+      "hashtags": [
+        "#sovuq",
+        "#qish",
+        "#mashina",
+        "#akkumulyator",
+        "#haydovchi",
+        "#sugurtaolami"
+      ],
+      "sources": []
+    },
+    "live": false,
+    "preview": true,
+    "approved": true,
+    "issues": []
   }
 ]
