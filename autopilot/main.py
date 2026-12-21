@@ -68,6 +68,9 @@ def trends():
     """Nightly: find today's Uzbek trends, add 2-3 trend Reels for tomorrow and build them as previews."""
     tomorrow = datetime.now(TZ).date() + timedelta(days=1)
     plan = _load(PLAN, [])
+    if any(i.get("owner") and i["date"] == tomorrow.isoformat() for i in plan):
+        print("Tomorrow's trend Reels were given by the channel owner; no scan needed.")
+        return
     recent = [i["topic"] for i in plan if i.get("trend")]
     n = config.TREND_REELS_PER_DAY
     ideas = brain.find_trends(tomorrow, n, recent).ideas[:n]

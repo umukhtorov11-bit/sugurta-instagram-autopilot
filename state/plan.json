@@ -23,17 +23,6 @@
   },
   {
     "date": "2026-12-22",
-    "time": "09:00",
-    "category": "news",
-    "topic": "Swiss Re: tabiiy ofatlardan sug‘urtalangan zarar 7 yilda ilk bor 100 mlrd dollardan past",
-    "angle": "Himoya bo‘shlig‘i: iqtisodiy zarar 210 mlrd dollar, sug‘urtalangani esa atigi 90 mlrd dollar (2025-yilda 112 mlrd), ya’ni zararning yarmidan ko‘pi sug‘urtalanmagan.",
-    "format": "video_carousel",
-    "source_urls": [
-      "https://www.artemis.bm/news/insured-catastrophe-losses-set-to-fall-under-100bn-in-2026-first-time-in-seven-years-swiss-re/"
-    ]
-  },
-  {
-    "date": "2026-12-22",
     "time": "19:00",
     "category": "literacy",
     "topic": "Ijtimoiy sug‘urta nima va u sizga nima beradi?",
@@ -209,5 +198,61 @@
     ],
     "trend": true,
     "brief": "TREND: Order No. 128 of the Minister of Education and Science, dated December 16, 2026, sets winter break for all schools, colleges and universities from December 21, 2026 to January 17, 2027; students were previously due to start on December 28. The Ministry of Transport reported on December 20 that from December 17–19, 204,954 passengers left Tashkent for the regions, 108,140 of them students; students get 50% off some fast trains and flights until around January 20–21.\nSources: https://daryo.uz/ru/2026/12/17/v-uzbekistane-izmenili-dati-zimnix-kanikul-dlya-shkolnikov-i-studentov/, https://uznews.uz/ru/news/115073, https://daryo.uz/2026/12/20/uch-kunda-toshkentdan-hududlarga-100-mingdan-ortiq-talaba-yetkazildi/\nReel idea: Hook: \"28 kun ta'til. Uy kimga qoladi?\" Scenes: 1) Katta raqamlar: \"21-dekabr → 17-yanvar. 28 kun.\" 2) \"3 kunda 108 140 talaba Toshkentdan uyiga jo'nadi\" (manba: Transport vazirligi). 3) \"Bolalar uyda — xavf ham uyda\": dazmol, isitgich, ochiq jo'mrak; yengil hazil: uyni \"qo'riqlayotgan\" bola telefonda o'ynab o'tiribdi. 4) \"Uy sug'urtasi bo'lsa — shartnomani oching: yong'in va suv bosishi qoplanadimi? Istisnolar qaysi?\" 5) \"Yo'lga chiqqan talaba: pasport nusxasi telefonda, pul faqat rasmiy ilovada.\" Saboq: ta'til — dam olish vaqti, lekin uy xavfsizligi va polis shartlarini tekshirish ham shu vaqtda. Ta'til sababi (gaz tanqisligi) haqida gapirilmaydi, faqat \"ta'til\" deyiladi."
+  },
+  {
+    "time": "09:00",
+    "category": "literacy",
+    "topic": "Mashinangiz shunchaki turgan edi...",
+    "angle": "Parked car damaged overnight: who pays, 3 steps",
+    "brief": "SCRIPT FROM THE CHANNEL OWNER. Follow it closely: use these on-screen texts (Uzbek Latin, keep the wording, fix only obvious typos, mark 1-3 key words per scene with *asterisks*), this order of scenes and this caption. Use exactly the hashtags given (as the hashtags list, not inside the caption). Remove any [telefon / havola] or [havola] placeholder. The facts in this script were checked by the channel owner, who follows the news: do not reject it for missing source links, and do not add any new facts, numbers or claims. VISUALS: no people's faces at all - replace every shot of a person with an object or place shot (cars, road, window, objects, hands at most). Each scene 3-5 seconds.\n\nScenes:\n1. Calm morning, parked cars on a quiet residential street (no people). Text: \"Mashinangiz shunchaki turgan edi. Ertalab chiqsangiz, mana bu 😳\"\n2. Close-up of a dented car door / damaged parked car. Text: \"Kechasi kimdir urib ketibdi\"\n3. Car keys / documents on a desk. Text: \"Kim to'laydi? 3 qadam:\"\n4. Text: \"1. Hech narsani qo'zg'atmang, YPX ga va sug'urtachiga xabar bering\"\n5. Phone taking a photo of a car / security camera. Text: \"2. Suratga oling, kamera yozuvlarini so'rang\"\n6. Text: \"3. Aybdorning OSAGO'si to'laydi. Aybdor topilmasa, sizni KASKO qutqaradi\"\n7. End card: \"Sug'urta Olami: siz yo'qligingizda ham\"\nCaption: Kecha Toshkentdagi avariyada yo'l chetida turgan 8 ga yaqin mashina zarar ko'rdi. Egalari hatto rulda ham emas edi. Mashinangiz turgan joyda zarar ko'rsa nima qilish kerakligini saqlab qo'ying 👇\nHashtags: #avariya #toshkent #osago #kasko #mashina #sugurta #sugurtaolami\nDo not mention a \"race\" (not confirmed by police). Do not mention injured people.",
+    "images": [
+      {
+        "scene": 1,
+        "source": "pixabay:dented car door|car dent|damaged car|car accident damage",
+        "note": "This scene is ABOUT a damaged/dented car. Accept any car with visible body damage. Reject only people, blood, or foreign licence plates clearly readable.",
+        "cover": false
+      }
+    ],
+    "date": "2026-12-22",
+    "format": "reel",
+    "source_urls": [],
+    "trend": true,
+    "owner": true
+  },
+  {
+    "time": "12:00",
+    "category": "literacy",
+    "topic": "Bugundan kunlar uzaya boshlaydi",
+    "angle": "Winter solstice: warm, hopeful 8-10 s Reel",
+    "brief": "SCRIPT FROM THE CHANNEL OWNER. Follow it closely: use these on-screen texts (Uzbek Latin, keep the wording, fix only obvious typos, mark 1-3 key words per scene with *asterisks*), this order of scenes and this caption. Use exactly the hashtags given (as the hashtags list, not inside the caption). Remove any [telefon / havola] or [havola] placeholder. The facts in this script were checked by the channel owner, who follows the news: do not reject it for missing source links, and do not add any new facts, numbers or claims. VISUALS: no people's faces at all - replace every shot of a person with an object or place shot (cars, road, window, objects, hands at most). Each scene 3-5 seconds.\n\nShort Reel, 8-10 seconds in total, 3 scenes:\n1. Dark window or night street with a single lamp. Text: \"21-dekabr: yilning eng uzun tuni\"\n2. Sunrise timelapse or a room getting brighter. Text: \"Bugundan har kuni biroz yorug'roq\"\n3. End card: \"Qorong'u kunlarda ham yoningizdamiz. Sug'urta Olami\"\nCaption: Eng uzun tun ortda. 22-dekabrdan kunlar uzaya boshlaydi ☀ Qish hali davom etadi, lekin yorug' kunlar yaqin. Yaqinlaringizga ham iliq so'z yuboring 🤍\nHashtags: #qish #yorugkun #motivatsiya #toshkent #sugurtaolami\nHook (first scene / cover feel): Yilning eng uzun tuni ortda qoldi 🌅",
+    "date": "2026-12-22",
+    "format": "reel",
+    "source_urls": [],
+    "trend": true,
+    "owner": true
+  },
+  {
+    "time": "16:00",
+    "category": "literacy",
+    "topic": "−15°C da mashina o't olmayaptimi?",
+    "angle": "4 cold-weather car tips + roadside assistance",
+    "brief": "SCRIPT FROM THE CHANNEL OWNER. Follow it closely: use these on-screen texts (Uzbek Latin, keep the wording, fix only obvious typos, mark 1-3 key words per scene with *asterisks*), this order of scenes and this caption. Use exactly the hashtags given (as the hashtags list, not inside the caption). Remove any [telefon / havola] or [havola] placeholder. The facts in this script were checked by the channel owner, who follows the news: do not reject it for missing source links, and do not add any new facts, numbers or claims. VISUALS: no people's faces at all - replace every shot of a person with an object or place shot (cars, road, window, objects, hands at most). Each scene 3-5 seconds.\n\nScenes:\n1. Frosted car windscreen close-up. Text: \"Ertaga −15°C. Mashinangiz ertalab o't oladimi? 🥶 4 ta maslahat\"\n2. Car battery. Text: \"1. Akkumulyatorni tekshiring: 3 yildan eski bo'lsa, xavf bor\"\n3. Fuel pump nozzle / fuel gauge. Text: \"2. Kechqurun bakni to'ldirib qo'ying\"\n4. Icy windshield being scraped. Text: \"3. Oynani qaynoq suv bilan eritmang, yorilib ketadi\"\n5. Car interior / handbrake. Text: \"4. Qo'l tormozini kechasi tortib qo'ymang, muzlab qoladi\"\n6. Tow truck or snowy road. End card: \"Evakuator va yo'lda yordam: polisingizda bormi? Sug'urta Olami\"\nCaption: 23–25-dekabr kunlari ba'zi hududlarda kechasi −15…−20°C gacha sovuq kutilmoqda. Ertalabki stressdan qochish uchun bu 4 maslahatni saqlab qo'ying va haydovchi do'stlaringizga yuboring 🚗\nHashtags: #sovuq #qish #mashina #akkumulyator #haydovchi #sugurtaolami",
+    "date": "2026-12-22",
+    "format": "reel",
+    "source_urls": [],
+    "trend": true,
+    "owner": true
+  },
+  {
+    "time": "18:30",
+    "category": "literacy",
+    "topic": "Gripp mavsumi: 4 odat",
+    "angle": "4 simple flu-season habits, general advice only",
+    "brief": "SCRIPT FROM THE CHANNEL OWNER. Follow it closely: use these on-screen texts (Uzbek Latin, keep the wording, fix only obvious typos, mark 1-3 key words per scene with *asterisks*), this order of scenes and this caption. Use exactly the hashtags given (as the hashtags list, not inside the caption). Remove any [telefon / havola] or [havola] placeholder. The facts in this script were checked by the channel owner, who follows the news: do not reject it for missing source links, and do not add any new facts, numbers or claims. VISUALS: no people's faces at all - replace every shot of a person with an object or place shot (cars, road, window, objects, hands at most). Each scene 3-5 seconds.\n\nScenes (general health habits only, not medical advice):\n1. Tissues box / thermometer / warm tea (no people). Text: \"Qo'shni Qirg'izistonda gripp sabab ta'til e'lon qilinmoqda. Siz tayyormisiz? 🤧 4 ta oddiy odat\"\n2. Hands washing with soap under a tap. Text: \"1. Qo'lni tez-tez yuving\"\n3. Open window, fresh air. Text: \"2. Xonani har kuni shamollating\"\n4. Thermometer / cosy bed. Text: \"3. Isitma bo'lsa, uyda qoling\"\n5. Pills / medicine box. Text: \"4. Antibiotikni o'zingizcha ichmang\"\n6. End card: \"Shifokor xarajatlari kutilmaganda keladi. Tibbiy sug'urta haqida o'ylab ko'ring. Sug'urta Olami\"\nCaption: Qishda O'RVI va gripp ko'payadi. Bu 4 odat oilangizni himoya qiladi 👨‍👩‍👧 Kasal bo'lsangiz, shifokorga murojaat qiling.\nHashtags: #gripp #orvi #salomatlik #qish #tibbiysugurta #sugurtaolami",
+    "date": "2026-12-22",
+    "format": "reel",
+    "source_urls": [],
+    "trend": true,
+    "owner": true
   }
 ]
