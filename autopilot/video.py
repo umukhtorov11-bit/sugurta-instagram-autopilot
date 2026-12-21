@@ -166,7 +166,7 @@ def _pixabay_photo(query: str, scene_text: str, dest: Path, person: str | None, 
     return dest, ""  # Pixabay Content License: no attribution required
 
 
-def _commons_photo(search: str, scene_text: str, dest: Path, person: str | None):
+def _commons_photo(search: str, scene_text: str, dest: Path, person: str | None, note: str = ""):
     """Freely licensed photo from Wikimedia Commons, with the credit its licence requires."""
     r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
         "action": "query", "format": "json", "generator": "search", "gsrsearch": search,
@@ -185,14 +185,17 @@ def _commons_photo(search: str, scene_text: str, dest: Path, person: str | None)
         if "nd" in lic.lower().replace("-", " ").split():  # no-derivatives licences can't take text overlays
             continue
         author = _strip_html((meta.get("Artist") or {}).get("value", "")) or "Wikimedia Commons"
-        cands.append((ii.get("thumburl") or ii["url"], f"Foto: {author[:40]}, {lic}, Wikimedia Commons"))
+        cands.append((ii.get("thumburl") or ii["url"], f"Foto: {author[:40]}, {lic}, Wikimedia Commons",
+                      pg.get("title", "")))
     shortlist = [(c, t) for c in cands[:12] if (t := _thumb_ua(c[0]))][:8]
+    print(f"Commons '{search}': {len(pages)} files, {len(cands)} freely licensed, {len(shortlist)} previews")
     if not shortlist:
         return None
-    pick = brain.pick_clip(scene_text, [t for _, t in shortlist], person=person)
+    pick = brain.pick_clip(scene_text, [t for _, t in shortlist], person=person, note=note,
+                           labels=[c[2] for c, _ in shortlist])
     if pick < 0:
         return None
-    url, credit = shortlist[pick][0]
+    url, credit, _title = shortlist[pick][0]
     with requests.get(url, headers=UA, timeout=60) as resp:
         resp.raise_for_status()
         dest.write_bytes(resp.content)
@@ -222,7 +225,11 @@ def find_still(spec: dict, scene_text: str, dest: Path):
                     return got
             return None
         if kind == "commons":
-            return _commons_photo(q, scene_text, dest, person)
+            for query in q.split("|"):
+                got = _commons_photo(query.strip(), scene_text, dest, person, spec.get("note", ""))
+                if got:
+                    return got
+            return None
     except requests.RequestException as e:
         print(f"Photo source failed ({kind}): {e}")
     return None

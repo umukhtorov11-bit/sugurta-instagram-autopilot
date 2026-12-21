@@ -323,10 +323,34 @@
     "images": [
       {
         "match": "Sindarov",
-        "source": "commons:Javokhir Sindarov",
+        "source": "commons:Javokhir Sindarov|Sindarov chess|Javokhir Sindarov 2025|Sindarov",
         "person": "Javokhir Sindarov",
         "cover": true,
-        "note": "Must clearly show Javokhir Sindarov (Uzbek chess grandmaster). Freely licensed only."
+        "note": "Pick a photo whose file name names Javokhir Sindarov (the files are search results for him). A clear, well-lit portrait or him at the board. Freely licensed only."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "time": "23:31",
+    "category": "literacy",
+    "format": "reel",
+    "trend": true,
+    "owner": true,
+    "topic": "Faxrlanamiz: Javohir Sindarov Speed Chess chorak finalida",
+    "angle": "Proud of Sindarov for reaching the quarterfinal; champions plan ahead, so should you",
+    "source_urls": [],
+    "brief": "PREPARED IN ADVANCE: this Reel is published ONLY if Javokhir Sindarov's quarterfinal against Alireza Firouzja ended in a loss. Write a warm, proud congratulation on reaching the quarterfinal (top 8 of the world's best speed chess players) - never mention the loss or the opponent winning, no sadness. Do NOT give a score or any detail of the games (unknown in advance). Facts you may use: Javokhir (Javohir) Sindarov, Uzbek grandmaster and the 19th world chess champion, reached the quarterfinal of Chess.com's Speed Chess Championship 2026 (top 8), after beating Fabiano Caruana 13.5-8.5 in the round of 16; quarterfinal played on the night of 21-22 December, online. Sources: https://uza.uz/uz/posts/speed-chess-chorak-finalida-sindarov-bugun-firuzzha-bilan-kuch-sinashadi_961666 , https://zamin.uz/en/sport/230062-javohir-sindarov-defeated-another-chess-giant-at-the-speed-chess-championship.html\nRULES: Scene 1 is ONLY the congratulation (his name, 'Faxrlanamiz!' or 'Tabriklaymiz!', top 8 / chorak final) with no mention of insurance, so it never looks like he endorses us. The insurance lesson starts in a separate scene and must not mention him: champions think several moves ahead -> in life too, plan ahead for risks (car, home, health, travel) -> a policy is the move made in advance. End card: 'Sug'urta Olami' + follow. 4-5 scenes, 3-5 s each, on-screen texts in Uzbek Latin. Caption: short congratulation first (no insurance in the first paragraph), then the lesson, then a question to followers. Hashtags: #Sindarov #shaxmat #SpeedChess #Ozbekiston #sugurta #sugurtaolami. No people other than Sindarov's photo; other scenes: chess pieces and boards only. Do NOT use the word 'Rahmat' (no thanking) anywhere in the congratulation.",
+    "condition": "Javokhir Sindarov lost his Speed Chess Championship 2026 quarterfinal match against Alireza Firouzja (played 21-22 December 2026)",
+    "not_before": "2026-12-22T00:30",
+    "deadline": "2026-12-22T12:00",
+    "images": [
+      {
+        "match": "Sindarov",
+        "source": "commons:Javokhir Sindarov|Sindarov chess|Javokhir Sindarov 2025|Sindarov",
+        "person": "Javokhir Sindarov",
+        "cover": true,
+        "note": "Pick a photo whose file name names Javokhir Sindarov (the files are search results for him). A clear, well-lit portrait or him at the board. Freely licensed only."
       }
     ]
   }
