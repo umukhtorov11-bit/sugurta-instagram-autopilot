@@ -1172,5 +1172,66 @@
     "published_at": "2026-12-21T06:06:18+00:00",
     "youtube_id": "WWwFKLGo7cA",
     "telegram_id": 103
+  },
+  {
+    "slot": "2026-12-21T12:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "2 500 so'mlik kolbasa va 'arzon' sug'urta",
+    "post": {
+      "category": "literacy",
+      "topic": "2 500 so'mlik kolbasa va 'arzon' sug'urta: polis olishdan oldin 3 narsani tekshiring",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "beef sausages plate halal",
+          "text": "*2 500 so'mlik* kolbasa va *arzon sug'urta*: ikkalasida ham ichida nima borligini o'qing",
+          "seconds": 5
+        },
+        {
+          "footage_query": "magnifying glass documents",
+          "text": "1. Polis nimani *qoplaydi* va nima *istisno* qilingan?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator hands desk",
+          "text": "2. To'lov *limiti* qancha va *franshiza* bormi?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands reading contract",
+          "text": "3. Sug'urtachining *litsenziyasi* bormi, to'lov qanday amalga oshiriladi?",
+          "seconds": 6
+        },
+        {
+          "footage_query": "price tags shop shelf",
+          "text": "Narxga emas, *ichidagisiga* qarang. *Saqlab qo'ying* va obuna bo'ling!",
+          "seconds": 5
+        }
+      ],
+      "caption": "Arzonmi? Avval ichida nima borligini o'qing 🧐\n\nToshkentda 2 500 so'mlik kolbasalar yana sotuvga chiqqani haqidagi videolar tarqalgach, odamlar ularning ichida nima borligi haqida qizg'in bahslashmoqda.\n\n\"Juda arzon\" degan narsa sug'urtada ham savol tug'diradi. Eng arzon polisni olishdan oldin 3 narsani tekshiring:\n\n1️⃣ Nima qoplanadi va nima istisno qilingan? Shartnomadagi istisnolar ro'yxatini albatta o'qing.\n\n2️⃣ To'lov limiti va franshiza. Zarar bo'lsa, eng ko'pi bilan qancha to'lanadi va qancha qismini o'zingiz ko'tarasiz?\n\n3️⃣ Sug'urtachining litsenziyasi va to'lov tartibi. Kompaniya litsenziyaga egami, zarar bo'lsa qanday hujjatlar kerak va to'lov qanday amalga oshiriladi?\n\nArzon narx yomon degani emas. Lekin narxni emas, polis ichidagi shartlarni solishtiring.\n\nSaqlab qo'ying va polis olmoqchi bo'lgan do'stingizga yuboring. Siz polis olishdan oldin shartlarini o'qiysizmi? 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#polis",
+        "#franshiza",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#Uzbekistan"
+      ],
+      "sources": [
+        "https://zamin.uz/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "instagram_error": "Instagram API error on 17841480314520714/media: {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'ALnqA9MRe76kRkM1sHKSXKH'}",
+    "done": true,
+    "published_at": "2026-12-21T07:25:53+00:00",
+    "youtube_id": "kMpbdXf_vDk",
+    "telegram_id": 104
   }
 ]
