@@ -1703,5 +1703,62 @@
       ],
       "sources": []
     }
+  },
+  {
+    "slot": "2026-12-22T18:30",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Gripp mavsumi: 4 odat",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Gripp mavsumi: 4 odat",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "tissues thermometer hot tea",
+          "text": "Qo'shni Qirg'izistonda *gripp* sabab ta'til e'lon qilinmoqda. Siz tayyormisiz? 🤧 *4 ta oddiy odat*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands washing soap tap",
+          "text": "1. *Qo'lni* tez-tez *yuving*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "open window fresh air",
+          "text": "2. Xonani har kuni *shamollating*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "thermometer cosy bed blanket",
+          "text": "3. *Isitma* bo'lsa, *uyda qoling*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "pills medicine box",
+          "text": "4. *Antibiotikni* o'zingizcha ichmang",
+          "seconds": 4
+        },
+        {
+          "footage_query": "hospital building exterior",
+          "text": "Shifokor xarajatlari kutilmaganda keladi. *Tibbiy sug'urta* haqida o'ylab ko'ring. *Sug'urta Olami*",
+          "seconds": 5
+        }
+      ],
+      "caption": "Qishda O'RVI va gripp ko'payadi. Bu 4 odat oilangizni himoya qiladi 👨‍👩‍👧 Kasal bo'lsangiz, shifokorga murojaat qiling.",
+      "hashtags": [
+        "#gripp",
+        "#orvi",
+        "#salomatlik",
+        "#qish",
+        "#tibbiysugurta",
+        "#sugurtaolami"
+      ],
+      "sources": []
+    }
   }
 ]
