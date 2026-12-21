@@ -191,6 +191,8 @@ def post(slot: str | None, preview: bool = False):
             caption += "\n\n📷 " + "; ".join(credits)
         caption += "\n\n" + " ".join(draft.hashtags)
         (folder / "caption.txt").write_text(caption)
+        if live:  # keep the finished post, so a failed publish is retried without paying to rebuild it
+            _append_history({**record, "preview": True, "live": False})
 
     # SCHEDULE & POST
     if live:
