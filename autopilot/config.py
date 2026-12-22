@@ -58,6 +58,11 @@ IG_USER_ID = os.getenv("IG_USER_ID") or "17841480314520714"  # @sugurtaolami
 # use another host whose URL ends in the media folder.
 PUBLIC_MEDIA_BASE = os.getenv("PUBLIC_MEDIA_BASE", "")
 
+# Instagram pause switch (e.g. while the account is suspended): the file state/instagram.paused, or
+# IG_PAUSED=true. While paused, nothing calls Instagram (no posts, retries, stats or token renewal);
+# Telegram and YouTube carry on. Missed Instagram slots are not caught up later.
+IG_PAUSED = (STATE / "instagram.paused").exists() or os.getenv("IG_PAUSED", "false").lower() == "true"
+
 # Safety switch: nothing is published unless LIVE_POSTING=true.
 LIVE = os.getenv("LIVE_POSTING", "false").lower() == "true"
 

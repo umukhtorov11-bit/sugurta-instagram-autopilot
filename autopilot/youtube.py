@@ -125,7 +125,8 @@ def title_for(post: dict, caption: str) -> str:
 
 def description_for(caption: str, post: dict) -> str:
     text = _clean(caption)
-    text += f"\n\nInstagram: https://www.instagram.com/{config.HANDLE.lstrip('@')}/"
+    if not config.IG_PAUSED:
+        text += f"\n\nInstagram: https://www.instagram.com/{config.HANDLE.lstrip('@')}/"
     if post.get("sources"):
         text += "\n\nManbalar:\n" + "\n".join(post["sources"][:5])
     return text.encode("utf-8")[:4900].decode("utf-8", "ignore")

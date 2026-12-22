@@ -74,6 +74,10 @@ jobs:
             exit 0
           fi
           NEW=$(python -m autopilot.main refresh-token)
+          if [ -z "$NEW" ]; then
+            echo "No new token (Instagram paused or renewal not possible); keeping the current one"
+            exit 0
+          fi
           echo "::add-mask::$NEW"
           gh secret set IG_ACCESS_TOKEN --body "$NEW" --repo "${{ github.repository }}"
           echo "Instagram token renewed for another 60 days"

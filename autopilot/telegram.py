@@ -48,7 +48,7 @@ def format_caption(caption: str) -> str:
     while lines and (lines[-1].strip().startswith("#") or not lines[-1].strip()):
         tags = lines.pop().split() + tags
     body = "\n".join(lines).strip()
-    link = f"📲 Instagram: https://www.instagram.com/{config.HANDLE.lstrip('@')}/"
+    link = "" if config.IG_PAUSED else f"📲 Instagram: https://www.instagram.com/{config.HANDLE.lstrip('@')}/"
     tag_line = " ".join([t for t in tags if t.startswith("#")][:3])
     for parts in ((body, tag_line, link), (body, link), (body, tag_line), (body,)):
         out = "\n\n".join(p for p in parts if p)

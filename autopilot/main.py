@@ -39,7 +39,7 @@ def _save(p, data):
 def weekly():
     history = _load(HISTORY, [])
     # 8. ANALYZE: pull stats for posts from the last 30 days and update learnings
-    if config.IG_ACCESS_TOKEN and config.LIVE:
+    if config.IG_ACCESS_TOKEN and config.LIVE and not config.IG_PAUSED:
         cutoff = (datetime.now(TZ) - timedelta(days=30)).isoformat()
         for h in history:
             if h.get("media_id") and h["slot"] >= cutoff:
@@ -92,6 +92,10 @@ def trends():
             post(key, preview=True)
         except Exception as e:  # one failed build must not stop the others
             print(f"Preview of {key} failed: {e}")
+
+
+class _Skip(Exception):
+    pass
 
 
 def _due_item(slot: str | None, previewing: bool = False):
@@ -217,9 +221,16 @@ def post(slot: str | None, preview: bool = False, reuse_text: bool = False):
             import time
             print(f"Ready early: waiting {wait / 60:.0f} min to publish at {key}")
             time.sleep(wait)
-        base = _push_media(folder_name)
-        urls = [f"{base}/{folder_name}/{p.name}" for p in media]
+        if config.IG_PAUSED:
+            if not (telegram.enabled() or youtube.enabled()):
+                sys.exit("Instagram is paused and no other channel is set up")
+            print("Instagram is paused: posting to the other channels only")
+            record["instagram_skipped"] = "paused"
         try:
+            if config.IG_PAUSED:
+                raise _Skip
+            base = _push_media(folder_name)
+            urls = [f"{base}/{folder_name}/{p.name}" for p in media]
             if fmt == "reel":
                 cover = folder / "cover.jpg"
                 cover_url = f"{base}/{folder_name}/cover.jpg" if cover.exists() else None
@@ -227,6 +238,8 @@ def post(slot: str | None, preview: bool = False, reuse_text: bool = False):
             else:
                 record["media_id"] = instagram.publish(urls, caption)
             print("Published on Instagram:", record["media_id"])
+        except _Skip:
+            pass
         except Exception as e:
             # Instagram down or blocked: the post still goes out on the other channels on schedule
             if not (telegram.enabled() or youtube.enabled()):
@@ -372,7 +385,7 @@ def main():
         for acc in instagram.assigned_accounts():
             print(f"IG_USER_ID={acc['id']}  (@{acc.get('username', '?')})")
     elif a.command == "refresh-token":
-        new = instagram.refresh_token()
+        new = None if config.IG_PAUSED else instagram.refresh_token()
         if new:
             print(new)
     elif a.command == "weekly":
