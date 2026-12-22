@@ -1,0 +1,13 @@
+{
+  "title": "YouTube kanal videosi",
+  "language": "uz",
+  "lines": [
+    {"id": "01", "start": 0, "end": 6, "text": "Hayot har kuni yangi yo'llar ochadi."},
+    {"id": "02", "start": 6, "end": 14, "text": "Uyimiz, mashinamiz, sog'lig'imiz, ishimiz: hammasi biz uchun qadrli."},
+    {"id": "03", "start": 14, "end": 23, "text": "Lekin yo'lda hammasini oldindan bilib bo'lmaydi."},
+    {"id": "04", "start": 23, "end": 31, "text": "Kutilmagan vaziyatda bilim asqotadi."},
+    {"id": "05", "start": 31, "end": 41, "text": "Shartnomada nima yozilgan? Qonun nima deydi? Sodda tilda tushuntiramiz."},
+    {"id": "06", "start": 41, "end": 52, "text": "Yangiliklar. Maslahatlar. Statistika. Qonunchilik."},
+    {"id": "07", "start": 52, "end": 60, "text": "Sug'urta olami. Bilim — eng yaxshi himoya. Obuna bo'ling!"}
+  ]
+}
