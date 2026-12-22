@@ -2626,5 +2626,189 @@
     "published_at": "2026-12-22T11:01:03+00:00",
     "youtube_id": "0k5A0eb5R_A",
     "telegram_id": 121
+  },
+  {
+    "slot": "2026-12-22T19:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Ijtimoiy sug‘urta nima va u sizga nima beradi?",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Ijtimoiy sug'urta nima va u sizga nima beradi?",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield",
+          "title": "Ijtimoiy sug'urta nima va u sizga nima beradi?",
+          "body": "Ishsizlik sug'urtasi loyihasi sabab bu savol yana dolzarb. Sodda tilda tushuntiramiz.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "umbrella",
+          "title": "Ijtimoiy sug'urta nima?",
+          "body": "Bu ishlayotgan davringizda badallar hisobiga shakllanadigan himoya tizimi. Uning maqsadi: daromad yo'qolgan qiyin vaziyatda insonni yolg'iz qoldirmaslik.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "clock",
+          "title": "Staj nega muhim?",
+          "body": "Loyihaga ko'ra, ishsizlik to'lovi insonning sug'urta staji va oldingi ish haqiga bog'liq bo'ladi. Ya'ni rasmiy ishlagan yillaringiz kelajakdagi himoyangizga ta'sir qiladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "stat",
+          "icon": "chart-line",
+          "title": "Loyihadagi qamrov maqsadi",
+          "body": "Iqtisodiy faol aholi orasida ijtimoiy sug'urta qamrovini 2033-yilgacha oshirish ko'zda tutilgan.",
+          "stat_value": "61% → 75%",
+          "stat_label": "Qamrov 2033-yilgacha",
+          "bullets": []
+        },
+        {
+          "kind": "list",
+          "icon": "calendar",
+          "title": "Loyiha bo'yicha muddatlar",
+          "body": "Bu hozircha faqat taklif, qonun emas.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": [
+            "2029-yil: 3 ta hududda tajriba",
+            "2031-yil: butun mamlakat bo'ylab joriy etish",
+            "Jamoatchilik muhokamasi: 25-dekabrgacha"
+          ]
+        },
+        {
+          "kind": "cta",
+          "icon": "circle-check",
+          "title": "Saqlab qo'ying va ulashing",
+          "body": "Rasmiy ishlash va stajingiz kelajakdagi himoyangiz uchun nima uchun muhimligini yaqinlaringiz ham bilsin.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Ijtimoiy sug'urta sizni qachon himoya qiladi? 🤔\n\nIjtimoiy himoya milliy agentligi 2027–2033-yillar strategiyasi bo'yicha Prezident farmoni loyihasini e'lon qildi. Unda ishsizlik sug'urtasini joriy etish taklif qilingan.\n\nEng muhimi: loyihaga ko'ra ishsizlik to'lovi sug'urta staji va oldingi ish haqiga bog'liq bo'ladi. Demak, rasmiy ishlagan har bir yilingiz ahamiyatga ega.\n\n📊 Ijtimoiy sug'urta qamrovini iqtisodiy faol aholining 61% idan 2033-yilgacha 75% ga yetkazish maqsad qilingan.\n\n🗓 2029-yilda 3 ta hududda tajriba, 2031-yilda butun mamlakat bo'ylab joriy etish rejalashtirilgan. Jamoatchilik muhokamasi 25-dekabrgacha davom etadi.\n\n⚠️ Eslatma: bu hali faqat loyiha, qonun emas.\n\nSiz rasmiy stajingiz qancha ekanini bilasizmi? Izohlarda yozing va postni saqlab qo'ying 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#ijtimoiysugurta",
+        "#ishsizliksugurtasi",
+        "#staj",
+        "#moliyaviysavodxonlik",
+        "#социальноестрахование",
+        "#страхование",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-22T19:00",
+    "live": true,
+    "preview": false,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Ijtimoiy sug‘urta nima va u sizga nima beradi?",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Ijtimoiy sug'urta nima va u sizga nima beradi?",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield",
+          "title": "Ijtimoiy sug'urta nima va u sizga nima beradi?",
+          "body": "Ishsizlik sug'urtasi loyihasi sabab bu savol yana dolzarb. Sodda tilda tushuntiramiz.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "umbrella",
+          "title": "Ijtimoiy sug'urta nima?",
+          "body": "Bu ishlayotgan davringizda badallar hisobiga shakllanadigan himoya tizimi. Uning maqsadi: daromad yo'qolgan qiyin vaziyatda insonni yolg'iz qoldirmaslik.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "clock",
+          "title": "Staj nega muhim?",
+          "body": "Loyihaga ko'ra, ishsizlik to'lovi insonning sug'urta staji va oldingi ish haqiga bog'liq bo'ladi. Ya'ni rasmiy ishlagan yillaringiz kelajakdagi himoyangizga ta'sir qiladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "stat",
+          "icon": "chart-line",
+          "title": "Loyihadagi qamrov maqsadi",
+          "body": "Iqtisodiy faol aholi orasida ijtimoiy sug'urta qamrovini 2033-yilgacha oshirish ko'zda tutilgan.",
+          "stat_value": "61% → 75%",
+          "stat_label": "Qamrov 2033-yilgacha",
+          "bullets": []
+        },
+        {
+          "kind": "list",
+          "icon": "calendar",
+          "title": "Loyiha bo'yicha muddatlar",
+          "body": "Bu hozircha faqat taklif, qonun emas.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": [
+            "2029-yil: 3 ta hududda tajriba",
+            "2031-yil: butun mamlakat bo'ylab joriy etish",
+            "Jamoatchilik muhokamasi: 25-dekabrgacha"
+          ]
+        },
+        {
+          "kind": "cta",
+          "icon": "circle-check",
+          "title": "Saqlab qo'ying va ulashing",
+          "body": "Rasmiy ishlash va stajingiz kelajakdagi himoyangiz uchun nima uchun muhimligini yaqinlaringiz ham bilsin.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Ijtimoiy sug'urta sizni qachon himoya qiladi? 🤔\n\nIjtimoiy himoya milliy agentligi 2027–2033-yillar strategiyasi bo'yicha Prezident farmoni loyihasini e'lon qildi. Unda ishsizlik sug'urtasini joriy etish taklif qilingan.\n\nEng muhimi: loyihaga ko'ra ishsizlik to'lovi sug'urta staji va oldingi ish haqiga bog'liq bo'ladi. Demak, rasmiy ishlagan har bir yilingiz ahamiyatga ega.\n\n📊 Ijtimoiy sug'urta qamrovini iqtisodiy faol aholining 61% idan 2033-yilgacha 75% ga yetkazish maqsad qilingan.\n\n🗓 2029-yilda 3 ta hududda tajriba, 2031-yilda butun mamlakat bo'ylab joriy etish rejalashtirilgan. Jamoatchilik muhokamasi 25-dekabrgacha davom etadi.\n\n⚠️ Eslatma: bu hali faqat loyiha, qonun emas.\n\nSiz rasmiy stajingiz qancha ekanini bilasizmi? Izohlarda yozing va postni saqlab qo'ying 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#ijtimoiysugurta",
+        "#ishsizliksugurtasi",
+        "#staj",
+        "#moliyaviysavodxonlik",
+        "#социальноестрахование",
+        "#страхование",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031"
+      ]
+    },
+    "media_id": "18166748950496653",
+    "done": true,
+    "published_at": "2026-12-22T14:00:55+00:00",
+    "telegram_id": 122
   }
 ]
