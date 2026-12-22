@@ -2872,5 +2872,197 @@
     "published_at": "2026-12-22T14:56:47+00:00",
     "youtube_id": "UZRIG7AOIco",
     "telegram_id": 128
+  },
+  {
+    "slot": "2026-12-23T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "New Year tree online prepayment scam",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Yangi yil archasi: onlayn oldindan to'lov firibgarligi",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "christmas tree lights",
+          "text": "Archa rasmda *chiroyli* edi... 🎄",
+          "seconds": 4
+        },
+        {
+          "footage_query": "smartphone screen dark",
+          "text": "*278,3 mlrd so'm*: 2026-yil 1-yanvar–1-oktabr oralig'ida firibgarlar yetkazgan zarar (Markaziy bank)",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands typing phone chat",
+          "text": "Sotuvchi archani *faqat rasmda* ko'rsatadi va *100% oldindan to'lov* so'raydi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "phone notification hands",
+          "text": "Kutilgan: katta archa 🎄 Haqiqat: to'ladingiz → *bloklandingiz* ❌",
+          "seconds": 4
+        },
+        {
+          "footage_query": "smartphone security lock",
+          "text": "Tovarni ko'rmasdan *to'liq to'lamang*. Noma'lum ilova o'rnatmang: *18 800* holat",
+          "seconds": 6
+        },
+        {
+          "footage_query": "christmas ornaments close",
+          "text": "*Saqlang*, yaqinlarga ulashing va @sugurtaolami'ga *obuna bo'ling*",
+          "seconds": 5
+        }
+      ],
+      "caption": "Archa rasmda chiroyli edi... to'lovdan keyin esa chat bloklandi 🎄❌\n\nYangi yil oldidan ijtimoiy tarmoqlarda archa sotuvchi firibgarlar faollashdi. Gazeta.uz yozishicha, bir holatda Telegram'dagi \"menejer\" archani jonli ko'rsatishdan bosh tortgan, faqat rasm yuborgan, pul o'tkazilgach esa xaridorni bloklagan. Sun'iy archa sotuvchilar to'liq oldindan to'lov talab qilayotgani haqida shikoyatlar ham bor.\n\nRaqamlar: Markaziy bank ma'lumotiga ko'ra, 2026-yil 1-yanvardan 1-oktabrgacha firibgarlar 278,3 mlrd so'm zarar yetkazgan. Tezkor choralar bilan 113,1 mlrd so'm bloklangan. Eng ko'p uchragan sxema: telefonga zararli dastur o'rnatish (18 800 holat, 79,3 mlrd so'mdan ortiq zarar).\n\nOddiy qoidalar:\n✅ Tovarni jonli ko'rmasdan to'liq to'lamang\n✅ Video qo'ng'iroq yoki uchrashuv so'rang\n✅ Noma'lum ilova va havolalarni o'rnatmang\n\nEsda tuting: pulni o'zingiz o'tkazsangiz, uni qaytarish juda qiyin. Polis yoki karta himoyangiz bo'lsa, shartlarini o'qing: nima qoplanadi, nima yo'q.\n\nSiz yoki tanishlaringiz shunday \"archa\"ga duch kelganmisiz? Izohda yozing va postni saqlab qo'ying 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#firibgarlik",
+        "#moliyaviysavodxonlik",
+        "#yangiyil",
+        "#archa",
+        "#мошенничество",
+        "#финграмотность",
+        "#страхование",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://www.gazeta.uz/ru/2026/12/18/new-year-scam/",
+        "https://podrobno.uz/cat/obchestvo/ostorozhno-elki-uzbekistantsev-predupredili-o-vozmozhnom-novogodnem-moshennichestve",
+        "https://www.uzdaily.uz/ru/moshenniki-nanesli-ushcherb-v-uzbekistane-na-278-mlrd-sumov/"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-23T15:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Ice and frost to −20°C, 23–26 December",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Muz va −20°C gacha sovuq (23–26-dekabr): haydovchi va piyoda uchun polis tafsilotlari",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "icy road winter",
+          "text": "Muz — eng *ayyor* yo'lovchi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "frozen road snow night",
+          "text": "23–26-dekabr: ayrim yo'llarda *gololed*, kechasi *−20°C* gacha",
+          "seconds": 5
+        },
+        {
+          "footage_query": "car driving snowy road",
+          "text": "Haydovchiga: *masofani* oshiring, keskin *tormoz* bermang",
+          "seconds": 4
+        },
+        {
+          "footage_query": "car insurance documents",
+          "text": "Majburiy avtosug'urta — boshqalarga zarar. O'z mashinangiz uchun — *KASKO*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "icy sidewalk winter",
+          "text": "Piyodaga: polisingiz muzda *yiqilishni* qoplaydimi? Tekshiring",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calendar office desk",
+          "text": "Polis muddati tugamaganmi? *Bugun* tekshiring. Saqlang va obuna bo'ling",
+          "seconds": 5
+        }
+      ],
+      "caption": "Muz — eng ayyor \"yo'lovchi\": ko'rinmaydi, lekin xarajatni olib keladi.\n\nO'zgidromet ma'lumotiga ko'ra, 23–26-dekabr kunlari ayrim yo'llarda kuchli sovuq va gololed kutilmoqda. Eng sovuq hududlar — Qoraqalpog'iston va Xorazm: kechasi −15...−20°C, kunduzi −5...−10°C. Toshkentda tunda −10°C gacha sovuq bo'lishi mumkin.\n\nHaydovchilar uchun:\n— oldingi mashinadan masofani oshiring;\n— keskin tormoz bermang, tezlikni kamaytiring.\n\nPolis tafsilotlari:\n— Majburiy avtosug'urta (OSAGO) siz boshqalarga yetkazgan zararni qoplaydi.\n— O'z mashinangizdagi zarar uchun odatda ixtiyoriy KASKO kerak bo'ladi. Shartnomangizdagi istisnolarni o'qing.\n\nPiyodalar uchun:\nMuzda yiqilish — kutilmagan tibbiy xarajat. Baxtsiz hodisa yoki tibbiy polisingiz bunday holatni qoplaydimi, oldindan tekshiring.\n\nYangi yil ta'tilida polis muddati tugab qolmaydimi? Bugun tekshiring.\n\nPostni saqlang va yaqinlaringizga ulashing. Sizning hududingizda yo'llar qanday?",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "KASKO",
+        "OSAGO",
+        "gololed",
+        "sovuq",
+        "haydovchi",
+        "страхование",
+        "гололед",
+        "Узбекистан"
+      ],
+      "sources": [
+        "https://nuz.uz/2026/12/21/morozy-do-%E2%88%9220-gradusov-i-sneg-kakoj-budet-pogoda-v-uzbekistane-na-etoj-nedele/",
+        "https://airpress.kz/travel/uzbekistan-morozy-20-gradusov-gololed/"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-23T21:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Draft law: 5 paid days of leave for new fathers",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Qonun loyihasi: farzandli bo'lgan otalarga 5 kunlik haq to'lanadigan ta'til",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "empty nursery crib room",
+          "text": "Dada, *5 kun* yetadimi? 👶",
+          "seconds": 4
+        },
+        {
+          "footage_query": "government building columns",
+          "text": "Otalarga *5 kunlik* haqli ta'til: Senat 22-dekabrda muhokama qildi. Hali *loyiha*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "diapers stack shelf",
+          "text": "1-kun: tagliklar. 2-kun: tagliklar. 3-kun... yana *tagliklar* 😅",
+          "seconds": 4
+        },
+        {
+          "footage_query": "calendar pages turning",
+          "text": "Ta'til *5 kun*, mas'uliyat esa *18+ yil*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "insurance documents desk hands",
+          "text": "Polis chaqaloqni qamraydimi? *Hayot sug'urtasi* bormi? *Qora kun* jamg'armasi-chi?",
+          "seconds": 6
+        },
+        {
+          "footage_query": "hands reading contract",
+          "text": "Polis shartlarini tug'ruqdan *oldin* o'qing. *Saqlang* va kuzatib boring!",
+          "seconds": 5
+        }
+      ],
+      "caption": "Dada, 5 kun yetadimi? 👶\n\nzamin.uz xabariga ko'ra, 22-dekabr kuni Senatning yalpi majlisida muhokama qilingan qonun loyihasida farzandli bo'lgan otalarga 5 kunlik haq to'lanadigan ta'til berilishi nazarda tutilgan.\n\n⚠️ Muhim: bu hozircha loyiha, hali kuchga kirmagan.\n\nTa'til 5 kun, mas'uliyat esa 18+ yil. Oilangiz himoyasi uchun o'zingizga 3 savol bering:\n\n1️⃣ Tibbiy polisingiz chaqaloqni qamrab oladimi?\n2️⃣ Oila boquvchisi hayot sug'urtasiga egami?\n3️⃣ Bir necha oylik \"qora kun\" jamg'armangiz bormi?\n\n💡 Maslahat: polis shartlarini tug'ruqdan oldin o'qing. Kutish davrlari va istisnolarni albatta tekshiring.\n\nBu umumiy moliyaviy savodxonlik ma'lumoti, muayyan kompaniya yoki mahsulot tavsiyasi emas.\n\nSizningcha, otalar uchun 5 kun yetarlimi? Izohda yozing va bo'lajak dadalarga ulashing! 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#otalikta'tili",
+        "#oila",
+        "#moliyaviysavodxonlik",
+        "#hayotsugurtasi",
+        "#страхование",
+        "#отпускдляотцов",
+        "#финграмотность",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://zamin.uz/uz/ozbekiston/230525-ozbekistonda-farzandli-bolgan-otalarga-5-kunlik-tatil-beriladi.html"
+      ]
+    }
   }
 ]
