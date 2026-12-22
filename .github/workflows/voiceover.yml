@@ -1,0 +1,36 @@
+name: Voice-over
+
+on:
+  push:
+    branches: ["claude/project-thread-hr41w4"]
+    paths: ["voice/request.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: voiceover
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python -m autopilot.voiceover
+      - name: Save audio
+        if: always()
+        run: |
+          [ -d voice/out ] || exit 0
+          git config user.name "autopilot-bot"
+          git config user.email "autopilot-bot@users.noreply.github.com"
+          git add voice/out
+          git diff --cached --quiet && exit 0
+          git commit -m "Voice-over audio"
+          git pull --rebase && git push
