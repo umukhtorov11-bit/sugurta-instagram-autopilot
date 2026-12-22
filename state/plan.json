@@ -439,5 +439,19 @@
     ],
     "trend": true,
     "brief": "TREND: According to zamin.uz (22 Dec 2026), a draft law discussed on 22 December at the Senate's 23rd plenary session provides that fathers in Uzbekistan who have a child will be able to take 5 days of paid leave. A similar proposal reported in December 2024 envisaged 5 paid days within one month of the birth. The provision is a draft and not yet in force.\nSources: https://zamin.uz/uz/ozbekiston/230525-ozbekistonda-farzandli-bolgan-otalarga-5-kunlik-tatil-beriladi.html\nReel idea: Hook: \"Dada, 5 kun yetadimi? 👶\" Use an illustration only, no real faces. Scenes: (1) 5 kun: farzandli bo'lgan otalarga haq to'lanadigan ta'til. Qonun loyihasi Senatda 22-dekabr kuni muhokama qilindi (hali kuchga kirmagan). (2) Humour: 1-kun: tagliklar. 2-kun: tagliklar. 3-kun... yana tagliklar. (3) Ta'til 5 kun, mas'uliyat esa 18+ yil. (4) Oila himoyasi uchun 3 savol: tibbiy polisingiz chaqaloqni qamrab oladimi? Oila boquvchisi hayot sug'urtasiga egami? Bir necha oylik \"qora kun\" jamg'armasi bormi? Lesson: Polis shartlarini tug'ruqdan oldin o'qing: kutish davrlari va istisnolarni tekshiring."
+  },
+  {
+    "date": "2026-12-23",
+    "time": "10:30",
+    "category": "literacy",
+    "topic": "Metan ochiqmi? Eski video va sug'urta",
+    "angle": "Owner request: old methane-station video debunked, then check your policy",
+    "format": "reel",
+    "source_urls": [
+      "https://zamin.uz/uz/ozbekiston/230239-metan-zapravka-lari-qachon-ochilishi-malum-qilindi.html",
+      "https://kun.uz/news/2026/12/19/metan-shoxobchalarning-ish-tartibini-hokimliklar-belgilaydi-energetika-vazirligi-65603"
+    ],
+    "trend": true,
+    "owner": true
   }
 ]

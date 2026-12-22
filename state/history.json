@@ -3064,5 +3064,66 @@
         "https://zamin.uz/uz/ozbekiston/230525-ozbekistonda-farzandli-bolgan-otalarga-5-kunlik-tatil-beriladi.html"
       ]
     }
+  },
+  {
+    "slot": "2026-12-23T10:30",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Metan ochiqmi? Eski video va sug'urta",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Metan ochiqmi? Eski video va sug'urta",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "gas station",
+          "text": "Metan *ochiqmi*? 22-dekabr videosi aslida eski",
+          "seconds": 3
+        },
+        {
+          "footage_query": "gas station",
+          "text": "«22-dekabr: barcha metan shoxobchalar 10:00–16:00 ochiq»",
+          "seconds": 5
+        },
+        {
+          "footage_query": "gas station",
+          "text": "Yo'q! Bu *2025*-yil videosi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "gas station",
+          "text": "Ish vaqtini *hududiy hokimliklar* belgilaydi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "gas station",
+          "text": "Sug'urtada ham avval *tekshiring*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "gas station",
+          "text": "Avval *tekshiring*, keyin ishoning",
+          "seconds": 4
+        }
+      ],
+      "caption": "Metan ochiqmi? Avval tekshiring 👇\n\nTarmoqlarda «22-dekabr kuni barcha metan shoxobchalar 10:00 dan 16:00 gacha ishlaydi» degan video yana tarqaldi.\n\nEnergetika vazirligi izoh berdi: bu video 2025-yil 22-dekabrga tegishli va bu yilgi ish tartibini aks ettirmaydi. Shoxobchalar ish vaqti hududdagi gaz ta'minotiga qarab, mahalliy hokimliklar bilan kelishiladi. Jadvalni hokimlik va shoxobchaning rasmiy sahifalaridan bilib oling.\n\nSug'urtada ham xuddi shunday. Eshitganingizga emas, shartnomaga tayaning:\n✅ Polis haqiqiymi?\n✅ Muddati tugamaganmi?\n✅ Nimani qoplaydi, nimani yo'q?\n\nBu videoni sizga ham yuborishganmidi? Postni yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#metan",
+        "#haydovchi",
+        "#fakenews",
+        "#метан",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://zamin.uz/uz/ozbekiston/230239-metan-zapravka-lari-qachon-ochilishi-malum-qilindi.html",
+        "https://kun.uz/news/2026/12/19/metan-shoxobchalarning-ish-tartibini-hokimliklar-belgilaydi-energetika-vazirligi-65603"
+      ]
+    }
   }
 ]
