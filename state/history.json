@@ -2455,5 +2455,68 @@
     "published_at": "2026-12-22T02:05:49+00:00",
     "youtube_id": "vTCvhjyTfh4",
     "telegram_id": 116
+  },
+  {
+    "slot": "2026-12-22T09:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Mashinangiz shunchaki turgan edi...",
+    "post": {
+      "category": "literacy",
+      "topic": "Mashinangiz shunchaki turgan edi...",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "parked cars quiet street",
+          "text": "Mashinangiz shunchaki *turgan edi*. Ertalab chiqsangiz, mana bu 😳",
+          "seconds": 4
+        },
+        {
+          "footage_query": "dented car door",
+          "text": "Kechasi kimdir *urib ketibdi*. *Kim to'laydi?* 3 qadam:",
+          "seconds": 5
+        },
+        {
+          "footage_query": "car hazard lights street",
+          "text": "1. Hech narsani *qo'zg'atmang*, YPX ga va *sug'urtachiga* xabar bering",
+          "seconds": 5
+        },
+        {
+          "footage_query": "security camera street",
+          "text": "2. *Suratga oling*, *kamera yozuvlarini* so'rang",
+          "seconds": 4
+        },
+        {
+          "footage_query": "car keys documents desk",
+          "text": "3. Aybdorning *OSAGO*'si to'laydi. Aybdor topilmasa, sizni *KASKO* qutqaradi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "parked car night street",
+          "text": "*Sug'urta Olami*: siz yo'qligingizda ham",
+          "seconds": 3
+        }
+      ],
+      "caption": "Kecha Toshkentdagi avariyada yo'l chetida turgan 8 ga yaqin mashina zarar ko'rdi.\n\nEgalari hatto rulda ham emas edi.\n\nMashinangiz turgan joyda zarar ko'rsa nima qilish kerakligini saqlab qo'ying 👇",
+      "hashtags": [
+        "#avariya",
+        "#toshkent",
+        "#osago",
+        "#kasko",
+        "#mashina",
+        "#sugurta",
+        "#sugurtaolami"
+      ],
+      "sources": []
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18457597912133020",
+    "done": true,
+    "published_at": "2026-12-22T04:01:50+00:00",
+    "youtube_id": "9LIIFJKepQM",
+    "telegram_id": 118
   }
 ]
