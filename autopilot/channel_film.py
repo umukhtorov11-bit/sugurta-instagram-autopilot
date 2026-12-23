@@ -29,7 +29,7 @@ def main():
     result = json.loads(RESULT.read_text()) if RESULT.exists() else {}
     if not result.get("id"):
         meta = json.loads((FILM / "video.json").read_text())
-        result = youtube.upload(FILM / "film.mp4", meta["title"], meta["description"], meta["tags"], synthetic=True,
+        result = youtube.upload(FILM / "film.mp4", meta["title"], meta["description"], meta["tags"], synthetic=meta.get("synthetic", False),
                                 publish_at=meta.get("publish_at", ""))
         _save(result)
         print("Uploaded", f"https://www.youtube.com/watch?v={result['id']}", result["privacy"])
