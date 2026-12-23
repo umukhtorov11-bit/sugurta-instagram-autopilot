@@ -1,0 +1,36 @@
+name: Stock footage
+
+on:
+  push:
+    branches: ["claude/project-thread-li9r8t"]
+    paths: ["stock/request.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: stock
+
+jobs:
+  stock:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python -m autopilot.stock
+      - name: Save clips
+        if: always()
+        run: |
+          [ -d stock/out ] || exit 0
+          git config user.name "autopilot-bot"
+          git config user.email "autopilot-bot@users.noreply.github.com"
+          git add stock/out
+          git diff --cached --quiet && exit 0
+          git commit -m "Stock footage"
+          git pull --rebase && git push
