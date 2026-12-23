@@ -453,5 +453,20 @@
     ],
     "trend": true,
     "owner": true
+  },
+  {
+    "date": "2026-12-23",
+    "time": "20:30",
+    "category": "literacy",
+    "topic": "Latipov, Salama va restoran sug‘urtasi (teaser)",
+    "angle": "Owner request: teaser for the full YouTube video about restaurant risks",
+    "format": "reel",
+    "source_urls": [
+      "https://youtu.be/34sAu4C4svg",
+      "https://www.afisha.uz/uz/gorod/2025/11/10/salama",
+      "https://www.adjustersinternational.com/assets/CaseStudy/74777b61c7/5027-V1_Restaurant_Rises_From_the_Ashes-1-v2.pdf"
+    ],
+    "trend": true,
+    "owner": true
   }
 ]

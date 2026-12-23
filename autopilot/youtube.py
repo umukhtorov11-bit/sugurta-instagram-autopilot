@@ -18,6 +18,7 @@ from . import config
 
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
+THUMBNAIL_URL = "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
 W, H = 1080, 1920
 
 
@@ -143,7 +144,10 @@ def tags_for(post: dict) -> list[str]:
 
 
 # --- Upload -----------------------------------------------------------------
-def upload(video: Path, title: str, description: str, tags: list[str]) -> dict:
+def upload(video: Path, title: str, description: str, tags: list[str], synthetic: bool = False,
+           publish_at: str = "") -> dict:
+    """synthetic=True declares realistic AI-made content (YouTube's altered-content disclosure).
+    publish_at (RFC 3339, e.g. 2026-12-23T05:00:00Z) keeps the video private until YouTube publishes it then."""
     token = _access_token()
     meta = {
         "snippet": {"title": title, "description": description, "tags": tags,
@@ -151,6 +155,10 @@ def upload(video: Path, title: str, description: str, tags: list[str]) -> dict:
         "status": {"privacyStatus": config.YT_PRIVACY, "selfDeclaredMadeForKids": False,
                    "embeddable": True},
     }
+    if synthetic:
+        meta["status"]["containsSyntheticMedia"] = True
+    if publish_at:
+        meta["status"].update(privacyStatus="private", publishAt=publish_at)
     size = video.stat().st_size
     r = requests.post(f"{UPLOAD_URL}?uploadType=resumable&part=snippet,status",
                       headers={"Authorization": f"Bearer {token}",
@@ -167,7 +175,17 @@ def upload(video: Path, title: str, description: str, tags: list[str]) -> dict:
     if r2.status_code not in (200, 201):
         raise RuntimeError(f"YouTube upload failed ({r2.status_code}): {r2.text[:400]}")
     body = r2.json()
-    return {"id": body["id"], "privacy": body.get("status", {}).get("privacyStatus", "")}
+    status = body.get("status", {})
+    return {"id": body["id"], "privacy": status.get("privacyStatus", ""),
+            **({"publish_at": status.get("publishAt", "")} if publish_at else {})}
+
+
+def set_thumbnail(video_id: str, image: Path):
+    r = requests.post(THUMBNAIL_URL, params={"videoId": video_id, "uploadType": "media"},
+                      headers={"Authorization": f"Bearer {_access_token()}", "Content-Type": "image/jpeg"},
+                      data=image.read_bytes(), timeout=120)
+    if r.status_code != 200:
+        raise RuntimeError(f"YouTube thumbnail refused ({r.status_code}): {r.text[:400]}")
 
 
 def crosspost(folder: Path, record: dict) -> dict:
@@ -177,7 +195,12 @@ def crosspost(folder: Path, record: dict) -> dict:
                    and not p.name.startswith(("cover", "short")))
     caption = (folder / "caption.txt").read_text()
     video = build_short(folder, media, post)
-    res = upload(video, title_for(post, caption), description_for(caption, post), tags_for(post))
+    title, description = title_for(post, caption), description_for(caption, post)
+    own = folder / "youtube.json"  # optional title and description written only for YouTube
+    if own.exists():
+        meta = json.loads(own.read_text())
+        title, description = meta["title"], meta["description"]
+    res = upload(video, title, description, tags_for(post))
     if res["privacy"] and res["privacy"] != config.YT_PRIVACY:
         print(f"::warning::YouTube kept the video {res['privacy']}: the Google Cloud project has not passed "
               "YouTube's API audit yet, so uploads stay private until it does (see README, YouTube step 6).")

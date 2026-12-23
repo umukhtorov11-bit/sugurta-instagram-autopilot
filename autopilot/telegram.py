@@ -85,7 +85,8 @@ def plan_messages(folder: Path, caption: str) -> tuple[list[Path], str, bool]:
 
 def crosspost(folder: Path, record: dict) -> int:
     """Sends one published post to the channel. Returns the first message id."""
-    caption = (folder / "caption.txt").read_text()
+    own = folder / "caption_telegram.txt"  # optional text written only for Telegram
+    caption = (own if own.exists() else folder / "caption.txt").read_text()
     media, text, fits = plan_messages(folder, caption)
     chat = config.TELEGRAM_CHANNEL
     cap = text if fits else ""
