@@ -509,5 +509,34 @@
     ],
     "trend": true,
     "brief": "TREND: On 23 December uznews.uz reported up to 15% off two Kia models, with instalments from a 25% down payment, from 0% interest, for up to 60 months. The maximum saving is 53.99 million so'm on the K5 and 68.235 million so'm on the Sportage. Autostrada.uz reported that in the 18 December price list the Sportage Luxe base price stayed at 454.9 million so'm, the discount rose from 5% to 15%, and the discounted price is 386.7 million so'm.\nSources: https://uznews.uz/ru/news/115209, https://www.autostrada.uz/sportage-minus-45-millionov/\nReel idea: Hook: \"Mashina arzonladi. Hisob-kitob-chi?\" Scenes: 1) \"Ba'zi avtomobillarga 15% gacha chegirma.\" 2) \"Arzon\" ≠ jami xarajat: narx + muddatli to'lov + sug'urta. 3) OSAGO majburiy, KASKO ixtiyoriy: farqi bitta slaydda. 4) \"Muddatli to'lovda: shartnomada sug'urta talab qilinadimi? Foyda oluvchi kim? O'qing.\" 5) CTA: \"Mashina olishdan oldin bu videoni saqlang.\" Lesson: mashinaning haqiqiy narxini sug'urta bilan birga hisoblang. On screen, keep it brand-neutral (\"ba'zi avtosalonlar\"). Put the brand name and source links in the caption only."
+  },
+  {
+    "date": "2026-12-24",
+    "time": "10:30",
+    "category": "literacy",
+    "topic": "Ronaldoning oyog‘i €100 mln: sizning eng qimmat narsangiz nima?",
+    "angle": "Owner script, hand-made Reel",
+    "format": "reel",
+    "source_urls": [
+      "https://www.goal.com/en/news/real-madrid-insure-cristiano-ronaldos-legs-for-100m/blt101c6b4ff144d09c",
+      "https://www.cnbc.com/2016/09/09/10-expensively-insured-body-parts.html"
+    ],
+    "trend": true,
+    "owner": true,
+    "brief": "Hand-made Reel; publish the approved preview as is."
+  },
+  {
+    "date": "2026-12-24",
+    "time": "17:00",
+    "category": "literacy",
+    "topic": "O‘zga sayyoraliklardan sug‘urta: $10 mln, lekin yiliga $1",
+    "angle": "Owner script, hand-made Reel",
+    "format": "reel",
+    "source_urls": [
+      "https://www.fox35orlando.com/news/florida-company-has-sold-thousands-of-alien-abduction-insurance-policies-and-paid-out-on-1"
+    ],
+    "trend": true,
+    "owner": true,
+    "brief": "Hand-made Reel; publish the approved preview as is."
   }
 ]
