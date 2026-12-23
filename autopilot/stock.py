@@ -1,7 +1,7 @@
 """Pixabay footage for hand-made videos (reads stock/request.json, writes stock/out/).
 
 mode "search": one contact sheet per query, with the clip ids, to choose from.
-mode "fetch":  the chosen clips ("ids"), without sound, 1080p and at most 14 seconds each.
+mode "fetch":  the chosen clips ("ids"), without sound, 1080p and at most 11 seconds each.
 """
 import io
 import json
@@ -55,9 +55,9 @@ def fetch(ids):
         url = _size(_hits(id=i)[0])["url"]
         src = OUT / "download.tmp"
         src.write_bytes(requests.get(url, timeout=180).content)
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-t", "14", "-an", "-vf",
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-t", "11", "-an", "-vf",
                         "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=24",
-                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(dest)],
+                        "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-pix_fmt", "yuv420p", str(dest)],
                        check=True)
         src.unlink()
 
