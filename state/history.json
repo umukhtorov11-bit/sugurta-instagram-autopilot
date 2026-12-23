@@ -3829,5 +3829,123 @@
         "https://www.autostrada.uz/sportage-minus-45-millionov/"
       ]
     }
+  },
+  {
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "approved": true,
+    "issues": [],
+    "slot": "2026-12-24T10:30",
+    "topic": "Ronaldoning oyog‘i €100 mln: sizning eng qimmat narsangiz nima?",
+    "post": {
+      "category": "literacy",
+      "topic": "Ronaldoning oyog‘i €100 mln: sizning eng qimmat narsangiz nima?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "animation",
+          "text": "Ronaldoning oyoqlari: *€100 000 000*. Siznikichi?",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "*2009*: Real Madrid",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Bekxem: *£100 mln*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Chap oyoq < o‘ng oyoq",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Til: *£10 mln*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Sizning eng qimmat narsangiz: *SOG‘LIG‘INGIZ*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Izohda yozing",
+          "seconds": 6
+        }
+      ],
+      "caption": "Ronaldoga oyoq, kofe ustasiga til. Sizga-chi? 👇\n\nBaxtsiz hodisalardan sug‘urta haqida bilmoqchi bo‘lsangiz, izohda yozing.",
+      "hashtags": [
+        "#sugurta",
+        "#ronaldo",
+        "#sugurtaolami"
+      ],
+      "sources": [
+        "https://www.goal.com/en/news/real-madrid-insure-cristiano-ronaldos-legs-for-100m/blt101c6b4ff144d09c",
+        "https://www.cnbc.com/2016/09/09/10-expensively-insured-body-parts.html"
+      ]
+    }
+  },
+  {
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "approved": true,
+    "issues": [],
+    "slot": "2026-12-24T17:00",
+    "topic": "O‘zga sayyoraliklardan sug‘urta: $10 mln, lekin yiliga $1",
+    "post": {
+      "category": "literacy",
+      "topic": "O‘zga sayyoraliklardan sug‘urta: $10 mln, lekin yiliga $1",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "animation",
+          "text": "*$10 000 000*. Rostdan!",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "*$19.95*, ~6 000 ta polis",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Yiliga *$1* = 10 000 000 yil",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Jami: *$10*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Qachon? Qanday? Nima uchun?",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Siz shunday polis *olarmidingiz*?",
+          "seconds": 6
+        }
+      ],
+      "caption": "$10 million va’da, lekin yiliga $1 dan 😂\n\nPolisingiz shartlarini oxirgi marta qachon o‘qigansiz?",
+      "hashtags": [
+        "#sugurta",
+        "#qiziqarli",
+        "#sugurtaolami"
+      ],
+      "sources": [
+        "https://www.fox35orlando.com/news/florida-company-has-sold-thousands-of-alien-abduction-insurance-policies-and-paid-out-on-1"
+      ]
+    }
   }
 ]
