@@ -3576,5 +3576,73 @@
     "published_at": "2026-12-23T15:32:55+00:00",
     "youtube_id": "7RdAH4-Ib_s",
     "telegram_id": 138
+  },
+  {
+    "slot": "2026-12-23T21:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Draft law: 5 paid days of leave for new fathers",
+    "post": {
+      "category": "literacy",
+      "topic": "Qonun loyihasi: farzandli bo'lgan otalarga 5 kunlik haq to'lanadigan ta'til",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "empty nursery crib room",
+          "text": "Dada, *5 kun* yetadimi? 👶",
+          "seconds": 4
+        },
+        {
+          "footage_query": "government building columns",
+          "text": "Otalarga *5 kunlik* haqli ta'til: Senat 22-dekabrda muhokama qildi. Hali *loyiha*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "diapers stack shelf",
+          "text": "1-kun: tagliklar. 2-kun: tagliklar. 3-kun... yana *tagliklar* 😅",
+          "seconds": 4
+        },
+        {
+          "footage_query": "calendar pages turning",
+          "text": "Ta'til *5 kun*, mas'uliyat esa *18+ yil*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "insurance documents desk hands",
+          "text": "Polis chaqaloqni qamraydimi? *Hayot sug'urtasi* bormi? *Qora kun* jamg'armasi-chi?",
+          "seconds": 6
+        },
+        {
+          "footage_query": "hands reading contract",
+          "text": "Polis shartlarini tug'ruqdan *oldin* o'qing. *Saqlang* va kuzatib boring!",
+          "seconds": 5
+        }
+      ],
+      "caption": "Dada, 5 kun yetadimi? 👶\n\nzamin.uz xabariga ko'ra, 22-dekabr kuni Senatning yalpi majlisida muhokama qilingan qonun loyihasida farzandli bo'lgan otalarga 5 kunlik haq to'lanadigan ta'til berilishi nazarda tutilgan.\n\n⚠️ Muhim: bu hozircha loyiha, hali kuchga kirmagan.\n\nTa'til 5 kun, mas'uliyat esa 18+ yil. Oilangiz himoyasi uchun o'zingizga 3 savol bering:\n\n1️⃣ Tibbiy polisingiz chaqaloqni qamrab oladimi?\n2️⃣ Oila boquvchisi hayot sug'urtasiga egami?\n3️⃣ Bir necha oylik \"qora kun\" jamg'armangiz bormi?\n\n💡 Maslahat: polis shartlarini tug'ruqdan oldin o'qing. Kutish davrlari va istisnolarni albatta tekshiring.\n\nBu umumiy moliyaviy savodxonlik ma'lumoti, muayyan kompaniya yoki mahsulot tavsiyasi emas.\n\nSizningcha, otalar uchun 5 kun yetarlimi? Izohda yozing va bo'lajak dadalarga ulashing! 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#otalikta'tili",
+        "#oila",
+        "#moliyaviysavodxonlik",
+        "#hayotsugurtasi",
+        "#страхование",
+        "#отпускдляотцов",
+        "#финграмотность",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://zamin.uz/uz/ozbekiston/230525-ozbekistonda-farzandli-bolgan-otalarga-5-kunlik-tatil-beriladi.html"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18106074908428476",
+    "done": true,
+    "published_at": "2026-12-23T16:16:37+00:00",
+    "youtube_id": "rEJuzzVIhyo",
+    "telegram_id": 139
   }
 ]
