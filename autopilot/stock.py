@@ -2,6 +2,7 @@
 
 mode "search": one contact sheet per query, with the clip ids, to choose from.
 mode "fetch":  the chosen clips ("ids"), without sound, 1080p and at most 11 seconds each.
+mode "photo":  one Wikimedia Commons file ("title"), 3840 px wide, with its licence data.
 """
 import io
 import json
@@ -11,7 +12,7 @@ import requests
 from PIL import Image, ImageDraw
 
 from .config import ROOT
-from .video import BLOCKED_TAGS, PIXABAY_KEY
+from .video import BLOCKED_TAGS, PIXABAY_KEY, UA
 
 API = "https://pixabay.com/api/videos/"
 OUT = ROOT / "stock" / "out"
@@ -62,10 +63,28 @@ def fetch(ids):
         src.unlink()
 
 
+def photo(title):
+    r = requests.get("https://commons.wikimedia.org/w/api.php", headers=UA, timeout=30, params={
+        "action": "query", "format": "json", "titles": title, "prop": "imageinfo",
+        "iiprop": "url|extmetadata", "iiurlwidth": 3840})
+    r.raise_for_status()
+    info = next(iter(r.json()["query"]["pages"].values()))["imageinfo"][0]
+    img = requests.get(info["thumburl"], headers=UA, timeout=60)
+    img.raise_for_status()
+    (OUT / "photo.jpg").write_bytes(img.content)
+    keep = {k: info["extmetadata"].get(k, {}).get("value") for k in ("Artist", "LicenseShortName", "LicenseUrl")}
+    (OUT / "photo.json").write_text(json.dumps({"page": info["descriptionurl"], **keep}, ensure_ascii=False, indent=1))
+
+
 def main():
     req = json.loads((ROOT / "stock" / "request.json").read_text())
     OUT.mkdir(parents=True, exist_ok=True)
-    search(req["queries"]) if req["mode"] == "search" else fetch(req["ids"])
+    if req["mode"] == "search":
+        search(req["queries"])
+    elif req["mode"] == "photo":
+        photo(req["title"])
+    else:
+        fetch(req["ids"])
 
 
 if __name__ == "__main__":
