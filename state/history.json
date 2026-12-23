@@ -3191,5 +3191,75 @@
     "published_at": "2026-12-23T05:56:45+00:00",
     "youtube_id": "NVLZMQr0UP0",
     "telegram_id": 131
+  },
+  {
+    "slot": "2026-12-23T12:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "New Year tree online prepayment scam",
+    "post": {
+      "category": "literacy",
+      "topic": "Yangi yil archasi: onlayn oldindan to'lov firibgarligi",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "christmas tree lights",
+          "text": "Archa rasmda *chiroyli* edi... 🎄",
+          "seconds": 4
+        },
+        {
+          "footage_query": "smartphone screen dark",
+          "text": "*278,3 mlrd so'm*: 2026-yil 1-yanvar–1-oktabr oralig'ida firibgarlar yetkazgan zarar (Markaziy bank)",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands typing phone chat",
+          "text": "Sotuvchi archani *faqat rasmda* ko'rsatadi va *100% oldindan to'lov* so'raydi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "phone notification hands",
+          "text": "Kutilgan: katta archa 🎄 Haqiqat: to'ladingiz → *bloklandingiz* ❌",
+          "seconds": 4
+        },
+        {
+          "footage_query": "smartphone security lock",
+          "text": "Tovarni ko'rmasdan *to'liq to'lamang*. Noma'lum ilova o'rnatmang: *18 800* holat",
+          "seconds": 6
+        },
+        {
+          "footage_query": "christmas ornaments close",
+          "text": "*Saqlang*, yaqinlarga ulashing va @sugurtaolami'ga *obuna bo'ling*",
+          "seconds": 5
+        }
+      ],
+      "caption": "Archa rasmda chiroyli edi... to'lovdan keyin esa chat bloklandi 🎄❌\n\nYangi yil oldidan ijtimoiy tarmoqlarda archa sotuvchi firibgarlar faollashdi. Gazeta.uz yozishicha, bir holatda Telegram'dagi \"menejer\" archani jonli ko'rsatishdan bosh tortgan, faqat rasm yuborgan, pul o'tkazilgach esa xaridorni bloklagan. Sun'iy archa sotuvchilar to'liq oldindan to'lov talab qilayotgani haqida shikoyatlar ham bor.\n\nRaqamlar: Markaziy bank ma'lumotiga ko'ra, 2026-yil 1-yanvardan 1-oktabrgacha firibgarlar 278,3 mlrd so'm zarar yetkazgan. Tezkor choralar bilan 113,1 mlrd so'm bloklangan. Eng ko'p uchragan sxema: telefonga zararli dastur o'rnatish (18 800 holat, 79,3 mlrd so'mdan ortiq zarar).\n\nOddiy qoidalar:\n✅ Tovarni jonli ko'rmasdan to'liq to'lamang\n✅ Video qo'ng'iroq yoki uchrashuv so'rang\n✅ Noma'lum ilova va havolalarni o'rnatmang\n\nEsda tuting: pulni o'zingiz o'tkazsangiz, uni qaytarish juda qiyin. Polis yoki karta himoyangiz bo'lsa, shartlarini o'qing: nima qoplanadi, nima yo'q.\n\nSiz yoki tanishlaringiz shunday \"archa\"ga duch kelganmisiz? Izohda yozing va postni saqlab qo'ying 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#firibgarlik",
+        "#moliyaviysavodxonlik",
+        "#yangiyil",
+        "#archa",
+        "#мошенничество",
+        "#финграмотность",
+        "#страхование",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://www.gazeta.uz/ru/2026/12/18/new-year-scam/",
+        "https://podrobno.uz/cat/obchestvo/ostorozhno-elki-uzbekistantsev-predupredili-o-vozmozhnom-novogodnem-moshennichestve",
+        "https://www.uzdaily.uz/ru/moshenniki-nanesli-ushcherb-v-uzbekistane-na-278-mlrd-sumov/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18391471765236944",
+    "done": true,
+    "published_at": "2026-12-23T07:06:25+00:00",
+    "youtube_id": "_Kt3zqRKxuw",
+    "telegram_id": 132
   }
 ]
