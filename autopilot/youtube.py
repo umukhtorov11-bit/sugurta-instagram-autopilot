@@ -195,7 +195,12 @@ def crosspost(folder: Path, record: dict) -> dict:
                    and not p.name.startswith(("cover", "short")))
     caption = (folder / "caption.txt").read_text()
     video = build_short(folder, media, post)
-    res = upload(video, title_for(post, caption), description_for(caption, post), tags_for(post))
+    title, description = title_for(post, caption), description_for(caption, post)
+    own = folder / "youtube.json"  # optional title and description written only for YouTube
+    if own.exists():
+        meta = json.loads(own.read_text())
+        title, description = meta["title"], meta["description"]
+    res = upload(video, title, description, tags_for(post))
     if res["privacy"] and res["privacy"] != config.YT_PRIVACY:
         print(f"::warning::YouTube kept the video {res['privacy']}: the Google Cloud project has not passed "
               "YouTube's API audit yet, so uploads stay private until it does (see README, YouTube step 6).")
