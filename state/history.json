@@ -3511,5 +3511,70 @@
         "https://www.adjustersinternational.com/assets/CaseStudy/74777b61c7/5027-V1_Restaurant_Rises_From_the_Ashes-1-v2.pdf"
       ]
     }
+  },
+  {
+    "slot": "2026-12-23T20:30",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Latipov, Salama va restoran sug‘urtasi (teaser)",
+    "post": {
+      "category": "literacy",
+      "topic": "Latipov, Salama va restoran sug‘urtasi (teaser)",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "restaurant",
+          "text": "*0 so‘m*: 1 yil restoran",
+          "seconds": 6
+        },
+        {
+          "footage_query": "restaurant",
+          "text": "«Faqatgina asab, xavotir, siqilish *ishladim*»",
+          "seconds": 5
+        },
+        {
+          "footage_query": "restaurant",
+          "text": "*Bankrot*?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "restaurant",
+          "text": "*50 $* ventilyator",
+          "seconds": 6
+        },
+        {
+          "footage_query": "restaurant",
+          "text": "*Kim* to‘ladi?",
+          "seconds": 6
+        },
+        {
+          "footage_query": "restaurant",
+          "text": "To‘liq video *YouTube’da*",
+          "seconds": 7
+        }
+      ],
+      "caption": "Bir yil restoran, foyda esa 0 so‘m. Jahongir Latipov Salama loyihasidan chiqdi. 🍽\n\nU «faqatgina asab, xavotir, siqilish ishladim» deydi. Restoranni nima bankrot qiladi va qaysi zarbani sug‘urta qoplaydi?\n\nTo‘liq video YouTube’da, havola profilda 👆\n\nSizningcha, restoran ochish arziydimi? Izohda yozing 👇\n\n📷 Bino surati: Iymona, CC BY-SA 4.0, Wikimedia Commons",
+      "hashtags": [
+        "#jahongirlatipov",
+        "#restoran",
+        "#biznes",
+        "#sugurta",
+        "#toshkent"
+      ],
+      "sources": [
+        "https://youtu.be/34sAu4C4svg",
+        "https://www.afisha.uz/uz/gorod/2025/11/10/salama",
+        "https://www.adjustersinternational.com/assets/CaseStudy/74777b61c7/5027-V1_Restaurant_Rises_From_the_Ashes-1-v2.pdf"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "17976887373076871",
+    "done": true,
+    "published_at": "2026-12-23T15:32:55+00:00",
+    "youtube_id": "7RdAH4-Ib_s",
+    "telegram_id": 138
   }
 ]
