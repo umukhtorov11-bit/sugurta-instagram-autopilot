@@ -3261,5 +3261,74 @@
     "published_at": "2026-12-23T07:06:25+00:00",
     "youtube_id": "_Kt3zqRKxuw",
     "telegram_id": 132
+  },
+  {
+    "slot": "2026-12-23T15:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Ice and frost to −20°C, 23–26 December",
+    "post": {
+      "category": "literacy",
+      "topic": "Muz va −20°C gacha sovuq (23–26-dekabr): haydovchi va piyoda uchun polis tafsilotlari",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "icy road winter",
+          "text": "Muz — eng *ayyor* yo'lovchi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "frozen road snow night",
+          "text": "23–26-dekabr: ayrim yo'llarda *gololed*, kechasi *−20°C* gacha",
+          "seconds": 5
+        },
+        {
+          "footage_query": "car driving snowy road",
+          "text": "Haydovchiga: *masofani* oshiring, keskin *tormoz* bermang",
+          "seconds": 4
+        },
+        {
+          "footage_query": "car insurance documents",
+          "text": "Majburiy avtosug'urta — boshqalarga zarar. O'z mashinangiz uchun — *KASKO*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "icy sidewalk winter",
+          "text": "Piyodaga: polisingiz muzda *yiqilishni* qoplaydimi? Tekshiring",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calendar office desk",
+          "text": "Polis muddati tugamaganmi? *Bugun* tekshiring. Saqlang va obuna bo'ling",
+          "seconds": 5
+        }
+      ],
+      "caption": "Muz — eng ayyor \"yo'lovchi\": ko'rinmaydi, lekin xarajatni olib keladi.\n\nO'zgidromet ma'lumotiga ko'ra, 23–26-dekabr kunlari ayrim yo'llarda kuchli sovuq va gololed kutilmoqda. Eng sovuq hududlar — Qoraqalpog'iston va Xorazm: kechasi −15...−20°C, kunduzi −5...−10°C. Toshkentda tunda −10°C gacha sovuq bo'lishi mumkin.\n\nHaydovchilar uchun:\n— oldingi mashinadan masofani oshiring;\n— keskin tormoz bermang, tezlikni kamaytiring.\n\nPolis tafsilotlari:\n— Majburiy avtosug'urta (OSAGO) siz boshqalarga yetkazgan zararni qoplaydi.\n— O'z mashinangizdagi zarar uchun odatda ixtiyoriy KASKO kerak bo'ladi. Shartnomangizdagi istisnolarni o'qing.\n\nPiyodalar uchun:\nMuzda yiqilish — kutilmagan tibbiy xarajat. Baxtsiz hodisa yoki tibbiy polisingiz bunday holatni qoplaydimi, oldindan tekshiring.\n\nYangi yil ta'tilida polis muddati tugab qolmaydimi? Bugun tekshiring.\n\nPostni saqlang va yaqinlaringizga ulashing. Sizning hududingizda yo'llar qanday?",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "KASKO",
+        "OSAGO",
+        "gololed",
+        "sovuq",
+        "haydovchi",
+        "страхование",
+        "гололед",
+        "Узбекистан"
+      ],
+      "sources": [
+        "https://nuz.uz/2026/12/21/morozy-do-%E2%88%9220-gradusov-i-sneg-kakoj-budet-pogoda-v-uzbekistane-na-etoj-nedele/",
+        "https://airpress.kz/travel/uzbekistan-morozy-20-gradusov-gololed/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "17923620345539596",
+    "done": true,
+    "published_at": "2026-12-23T10:01:32+00:00",
+    "youtube_id": "j_PNnYx3HVE",
+    "telegram_id": 135
   }
 ]
