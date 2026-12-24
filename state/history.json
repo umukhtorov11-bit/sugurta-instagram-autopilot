@@ -4212,5 +4212,74 @@
     "published_at": "2026-12-24T07:06:40+00:00",
     "youtube_id": "PvMBBd55hgQ",
     "telegram_id": 150
+  },
+  {
+    "slot": "2026-12-24T15:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "4-day New Year break and travel to Istanbul: checks and insurance",
+    "post": {
+      "category": "literacy",
+      "topic": "4 kunlik Yangi yil dam olishi va Istanbulga safar: tekshiruvlar va sug'urta",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "calendar pages desk",
+          "text": "4 kun dam + safar = *3 ta tekshiruv*. 31-dekabr – 3-yanvar ketma-ket dam",
+          "seconds": 4
+        },
+        {
+          "footage_query": "airport terminal hallway",
+          "text": "Istanbulda qo'shimcha tekshiruv? Konsullik: *barcha davlat* fuqarolari uchun",
+          "seconds": 6
+        },
+        {
+          "footage_query": "passport documents hands",
+          "text": "Hujjatlar ✔ Migratsiya *qoidalari* ✔ Sayohat *polisi* ✔",
+          "seconds": 5
+        },
+        {
+          "footage_query": "reading contract document",
+          "text": "Polis davolanishni qoplashi mumkin. Safar bekor bo'lsa-chi? *Shartlarni* o'qing",
+          "seconds": 5
+        },
+        {
+          "footage_query": "house door lock key",
+          "text": "Uy 4 kun bo'sh qoladimi? *Uy sug'urtangiz* bormi?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "airplane wing sky",
+          "text": "Safardan oldin *saqlab qo'ying* va @sugurtaolami ga obuna bo'ling",
+          "seconds": 4
+        }
+      ],
+      "caption": "4 kun dam + safar = 3 ta tekshiruv ✈️\n\nO'zbekistonda 31-dekabrdan (payshanba) 3-yanvargacha (yakshanba) ketma-ket 4 kun dam olinadi: 1-yanvar bayram, 2-yanvar qo'shimcha dam olish kuni.\n\nKo'pchilik bu kunlarni safarda o'tkazmoqchi. 23-dekabr kuni Istanbuldagi Bosh konsullik Toshkent va Samarqanddan kelgan yo'lovchilarni qo'shimcha tekshirish haqidagi xabarlarni o'rgandi. Konsullik ma'lumotiga ko'ra, yo'lovchilardan biri ilgari Turkiya qonunchiligini buzgan, qolganlar xavf tahlili guruhi tomonidan qo'shimcha tekshiruv va suhbatdan o'tgan. Turk tomoni tekshiruvlar barcha davlat fuqarolariga nisbatan qo'llanishini bildirgan. Konsullik fuqarolarni Turkiya migratsiya qoidalariga rioya qilishga chaqirdi.\n\nSafarga chiqishdan oldin:\n✔ Hujjatlaringizni tekshiring\n✔ Borayotgan davlat qoidalarini bilib oling\n✔ Sayohat polisi shartlarini o'qing: u nimani qoplaydi, nimani qoplamaydi? Masalan, safar bekor bo'lsa-chi?\n\nBonus: uy 4 kun bo'sh qolsa, uy sug'urtangiz bor-yo'qligini ham bir eslab qo'ying.\n\nSiz bayramni qayerda o'tkazasiz? Postni saqlab qo'ying va safarga chiqayotgan yaqinlaringizga ulashing!",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#sayohat",
+        "#sayohatsugurtasi",
+        "#yangiyil",
+        "#damolish",
+        "#moliyaviysavodxonlik",
+        "#страхование",
+        "#путешествие",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://zamin.uz/uz/jamiyat/228983-rasman-ozbekistonda-yangi-yil-arafasida-ketma-ket-4-kun-dam-olinadi.html",
+        "https://nuz.uz/2026/12/23/v-genkonsulstve-prokommentirovali-dopolnitelnye-proverki-uzbekistanczev-v-aeroportu-stambula/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "17945692902123149",
+    "done": true,
+    "published_at": "2026-12-24T10:00:59+00:00",
+    "youtube_id": "Ttw14fxdfUI",
+    "telegram_id": 152
   }
 ]
