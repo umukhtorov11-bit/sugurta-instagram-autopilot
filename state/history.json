@@ -3947,5 +3947,141 @@
         "https://www.fox35orlando.com/news/florida-company-has-sold-thousands-of-alien-abduction-insurance-policies-and-paid-out-on-1"
       ]
     }
+  },
+  {
+    "slot": "2026-12-24T09:00",
+    "live": false,
+    "preview": true,
+    "category": "regulation",
+    "format": "video_carousel",
+    "topic": "Tadbirkor va o‘zini o‘zi band qilganlar uchun majburiy ijtimoiy sug‘urta taklifi",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "regulation",
+      "topic": "Tadbirkor va o‘zini o‘zi band qilganlar uchun majburiy ijtimoiy sug‘urta taklifi",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "users",
+          "title": "Kimlarga tegishli bo‘lishi mumkin?",
+          "body": "Taklifga ko‘ra, majburiy ijtimoiy sug‘urta uch toifaga tatbiq etilishi mumkin: yakka tartibdagi tadbirkorlar, o‘zini o‘zi band qilganlar va O‘zbekistonda ishlayotgan chet elliklar.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "plane",
+          "title": "Mehnat muhojirlari uchun: ixtiyoriy",
+          "body": "Mehnat muhojirlari uchun ijtimoiy sug‘urta majburiy bo‘lmaydi. Taklifda ular uchun bu ixtiyoriy tanlov bo‘lib qolishi ko‘rsatilgan.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "Muhim: bu hali qonun emas",
+          "body": "Hozircha bu faqat taklif, ya’ni loyiha. Rasmiy hujjat qabul qilinmaguncha hech qanday yangi majburiyat yo‘q. Manba: tafs.uz, 1-dekabr 2026.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "office desk documents",
+          "text": "Tadbirkor va o‘zini o‘zi band qilganlarga *majburiy* *ijtimoiy sug‘urta* taklif qilindi",
+          "seconds": 6
+        }
+      ],
+      "caption": "Tadbirkor yoki o‘zini o‘zi band qilgan bo‘lsangiz, bu yangilik sizga tegishli bo‘lishi mumkin 👇\n\nO‘zbekistonda majburiy ijtimoiy sug‘urtani kengaytirish taklif qilindi.\n\nKimlar qamrab olinishi mumkin:\n• yakka tartibdagi tadbirkorlar;\n• o‘zini o‘zi band qilganlar;\n• O‘zbekistonda ishlayotgan chet elliklar.\n\nMehnat muhojirlari uchun esa ijtimoiy sug‘urta ixtiyoriy bo‘lib qoladi.\n\n⚠️ Diqqat: bu hali qonun emas, faqat loyiha. Hujjat rasman qabul qilinmaguncha yangi majburiyat yo‘q. Rasmiy qaror chiqsa, albatta xabar beramiz.\n\nSizningcha, o‘zini o‘zi band qilganlar uchun majburiy ijtimoiy sug‘urta foydalimi? Fikringizni izohda yozing va tadbirkor do‘stlaringizga ulashing.",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "ijtimoiysugurta",
+        "tadbirkor",
+        "ozinioziband",
+        "yatt",
+        "qonunloyihasi",
+        "социальноестрахование",
+        "самозанятые",
+        "страхованиеуз"
+      ],
+      "sources": [
+        "https://tafs.uz/en/2026/12/01/uzbekistan-proposes-extending-mandatory-social-insurance-to-individual-entrepreneurs-and-self-employed-persons"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-24T09:00",
+    "live": true,
+    "preview": false,
+    "category": "regulation",
+    "format": "video_carousel",
+    "topic": "Tadbirkor va o‘zini o‘zi band qilganlar uchun majburiy ijtimoiy sug‘urta taklifi",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "regulation",
+      "topic": "Tadbirkor va o‘zini o‘zi band qilganlar uchun majburiy ijtimoiy sug‘urta taklifi",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "users",
+          "title": "Kimlarga tegishli bo‘lishi mumkin?",
+          "body": "Taklifga ko‘ra, majburiy ijtimoiy sug‘urta uch toifaga tatbiq etilishi mumkin: yakka tartibdagi tadbirkorlar, o‘zini o‘zi band qilganlar va O‘zbekistonda ishlayotgan chet elliklar.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "plane",
+          "title": "Mehnat muhojirlari uchun: ixtiyoriy",
+          "body": "Mehnat muhojirlari uchun ijtimoiy sug‘urta majburiy bo‘lmaydi. Taklifda ular uchun bu ixtiyoriy tanlov bo‘lib qolishi ko‘rsatilgan.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "Muhim: bu hali qonun emas",
+          "body": "Hozircha bu faqat taklif, ya’ni loyiha. Rasmiy hujjat qabul qilinmaguncha hech qanday yangi majburiyat yo‘q. Manba: tafs.uz, 1-dekabr 2026.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "office desk documents",
+          "text": "Tadbirkor va o‘zini o‘zi band qilganlarga *majburiy* *ijtimoiy sug‘urta* taklif qilindi",
+          "seconds": 6
+        }
+      ],
+      "caption": "Tadbirkor yoki o‘zini o‘zi band qilgan bo‘lsangiz, bu yangilik sizga tegishli bo‘lishi mumkin 👇\n\nO‘zbekistonda majburiy ijtimoiy sug‘urtani kengaytirish taklif qilindi.\n\nKimlar qamrab olinishi mumkin:\n• yakka tartibdagi tadbirkorlar;\n• o‘zini o‘zi band qilganlar;\n• O‘zbekistonda ishlayotgan chet elliklar.\n\nMehnat muhojirlari uchun esa ijtimoiy sug‘urta ixtiyoriy bo‘lib qoladi.\n\n⚠️ Diqqat: bu hali qonun emas, faqat loyiha. Hujjat rasman qabul qilinmaguncha yangi majburiyat yo‘q. Rasmiy qaror chiqsa, albatta xabar beramiz.\n\nSizningcha, o‘zini o‘zi band qilganlar uchun majburiy ijtimoiy sug‘urta foydalimi? Fikringizni izohda yozing va tadbirkor do‘stlaringizga ulashing.",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "ijtimoiysugurta",
+        "tadbirkor",
+        "ozinioziband",
+        "yatt",
+        "qonunloyihasi",
+        "социальноестрахование",
+        "самозанятые",
+        "страхованиеуз"
+      ],
+      "sources": [
+        "https://tafs.uz/en/2026/12/01/uzbekistan-proposes-extending-mandatory-social-insurance-to-individual-entrepreneurs-and-self-employed-persons"
+      ]
+    },
+    "media_id": "18352629061256354",
+    "done": true,
+    "published_at": "2026-12-24T04:02:05+00:00",
+    "telegram_id": 145
   }
 ]
