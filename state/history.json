@@ -4601,5 +4601,128 @@
     "published_at": "2026-12-24T16:41:24+00:00",
     "youtube_id": "83kLd7LIqIo",
     "telegram_id": 163
+  },
+  {
+    "slot": "2026-12-25T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Tashkent's 35-metre main New Year tree: official opening on 25 December",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Toshkentdagi 35 metrlik bosh archa rasmiy ochilishi va uydagi archa xavfsizligi",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "giant christmas tree night",
+          "text": "Bosh archa — *35 metr*. Sizning archangiz-chi?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "decorated christmas tree lights",
+          "text": "Bugun — *rasmiy ochilish*. Archa har kuni *11:00–22:00* ochiq",
+          "seconds": 5
+        },
+        {
+          "footage_query": "home christmas tree garland",
+          "text": "Katta archani mutaxassislar o‘rnatadi. Uydagisining *xavfsizligi* — sizning qo‘lingizda",
+          "seconds": 5
+        },
+        {
+          "footage_query": "power strip plugs closeup",
+          "text": "Girlyandani tunda *o‘chiring* · isitgich yonida qo‘ymang · bitta uzaytirgichga hammasini ulamang",
+          "seconds": 6
+        },
+        {
+          "footage_query": "insurance documents desk",
+          "text": "*Uy sug‘urtangiz* bormi? Yong‘in va elektr nosozligi qoplanadimi — *shartlarini* o‘qing",
+          "seconds": 5
+        },
+        {
+          "footage_query": "cozy window lights evening",
+          "text": "Bayram yorug‘ bo‘lsin, uy ham omon bo‘lsin ✨ *Saqlab qo‘ying* va obuna bo‘ling",
+          "seconds": 4
+        }
+      ],
+      "caption": "Bosh archa — 35 metr. Sizning archangiz-chi? 🎄\n\nBugun, 25-dekabr kuni Toshkentning bosh Yangi yil archasi rasman ochiladi. Archa Alisher Navoiy nomidagi Milliy kutubxona qarshisidagi maydonda joylashgan va har kuni 11:00 dan 22:00 gacha ochiq.\n\nPoytaxtdagi 18 ta manzilda Yangi yil yarmarkalari 10-yanvargacha davom etadi.\n\nKatta archani mutaxassislar o‘rnatadi. Uydagi archa va girlyandalar xavfsizligi esa sizning qo‘lingizda:\n\n💡 Girlyandani tunda va uydan chiqayotganda o‘chiring\n🔥 Archani isitgich yonida qo‘ymang\n🔌 Bitta uzaytirgichga hamma narsani ulamang\n\nBayram chiroqlari — elektr bilan bog‘liq qo‘shimcha xavf. Uy sug‘urtangiz bo‘lsa, polis shartlarini ochib ko‘ring: yong‘in va elektr nosozligidan kelgan zarar qoplanadimi, qanday istisnolar bor.\n\nBayram yorug‘ bo‘lsin, uy ham omon bo‘lsin ✨\n\nPostni saqlab qo‘ying va yaqinlaringizga yuboring. Sizning archangiz necha metr? 👇",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "yangiyil",
+        "toshkent",
+        "uysugurtasi",
+        "xavfsizlik",
+        "moliyaviysavodxonlik",
+        "страхование",
+        "новыйгод",
+        "ташкент"
+      ],
+      "sources": [
+        "https://anhor.uz/uzl/news/yangi-yil-archasi-2027"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-25T15:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Uzbek boxers No. 1 in 5 of 9 men's weight classes in the World Boxing December rankings",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "World Boxing dekabr reytingi: o‘zbek bokschilari erkaklar o‘rtasidagi 9 vazndan 5 tasida 1-o‘rinda. Moliyaviy himoya bokschi himoyasi kabi ishlaydi",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "boxing gloves close up",
+          "text": "9 vazndan 5 tasida *1-o‘rin* — O‘zbekiston! 🥊 *5/9* Tabriklaymiz!",
+          "seconds": 5
+        },
+        {
+          "footage_query": "boxing gloves punching bag",
+          "text": "Chempion avval *himoyani* o‘rganadi, keyin zarbani.",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator documents desk",
+          "text": "Sizning himoyangiz: *favqulodda jamg‘arma*, *tibbiy polis*, mashina polisi.",
+          "seconds": 6
+        },
+        {
+          "footage_query": "empty boxing ring",
+          "text": "Hayot zarbasi ogohlantirmaydi. *Qo‘lqopsiz* ringga chiqmang.",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands holding phone",
+          "text": "Saqlab qo‘ying va *@sugurtaolami* ga obuna bo‘ling!",
+          "seconds": 4
+        }
+      ],
+      "caption": "9 vazndan 5 tasida 1-o‘rin — O‘zbekiston! 🥊 Tabriklaymiz!\n\nWorld Boxing’ning dekabr reytingida o‘zbekistonlik bokschilar erkaklar o‘rtasidagi 9 ta vazn toifasidan 5 tasida peshqadam bo‘ldi.\n\nAbdumalik Xalakov (−60 kg, 3 075 ochko) va Asadxo‘ja Mo‘ydinxo‘jayev (−65 kg, 2 125 ochko) — 1-o‘rinda. Ayollar o‘rtasida Navbahor Hamidova (−65 kg) 2-o‘rinda. Barcha bokschilarimizni tabriklaymiz! 🇺🇿\n\nRingdan bir saboq: chempion avval himoyani o‘rganadi, keyin zarbani.\n\nHayotda ham shunday. Kasallik, avtohalokat yoki daromadning to‘satdan to‘xtashi oldindan ogohlantirmaydi. Sizning «himoyangiz»:\n🛡 favqulodda jamg‘arma\n🛡 tibbiy polis\n🛡 mashina polisi\n\nQo‘lqopsiz ringga chiqmang.\n\nSizning himoyangizda nimalar bor? Izohda yozing va postni saqlab qo‘ying 👇",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "boks",
+        "Ozbekiston",
+        "WorldBoxing",
+        "moliyaviysavodxonlik",
+        "himoya",
+        "страхование",
+        "финансоваяграмотность",
+        "бокс"
+      ],
+      "sources": [
+        "https://zamin.uz/uz/sport/230696-world-boxing-dekabr-reytingi-ozbekistonlik-bokschilar-5-vaznda-birinchi-orinni-egalladi.html",
+        "https://zamin.uz/uz/sport/230484-world-boxing-reytingi-erkaklar-ortasida-5-ta-vaznda-ozbekistonlik-bokschilar-peshqadam.html",
+        "https://daryo.uz/2026/12/21/world-boxing-reytingi-yangilandi-ozbekistonlik-bokschilarning-natijalari-qanday/"
+      ]
+    }
   }
 ]
