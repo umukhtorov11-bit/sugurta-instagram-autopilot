@@ -1,0 +1,18 @@
+name: Free photo search
+on:
+  push:
+    branches: ["claude/project-thread-sat1i4"]
+    paths: ["photo/find.py"]
+permissions:
+  contents: write
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python photo/find.py
+      - run: |
+          git config user.name "autopilot-bot"
+          git config user.email "autopilot-bot@users.noreply.github.com"
+          git add photo && git commit -m "Free photo candidates" && git push
