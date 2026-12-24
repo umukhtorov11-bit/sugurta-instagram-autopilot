@@ -4150,5 +4150,67 @@
     "published_at": "2026-12-24T05:31:32+00:00",
     "youtube_id": "r5J5lrx9nro",
     "telegram_id": 149
+  },
+  {
+    "slot": "2026-12-24T12:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Bank card fraud: 33.1 billion so'm in November",
+    "post": {
+      "category": "literacy",
+      "topic": "Bank kartasi firibgarligi: noyabrda 33,1 mlrd so'm yo'qotildi",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "bank card hands phone",
+          "text": "Bir oyda *33,1 mlrd so'm*. Navbat sizdami?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "smartphone notifications screen",
+          "text": "Noyabrda kartadan pul o'g'irlanishi bo'yicha *5 100+ murojaat* (Cardblock)",
+          "seconds": 5
+        },
+        {
+          "footage_query": "phone ringing desk",
+          "text": "\"Bank xodimiman, kodni ayting...\" Go'shakni qo'ying! *SMS-kod* faqat sizniki",
+          "seconds": 6
+        },
+        {
+          "footage_query": "reading contract documents",
+          "text": "Kartangiz *sug'urtalanganmi*? Shartlarni o'qing: kodni o'zingiz bergan holat qoplanadimi?",
+          "seconds": 6
+        },
+        {
+          "footage_query": "hands holding smartphone",
+          "text": "*Saqlab qo'ying* va ota-onangizga yuboring. @sugurtaolami'ga obuna bo'ling",
+          "seconds": 4
+        }
+      ],
+      "caption": "Bir oyda 33,1 mlrd so'm. Navbat sizdami? 💳\n\nMarkaziy bank hisobotiga tayangan repost.uz ma'lumotiga ko'ra, 2026-yil noyabr oyida O'zbekistonda IIVning Cardblock platformasida qayd etilgan firibgarliklar orqali odamlar 33,1 mlrd so'm yo'qotgan.\n\nBir oyning o'zida Cardblock'ka bank kartalaridan pul o'g'irlangani bo'yicha 5 100 dan ortiq murojaat kelib tushgan.\n\n📞 Keng tarqalgan usullardan biri: \"Bank xodimiman, SMS-kodni ayting...\". Bunday qo'ng'iroqda gapni cho'zmang, go'shakni qo'ying.\n\n🔐 Eng yaxshi himoya oddiy: SMS-kod, karta muddati va CVV hech kimga aytilmaydi. Hatto o'zini bank xodimi deb tanishtirgan odamga ham.\n\n🛡 Sug'urta darsi: kartangiz sug'urtalangan bo'lsa ham, shartnomadagi istisnolarni oldindan o'qing. Kodni o'zingiz bergan holat qoplanadimi yoki yo'qmi? Buni pul yo'qolganidan keyin emas, oldin bilish kerak.\n\nSaqlab qo'ying va ota-onangizga yuboring. Sizga ham shunday qo'ng'iroq bo'lganmi?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#firibgarlik",
+        "#kiberxavfsizlik",
+        "#bankkartasi",
+        "#moliyaviysavodxonlik",
+        "#мошенничество",
+        "#кибербезопасность",
+        "#страхование"
+      ],
+      "sources": [
+        "https://repost.uz/skamyat-lyudey-bez-ostanovki"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18086278796563977",
+    "done": true,
+    "published_at": "2026-12-24T07:06:40+00:00",
+    "youtube_id": "PvMBBd55hgQ",
+    "telegram_id": 150
   }
 ]
