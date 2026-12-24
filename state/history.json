@@ -4281,5 +4281,66 @@
     "published_at": "2026-12-24T10:00:59+00:00",
     "youtube_id": "Ttw14fxdfUI",
     "telegram_id": 152
+  },
+  {
+    "slot": "2026-12-24T17:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "O‘zga sayyoraliklardan sug‘urta: $10 mln, lekin yiliga $1",
+    "post": {
+      "category": "literacy",
+      "topic": "O‘zga sayyoraliklardan sug‘urta: $10 mln, lekin yiliga $1",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "animation",
+          "text": "*$10 000 000*. Rostdan!",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "*$19.95*, ~6 000 ta polis",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Yiliga *$1* = 10 000 000 yil",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Jami: *$10*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Qachon? Qanday? Nima uchun?",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Siz shunday polis *olarmidingiz*?",
+          "seconds": 6
+        }
+      ],
+      "caption": "$10 million va’da, lekin yiliga $1 dan 😂\n\nPolisingiz shartlarini oxirgi marta qachon o‘qigansiz?",
+      "hashtags": [
+        "#sugurta",
+        "#qiziqarli",
+        "#sugurtaolami"
+      ],
+      "sources": [
+        "https://www.fox35orlando.com/news/florida-company-has-sold-thousands-of-alien-abduction-insurance-policies-and-paid-out-on-1"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "17956746396052883",
+    "done": true,
+    "published_at": "2026-12-24T12:00:56+00:00",
+    "youtube_id": "zHF1_FMKavk",
+    "telegram_id": 154
   }
 ]
