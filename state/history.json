@@ -4532,5 +4532,74 @@
     "done": true,
     "published_at": "2026-12-24T14:00:50+00:00",
     "telegram_id": 155
+  },
+  {
+    "slot": "2026-12-24T21:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Car discounts up to 15%: insurance in the real cost",
+    "post": {
+      "category": "literacy",
+      "topic": "Car discounts up to 15%: insurance in the real cost",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "car showroom new cars",
+          "text": "Mashina *arzonladi*. Hisob-kitob-chi?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "car dealership interior",
+          "text": "Ba'zi avtosalonlarda avtomobillarga *15% gacha* chegirma",
+          "seconds": 4
+        },
+        {
+          "footage_query": "calculator documents desk",
+          "text": "Arzon ≠ jami xarajat: *narx + muddatli to'lov + sug'urta*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "car driving city road",
+          "text": "*OSAGO* – majburiy. *KASKO* – ixtiyoriy: o'z mashinangiz zararini qoplaydi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands signing contract",
+          "text": "Muddatli to'lovda sug'urta *talab qilinadimi*? *Foyda oluvchi* kim? O'qing",
+          "seconds": 5
+        },
+        {
+          "footage_query": "car keys hand",
+          "text": "Mashina olishdan oldin bu videoni *saqlang*",
+          "seconds": 4
+        }
+      ],
+      "caption": "Mashina arzonladi. Hisob-kitob-chi? 🚗\n\n23-dekabr kuni uznews.uz xabar berishicha, Kia'ning ikki modeliga 15% gacha chegirma e'lon qilingan. Muddatli to'lov: boshlang'ich to'lov 25% dan, foiz 0% dan, muddat 60 oygacha. Maksimal tejash: K5 uchun 53,99 mln so'm, Sportage uchun 68,235 mln so'm.\n\nAutostrada.uz ma'lumotiga ko'ra, 18-dekabr narxnomasida Sportage Luxe bazaviy narxi 454,9 mln so'mligicha qolgan, chegirma 5% dan 15% ga oshgan, chegirmali narx – 386,7 mln so'm.\n\nLekin mashinaning haqiqiy narxi faqat prays-listdagi raqam emas:\n🔹 Avtomobil narxi\n🔹 Muddatli to'lov shartlari va qo'shimcha to'lovlar\n🔹 Sug'urta\n\nOSAGO – majburiy: boshqalarga yetkazilgan zararni qoplaydi.\nKASKO – ixtiyoriy: o'z avtomobilingizga yetkazilgan zararni qoplaydi.\n\nMuddatli to'lovda shartnomani diqqat bilan o'qing:\n✅ Sug'urta majburiy talab qilinadimi?\n✅ Polisni qaysi kompaniyadan olish kerak, o'zingiz tanlay olasizmi?\n✅ Foyda oluvchi kim – siz yoki sotuvchi/bank?\n\nXulosa: mashinaning haqiqiy narxini sug'urta bilan birga hisoblang.\n\nBu post reklama emas, moliyaviy savodxonlik uchun.\n\nManbalar:\nhttps://uznews.uz/ru/news/115209\nhttps://www.autostrada.uz/sportage-minus-45-millionov/\n\nMashina olishdan oldin saqlab qo'ying va mashina olmoqchi bo'lgan do'stingizga ulashing 📌",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#OSAGO",
+        "#KASKO",
+        "#avtokredit",
+        "#moliyaviysavodxonlik",
+        "#avtomobil",
+        "#страхование",
+        "#автострахование",
+        "#осаго"
+      ],
+      "sources": [
+        "https://uznews.uz/ru/news/115209",
+        "https://www.autostrada.uz/sportage-minus-45-millionov/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18131059484301027",
+    "done": true,
+    "published_at": "2026-12-24T16:41:24+00:00",
+    "youtube_id": "83kLd7LIqIo",
+    "telegram_id": 163
   }
 ]
