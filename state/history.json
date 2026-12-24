@@ -4083,5 +4083,72 @@
     "done": true,
     "published_at": "2026-12-24T04:02:05+00:00",
     "telegram_id": 145
+  },
+  {
+    "slot": "2026-12-24T10:30",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Ronaldoning oyog‘i €100 mln: sizning eng qimmat narsangiz nima?",
+    "post": {
+      "category": "literacy",
+      "topic": "Ronaldoning oyog‘i €100 mln: sizning eng qimmat narsangiz nima?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "animation",
+          "text": "Ronaldoning oyoqlari: *€100 000 000*. Siznikichi?",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "*2009*: Real Madrid",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Bekxem: *£100 mln*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Chap oyoq < o‘ng oyoq",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Til: *£10 mln*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Sizning eng qimmat narsangiz: *SOG‘LIG‘INGIZ*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Izohda yozing",
+          "seconds": 6
+        }
+      ],
+      "caption": "Ronaldoga oyoq, kofe ustasiga til. Sizga-chi? 👇\n\nBaxtsiz hodisalardan sug‘urta haqida bilmoqchi bo‘lsangiz, izohda yozing.",
+      "hashtags": [
+        "#sugurta",
+        "#ronaldo",
+        "#sugurtaolami"
+      ],
+      "sources": [
+        "https://www.goal.com/en/news/real-madrid-insure-cristiano-ronaldos-legs-for-100m/blt101c6b4ff144d09c",
+        "https://www.cnbc.com/2016/09/09/10-expensively-insured-body-parts.html"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18105192251537446",
+    "done": true,
+    "published_at": "2026-12-24T05:31:32+00:00",
+    "youtube_id": "r5J5lrx9nro",
+    "telegram_id": 149
   }
 ]
