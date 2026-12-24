@@ -4342,5 +4342,195 @@
     "published_at": "2026-12-24T12:00:56+00:00",
     "youtube_id": "zHF1_FMKavk",
     "telegram_id": 154
+  },
+  {
+    "slot": "2026-12-24T19:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Polis olishdan oldin beriladigan 5 ta savol",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Polis olishdan oldin beriladigan 5 ta savol",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield-check",
+          "title": "Polis olishdan oldin 5 ta savol",
+          "body": "Imzo qo‘yishdan oldin shularni aniqlang. Shunda to‘lov paytida kutilmagan holat bo‘lmaydi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "wallet",
+          "title": "1. Sug‘urta limiti qancha?",
+          "body": "Limit kompaniya to‘laydigan eng ko‘p summa. Zarar limitdan oshsa, farqini o‘zingiz to‘laysiz. Limit mashina, uy yoki davolanishning real narxiga yetishini tekshiring.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "triangle-alert",
+          "title": "2. Qaysi holatlar qoplanmaydi?",
+          "body": "Istisnolar ro‘yxatini oxirigacha o‘qing. Aynan shu bandlar to‘lov rad etilishiga sabab bo‘ladi. Tushunarsiz band bo‘lsa, kompaniyadan yozma izoh so‘rang.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "percent",
+          "title": "3. Franshiza bormi va qancha?",
+          "body": "Franshiza zararning o‘zingiz qoplaydigan qismi. U summa yoki foizda belgilanadi. Franshiza yuqori bo‘lsa polis arzonroq, lekin kichik zararlar uchun to‘lov olmasligingiz mumkin.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "calendar",
+          "title": "4. Ariza berish muddati qancha?",
+          "body": "Hodisa haqida qancha vaqt ichida xabar berish kerakligini oldindan bilib oling. Muddat o‘tib ketsa, to‘lov kechikishi yoki rad etilishi mumkin. Kerakli hujjatlar ro‘yxatini ham so‘rang.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "5. Polis haqiqiymi?",
+          "body": "Kompaniyaning litsenziyasi borligini va polis raqami uning rasmiy tizimida ko‘rinishini tekshiring. Haddan tashqari arzon va rasmiylashtirilmagan takliflardan ehtiyot bo‘ling.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "cta",
+          "icon": "circle-check",
+          "title": "Saqlab qo‘ying va yaqinlaringizga yuboring",
+          "body": "Bu umumiy maslahat, biror kompaniya tavsiyasi emas. Shartnomani doim to‘liq o‘qing. Polis olishda siz nimaga e’tibor berasiz? Izohlarda yozing.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Polisni sotib oldingiz, lekin nimani sotib olganingizni bilasizmi? 🤔\n\nKo‘pchilik faqat narxga qaraydi. Muammo esa hodisa bo‘lganda chiqadi: to‘lov kam, kechikadi yoki umuman rad etiladi.\n\nImzo qo‘yishdan oldin 5 ta savolga javob oling:\n\n1️⃣ Sug‘urta limiti qancha?\n2️⃣ Qaysi holatlar qoplanmaydi?\n3️⃣ Franshiza bormi va qancha?\n4️⃣ Hodisa haqida qancha muddatda ariza berish kerak?\n5️⃣ Polis haqiqiymi va kompaniyaning litsenziyasi bormi?\n\nJavob tushunarsiz bo‘lsa, yozma izoh so‘rang. Shartnomani oxirigacha o‘qing.\n\nBu umumiy moliyaviy savodxonlik maslahati, hech qaysi kompaniya tavsiyasi emas.\n\n📌 Postni saqlab qo‘ying va polis olmoqchi bo‘lgan yaqiningizga yuboring. Siz qaysi savolni ko‘pincha unutasiz?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#polis",
+        "#franshiza",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#страховойполис",
+        "#uzbekistan"
+      ],
+      "sources": []
+    }
+  },
+  {
+    "slot": "2026-12-24T19:00",
+    "live": true,
+    "preview": false,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Polis olishdan oldin beriladigan 5 ta savol",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Polis olishdan oldin beriladigan 5 ta savol",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield-check",
+          "title": "Polis olishdan oldin 5 ta savol",
+          "body": "Imzo qo‘yishdan oldin shularni aniqlang. Shunda to‘lov paytida kutilmagan holat bo‘lmaydi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "wallet",
+          "title": "1. Sug‘urta limiti qancha?",
+          "body": "Limit kompaniya to‘laydigan eng ko‘p summa. Zarar limitdan oshsa, farqini o‘zingiz to‘laysiz. Limit mashina, uy yoki davolanishning real narxiga yetishini tekshiring.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "triangle-alert",
+          "title": "2. Qaysi holatlar qoplanmaydi?",
+          "body": "Istisnolar ro‘yxatini oxirigacha o‘qing. Aynan shu bandlar to‘lov rad etilishiga sabab bo‘ladi. Tushunarsiz band bo‘lsa, kompaniyadan yozma izoh so‘rang.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "percent",
+          "title": "3. Franshiza bormi va qancha?",
+          "body": "Franshiza zararning o‘zingiz qoplaydigan qismi. U summa yoki foizda belgilanadi. Franshiza yuqori bo‘lsa polis arzonroq, lekin kichik zararlar uchun to‘lov olmasligingiz mumkin.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "calendar",
+          "title": "4. Ariza berish muddati qancha?",
+          "body": "Hodisa haqida qancha vaqt ichida xabar berish kerakligini oldindan bilib oling. Muddat o‘tib ketsa, to‘lov kechikishi yoki rad etilishi mumkin. Kerakli hujjatlar ro‘yxatini ham so‘rang.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "5. Polis haqiqiymi?",
+          "body": "Kompaniyaning litsenziyasi borligini va polis raqami uning rasmiy tizimida ko‘rinishini tekshiring. Haddan tashqari arzon va rasmiylashtirilmagan takliflardan ehtiyot bo‘ling.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "cta",
+          "icon": "circle-check",
+          "title": "Saqlab qo‘ying va yaqinlaringizga yuboring",
+          "body": "Bu umumiy maslahat, biror kompaniya tavsiyasi emas. Shartnomani doim to‘liq o‘qing. Polis olishda siz nimaga e’tibor berasiz? Izohlarda yozing.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Polisni sotib oldingiz, lekin nimani sotib olganingizni bilasizmi? 🤔\n\nKo‘pchilik faqat narxga qaraydi. Muammo esa hodisa bo‘lganda chiqadi: to‘lov kam, kechikadi yoki umuman rad etiladi.\n\nImzo qo‘yishdan oldin 5 ta savolga javob oling:\n\n1️⃣ Sug‘urta limiti qancha?\n2️⃣ Qaysi holatlar qoplanmaydi?\n3️⃣ Franshiza bormi va qancha?\n4️⃣ Hodisa haqida qancha muddatda ariza berish kerak?\n5️⃣ Polis haqiqiymi va kompaniyaning litsenziyasi bormi?\n\nJavob tushunarsiz bo‘lsa, yozma izoh so‘rang. Shartnomani oxirigacha o‘qing.\n\nBu umumiy moliyaviy savodxonlik maslahati, hech qaysi kompaniya tavsiyasi emas.\n\n📌 Postni saqlab qo‘ying va polis olmoqchi bo‘lgan yaqiningizga yuboring. Siz qaysi savolni ko‘pincha unutasiz?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#polis",
+        "#franshiza",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#страховойполис",
+        "#uzbekistan"
+      ],
+      "sources": []
+    },
+    "media_id": "18099424334173443",
+    "done": true,
+    "published_at": "2026-12-24T14:00:50+00:00",
+    "telegram_id": 155
   }
 ]
