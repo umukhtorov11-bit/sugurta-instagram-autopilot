@@ -8,6 +8,7 @@ import os
 import random
 import subprocess
 import tempfile
+from datetime import date, timedelta
 from pathlib import Path
 
 import requests
@@ -238,6 +239,32 @@ def find_still(spec: dict, scene_text: str, dest: Path):
     return None
 
 
+FILMS = config.ASSETS / "films"
+USED_FILMS = config.STATE / "used_films.json"
+FILM_REST_DAYS = 21  # the same film scene does not come back sooner
+
+
+def film_scenes() -> list[dict]:
+    """Film scenes that are free to use now: [{id, shows, topics, credit}], without recently shown ones."""
+    index = FILMS / "films.json"
+    if not index.exists():
+        return []
+    used = json.loads(USED_FILMS.read_text()) if USED_FILMS.exists() else {}
+    limit = (date.today() - timedelta(days=FILM_REST_DAYS)).isoformat()
+    return [f for f in json.loads(index.read_text()) if used.get(f["id"], "") < limit]
+
+
+def _film(film_id: str) -> tuple[Path, str] | None:
+    for f in json.loads((FILMS / "films.json").read_text()) if (FILMS / "films.json").exists() else []:
+        if f["id"] == film_id and (FILMS / f"{film_id}.mp4").exists():
+            used = json.loads(USED_FILMS.read_text()) if USED_FILMS.exists() else {}
+            used[film_id] = date.today().isoformat()
+            USED_FILMS.parent.mkdir(parents=True, exist_ok=True)
+            USED_FILMS.write_text(json.dumps(used, indent=1))
+            return FILMS / f"{film_id}.mp4", f["credit"]
+    return None
+
+
 def _too_dark(img: Path) -> bool:
     """Murky pictures make the whole Reel look cheap, so they are not used."""
     from PIL import Image, ImageStat
@@ -247,6 +274,8 @@ def _too_dark(img: Path) -> bool:
 def find_picture(scene: Scene, h: int, work: Path, i: int, still: dict | None) -> tuple[Path | None, str]:
     """Picture for a scene: the requested photo, else a stock photo, else a stock clip. (path, credit)"""
     portrait = h > 1500
+    if scene.film and not still and (got := _film(scene.film)):
+        return got
     if still:
         got = find_still(still, scene.text, work / f"still_{i}.jpg")
         if got:

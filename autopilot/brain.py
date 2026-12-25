@@ -103,7 +103,24 @@ FORMAT_RULES = {
 
 
 # 4-5. WRITE CAPTIONS + SLIDE TEXT --------------------------------------------
-def write_post(item: dict, briefing: str, feedback: list[str] | None = None) -> Post:
+def _film_note(films: list[dict]) -> str:
+    if not films:
+        return ""
+    scenes = "\n".join(f"- {f['id']}: {f['shows']}. Fits: {f['topics']}" for f in films)
+    return f"""
+Famous film scenes you may use as the picture (set `film` to the id):
+{scenes}
+The audience likes it most when the film scene and the headline tell the same story, with a light touch of
+humour: e.g. Chaplin repairs a broken window under a policeman's eye + "Derazangizni birov *sindirib ketsa*,
+zararni *kim to\u2018laydi?*". If a scene clearly fits this topic, use it in a one-scene Reel and word the headline
+so that it matches what is seen. If none fits naturally, leave `film` empty: a well-matched stock clip is better
+than a forced film scene. Never use a film scene with deaths, disasters or real victims, never next to a
+company's name, and never suggest that the actor recommends anything. Keep footage_query filled in as well."""
+
+
+def write_post(item: dict, briefing: str, feedback: list[str] | None = None,
+               films: list[dict] | None = None) -> Post:
+    films_note = _film_note(films or []) if item["format"] == "reel" else ""
     fix = ""
     if feedback:
         fix = "\nA reviewer rejected the previous draft. Fix these issues:\n- " + "\n- ".join(feedback)
@@ -112,7 +129,7 @@ Plan item: {json.dumps(item, ensure_ascii=False)}
 Rules: format '{item['format']}' -> {FORMAT_RULES[item['format']]}.
 Slide titles max 60 characters, bodies max 220. Pick an icon that matches each slide.
 Caption: strong first line, short paragraphs, end with a question or a call to save/share.
-Hashtags: always include #sugurtaolami and #sugurta (no apostrophes in hashtags), 5-12 total.{fix}
+Hashtags: always include #sugurtaolami and #sugurta (no apostrophes in hashtags), 5-12 total.{fix}{films_note}
 
 Briefing for facts and sources:
 {briefing}"""

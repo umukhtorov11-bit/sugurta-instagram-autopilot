@@ -21,7 +21,7 @@ from zoneinfo import ZoneInfo
 from . import brain, config, instagram, telegram, youtube
 from .models import Post
 from .render import render_news_slides, render_post
-from .video import make_video
+from .video import film_scenes, make_video
 
 TZ = ZoneInfo(config.TIMEZONE)
 PLAN, BRIEF, HISTORY, LEARN = (config.STATE / n for n in ("plan.json", "briefing.md", "history.json", "learnings.md"))
@@ -179,7 +179,7 @@ def post(slot: str | None, preview: bool = False, reuse_text: bool = False):
             # 4-5. WRITE  ->  6. AUTO CHECK (up to two rewrites)
             feedback, draft, review = None, None, None
             for _attempt in range(3):
-                draft = brain.write_post(item, briefing, feedback)
+                draft = brain.write_post(item, briefing, feedback, films=film_scenes())
                 review = brain.review_post(draft, briefing)
                 if review.approved:
                     break
