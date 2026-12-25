@@ -4854,5 +4854,73 @@
         "https://kun.uz/news/2025/12/17/qoqonlik-tabib-10-sutkaga-qamaldi"
       ]
     }
+  },
+  {
+    "slot": "2026-12-25T12:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Tashkent's 35-metre main New Year tree: official opening on 25 December",
+    "post": {
+      "category": "literacy",
+      "topic": "Toshkentdagi 35 metrlik bosh archa rasmiy ochilishi va uydagi archa xavfsizligi",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "giant christmas tree night",
+          "text": "Bosh archa — *35 metr*. Sizning archangiz-chi?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "decorated christmas tree lights",
+          "text": "Bugun — *rasmiy ochilish*. Archa har kuni *11:00–22:00* ochiq",
+          "seconds": 5
+        },
+        {
+          "footage_query": "home christmas tree garland",
+          "text": "Katta archani mutaxassislar o‘rnatadi. Uydagisining *xavfsizligi* — sizning qo‘lingizda",
+          "seconds": 5
+        },
+        {
+          "footage_query": "power strip plugs closeup",
+          "text": "Girlyandani tunda *o‘chiring* · isitgich yonida qo‘ymang · bitta uzaytirgichga hammasini ulamang",
+          "seconds": 6
+        },
+        {
+          "footage_query": "insurance documents desk",
+          "text": "*Uy sug‘urtangiz* bormi? Yong‘in va elektr nosozligi qoplanadimi — *shartlarini* o‘qing",
+          "seconds": 5
+        },
+        {
+          "footage_query": "cozy window lights evening",
+          "text": "Bayram yorug‘ bo‘lsin, uy ham omon bo‘lsin ✨ *Saqlab qo‘ying* va obuna bo‘ling",
+          "seconds": 4
+        }
+      ],
+      "caption": "Bosh archa — 35 metr. Sizning archangiz-chi? 🎄\n\nBugun, 25-dekabr kuni Toshkentning bosh Yangi yil archasi rasman ochiladi. Archa Alisher Navoiy nomidagi Milliy kutubxona qarshisidagi maydonda joylashgan va har kuni 11:00 dan 22:00 gacha ochiq.\n\nPoytaxtdagi 18 ta manzilda Yangi yil yarmarkalari 10-yanvargacha davom etadi.\n\nKatta archani mutaxassislar o‘rnatadi. Uydagi archa va girlyandalar xavfsizligi esa sizning qo‘lingizda:\n\n💡 Girlyandani tunda va uydan chiqayotganda o‘chiring\n🔥 Archani isitgich yonida qo‘ymang\n🔌 Bitta uzaytirgichga hamma narsani ulamang\n\nBayram chiroqlari — elektr bilan bog‘liq qo‘shimcha xavf. Uy sug‘urtangiz bo‘lsa, polis shartlarini ochib ko‘ring: yong‘in va elektr nosozligidan kelgan zarar qoplanadimi, qanday istisnolar bor.\n\nBayram yorug‘ bo‘lsin, uy ham omon bo‘lsin ✨\n\nPostni saqlab qo‘ying va yaqinlaringizga yuboring. Sizning archangiz necha metr? 👇",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "yangiyil",
+        "toshkent",
+        "uysugurtasi",
+        "xavfsizlik",
+        "moliyaviysavodxonlik",
+        "страхование",
+        "новыйгод",
+        "ташкент"
+      ],
+      "sources": [
+        "https://anhor.uz/uzl/news/yangi-yil-archasi-2027"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18125465537283444",
+    "done": true,
+    "published_at": "2026-12-25T07:09:36+00:00",
+    "youtube_id": "Wzi5z68C0sk",
+    "telegram_id": 166
   }
 ]
