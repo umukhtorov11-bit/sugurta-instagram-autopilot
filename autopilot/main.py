@@ -325,6 +325,31 @@ def crosspost_sync():
         _save(HISTORY, history)
 
 
+def retry_instagram(slot: str):
+    """Publish on Instagram only a post that failed there but already went out on the other channels."""
+    if not config.LIVE or config.IG_PAUSED:
+        sys.exit("Instagram posting is switched off")
+    history = _load(HISTORY, [])
+    recs = [h for h in history if h["slot"] == slot and h.get("done")]
+    if any(h.get("media_id") for h in recs) or not any(h.get("instagram_error") for h in recs):
+        sys.exit(f"{slot} has no failed Instagram post to retry")
+    rec = next(h for h in reversed(recs) if h.get("instagram_error"))
+    folder_name = slot.replace(":", "-")
+    folder = config.ROOT / "media" / folder_name
+    media = sorted(p for p in folder.iterdir() if p.suffix in (".jpg", ".mp4")
+                   and not p.name.startswith(("cover", "short")))
+    base = f"{_push_media(folder_name)}/{folder_name}"
+    caption = (folder / "caption.txt").read_text()
+    if rec["format"] == "reel":
+        cover = f"{base}/cover.jpg" if (folder / "cover.jpg").exists() else None
+        rec["media_id"] = instagram.publish_reel(f"{base}/reel.mp4", caption, cover)
+    else:
+        rec["media_id"] = instagram.publish([f"{base}/{p.name}" for p in media], caption)
+    rec.pop("instagram_error")
+    _save(HISTORY, history)
+    print("Published on Instagram:", rec["media_id"])
+
+
 def _source_label(draft: Post) -> str:
     """Site names of the first two sources, e.g. "uzdaily.uz, gazeta.uz"."""
     from urllib.parse import urlparse
@@ -386,7 +411,7 @@ def _append_history(record):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("command", choices=["weekly", "post", "preview", "trends", "accounts", "refresh-token", "youtube", "crosspost", "short", "rerender"])
+    ap.add_argument("command", choices=["weekly", "post", "preview", "trends", "accounts", "refresh-token", "youtube", "crosspost", "short", "rerender", "instagram"])
     ap.add_argument("--slot", help="YYYY-MM-DDTHH:MM to force a specific plan slot")
     a = ap.parse_args()
     if a.command == "accounts":
@@ -406,6 +431,8 @@ def main():
         post(a.slot, preview=True, reuse_text=True)
     elif a.command in ("youtube", "crosspost"):
         crosspost_sync()
+    elif a.command == "instagram":  # only for a post that failed on Instagram; other channels are not touched
+        retry_instagram(a.slot)
     elif a.command == "short":
         rec = next(h for h in reversed(_load(HISTORY, [])) if h["slot"] == a.slot and h.get("post"))
         folder = config.ROOT / "media" / a.slot.replace(":", "-")
