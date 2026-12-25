@@ -76,7 +76,7 @@ Exactly {config.POSTS_PER_DAY} posts per day at these Tashkent times: {times}.
 Category mix: {mix}. Formats:
 - video_carousel (news style: short video with the headline, then 2-4 text slides) for most news
   and regulation items - about 1 per day;
-- reel (15-30 s vertical video, 3-6 captioned scenes) for the most shareable topic - 3 to 4 per week;
+- reel (short vertical news video) for the most shareable topic - 3 to 4 per week;
 - carousel (icon cards) for literacy explainers; single for one striking number.
 Do not repeat a topic within the week.
 Every news/stats/regulation item must cite source_urls from the briefing.
@@ -95,12 +95,32 @@ FORMAT_RULES = {
     "video_carousel": "exactly 1 scene (opening video, its text is the news headline, like a news channel) "
                       "plus 2-4 slides of kind text that explain the news in short paragraphs (body up to 220 chars); "
                       "last slide may name the source",
-    "reel": "3-6 scenes, 15-30 seconds total, first scene is a hook, last scene invites to follow/save; slides empty",
+    "reel": "slides empty. Default: exactly 1 scene of 8-12 seconds, one unbroken shot under one news headline "
+            "that says the whole story; the details go in the caption. Only when the story needs several numbers or "
+            "steps: 3-5 scenes, 15-25 seconds, first scene a hook, each key number in `figure` on its own scene. "
+            "Tone: a news channel, calm and official; no emoji and no exclamation marks on screen",
 }
 
 
 # 4-5. WRITE CAPTIONS + SLIDE TEXT --------------------------------------------
-def write_post(item: dict, briefing: str, feedback: list[str] | None = None) -> Post:
+def _film_note(films: list[dict]) -> str:
+    if not films:
+        return ""
+    scenes = "\n".join(f"- {f['id']}: {f['shows']}. Fits: {f['topics']}" for f in films)
+    return f"""
+Famous film scenes you may use as the picture (set `film` to the id):
+{scenes}
+The audience likes it most when the film scene and the headline tell the same story, with a light touch of
+humour: e.g. Chaplin repairs a broken window under a policeman's eye + "Derazangizni birov *sindirib ketsa*,
+zararni *kim to\u2018laydi?*". If a scene clearly fits this topic, use it in a one-scene Reel and word the headline
+so that it matches what is seen. If none fits naturally, leave `film` empty: a well-matched stock clip is better
+than a forced film scene. Never use a film scene with deaths, disasters or real victims, never next to a
+company's name, and never suggest that the actor recommends anything. Keep footage_query filled in as well."""
+
+
+def write_post(item: dict, briefing: str, feedback: list[str] | None = None,
+               films: list[dict] | None = None) -> Post:
+    films_note = _film_note(films or []) if item["format"] == "reel" else ""
     fix = ""
     if feedback:
         fix = "\nA reviewer rejected the previous draft. Fix these issues:\n- " + "\n- ".join(feedback)
@@ -109,7 +129,7 @@ Plan item: {json.dumps(item, ensure_ascii=False)}
 Rules: format '{item['format']}' -> {FORMAT_RULES[item['format']]}.
 Slide titles max 60 characters, bodies max 220. Pick an icon that matches each slide.
 Caption: strong first line, short paragraphs, end with a question or a call to save/share.
-Hashtags: always include #sugurtaolami and #sugurta (no apostrophes in hashtags), 5-12 total.{fix}
+Hashtags: always include #sugurtaolami and #sugurta (no apostrophes in hashtags), 5-12 total.{fix}{films_note}
 
 Briefing for facts and sources:
 {briefing}"""
@@ -170,7 +190,9 @@ he is hard to see, unflattering or blurry photos, and photos that do not seem to
 scene of an Instagram Reel. On-screen text of the scene (Uzbek): "{scene_text}"
 {rules}
 Choose the candidate that fits the scene's meaning best AND breaks none of the reject rules. Prefer sharp,
-bright, eye-catching images. If every candidate breaks a rule or is clearly unrelated, choose -1."""})
+bright, well-composed images that look like press photography. The viewer must see at once why this picture
+goes with this text: a flower, a cup, tree bark or an anonymous blur next to a news headline is a failure.
+If every candidate breaks a rule or has only a loose link to the text, choose -1."""})
     try:
         choice = _parse(ClipChoice, "", effort="low", max_tokens=4000, content=content)
     except Exception as e:

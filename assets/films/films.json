@@ -1,0 +1,66 @@
+[
+ {
+  "id": "window_repair",
+  "film": "The Kid",
+  "year": 1921,
+  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "shows": "Chaplin repairs a broken window while a suspicious policeman stands behind him",
+  "topics": "damage to a home or property, repairs, who pays for damage, liability, dishonest claims"
+ },
+ {
+  "id": "police_window",
+  "film": "The Kid",
+  "year": 1921,
+  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "shows": "A policeman examines a smashed window",
+  "topics": "investigation of a claim, evidence after damage, burglary, calling the police"
+ },
+ {
+  "id": "car_theft",
+  "film": "The Kid",
+  "year": 1921,
+  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "shows": "Two men walk around a parked old car and get into it to steal it",
+  "topics": "car theft, OSAGO and KASKO, parking, car prices, car owners"
+ },
+ {
+  "id": "child_care",
+  "film": "The Kid",
+  "year": 1921,
+  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "shows": "Chaplin carefully looks after a small boy at home",
+  "topics": "family protection, parents and children, care for loved ones, daily habits"
+ },
+ {
+  "id": "family_meal",
+  "film": "The Kid",
+  "year": 1921,
+  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "shows": "Chaplin and the boy eat a simple meal and share the food equally",
+  "topics": "family budget, saving, prices, sharing costs, income"
+ },
+ {
+  "id": "street_fight",
+  "film": "The Kid",
+  "year": 1921,
+  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "shows": "A strong man and Chaplin clash in the street while people watch",
+  "topics": "conflict, dispute, competition, injury, risk"
+ },
+ {
+  "id": "sick_child",
+  "film": "The Kid",
+  "year": 1921,
+  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "shows": "A doctor examines a sick boy with a thermometer while Chaplin watches anxiously",
+  "topics": "health insurance, doctors, medicine, illness, medical costs"
+ },
+ {
+  "id": "roof_walk",
+  "film": "The Kid",
+  "year": 1921,
+  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "shows": "One man runs over a steep roof and a policeman climbs after him",
+  "topics": "danger, accidents, risk at height, taking risks without protection, home roof"
+ }
+]

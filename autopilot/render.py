@@ -223,6 +223,10 @@ def no_emoji(text: str) -> str:
     return re.sub(r"\s{2,}", " ", _EMOJI.sub("", text)).strip()
 
 
+def no_emoji_lines(text: str) -> str:
+    return "\n".join(no_emoji(p) for p in text.split("\n"))
+
+
 def _highlight_tokens(text: str):
     """'Taksi *kredit ta'tili*:' -> words, each a list of (piece, highlighted)."""
     text = no_emoji(text)
@@ -237,6 +241,29 @@ def _highlight_tokens(text: str):
         if pieces:
             words.append(pieces)
     return words
+
+
+def _balance(draw, words, wtext, f, space, max_w, n):
+    """Narrowest wrap that still takes n lines."""
+    def fill(width):
+        out, cur, cw = [], [], 0.0
+        for wd in words:
+            ww = draw.textlength(wtext(wd), font=f)
+            if cur and cw + space + ww > width:
+                out.append(cur)
+                cur, cw = [], 0.0
+            cw += (space if cur else 0) + ww
+            cur.append(wd)
+        return out + [cur]
+    best = fill(max_w)
+    for width in range(int(max_w) - 20, int(max_w * 0.5), -20):
+        if width < max(draw.textlength(wtext(wd), font=f) for wd in words):
+            break
+        trial = fill(width)
+        if len(trial) > n:
+            break
+        best = trial
+    return best
 
 
 def draw_highlighted_centered(draw, text, cx, y_bottom, max_w, start=72, minimum=44, max_lines=4):
@@ -259,7 +286,9 @@ def draw_highlighted_centered(draw, text, cx, y_bottom, max_w, start=72, minimum
         if len(lines) <= max_lines or size <= minimum:
             break
         size -= 4
-    lh = int(size * 1.16)
+    if len(lines) > 1:  # even line lengths, so no single word is left alone on the last line
+        lines = _balance(draw, words, wtext, f, space, max_w, len(lines))
+    lh = int(size * 1.2)
     y = y_bottom - lh * len(lines)
     for ln in lines:
         lw = sum(draw.textlength(wtext(wd), font=f) for wd in ln) + space * (len(ln) - 1)
@@ -273,46 +302,104 @@ def draw_highlighted_centered(draw, text, cx, y_bottom, max_w, start=72, minimum
     return y_bottom - lh * len(lines)
 
 
-def _credit(d, credit: str, w: int, y: int):
-    if credit:
-        f = font(22, "Medium")
-        txt = credit if len(credit) <= 70 else credit[:67] + "..."
-        d.text((w - 60 - d.textlength(txt, font=f), y), txt, font=f, fill=(235, 240, 250),
-               stroke_width=2, stroke_fill=(8, 27, 56))  # readable on bright photos too
+# --- News frame for videos and covers ------------------------------------------
+# A clear picture on top fades into a solid navy panel that carries the headline. The frame (panel,
+# logo, arrows) stays still for the whole Reel; only the picture and the text change.
+PANEL = C["panel"]
 
 
-def video_overlay(text: str, w: int, h: int, show_arrows: bool = True, credit: str = "") -> Image.Image:
-    """Transparent PNG laid over stock footage: logo, bottom gradient, headline."""
-    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    # bottom gradient (navy) for legibility, slight top shade for the logo
-    grad = Image.new("L", (1, h))
+def frame_layout(h: int) -> dict:
+    """y positions. Reels: everything important stays inside y 240-1680, the profile grid's crop,
+    and above Instagram's own buttons."""
+    if h > 1500:
+        return {"photo": 1230, "fade": 330, "logo": 270, "text": (1190, 1540), "note": 1580, "arrows": 1640}
+    return {"photo": 930, "fade": 260, "logo": 70, "text": (890, 1180), "note": 1210, "arrows": 1270}
+
+
+def uz(text: str) -> str:
+    """Typographic Uzbek letters: o\u2018, g\u2018, and \u2019 for every other apostrophe."""
+    text = re.sub(r"(?<=[oOgG])['\u2019`\u02bb]", "\u2018", text)
+    return re.sub(r"['`\u02bc]", "\u2019", text)
+
+
+def frame_panel(w: int, h: int, arrows: bool = True) -> Image.Image:
+    """The still part of the frame: navy panel with its fade, white logo, arrows."""
+    lay = frame_layout(h)
+    alpha = Image.new("L", (1, h))
+    start = lay["photo"] - lay["fade"]
     for y in range(h):
-        t = y / h
-        a = 0 if t < 0.42 else min(250, int(((t - 0.42) / 0.38) ** 1.3 * 250))
-        if t < 0.14:
-            a = max(a, int((0.14 - t) / 0.14 * 110))
-        grad.putpixel((0, y), a)
-    shade = Image.new("RGBA", (w, h), C["bg_top"] + (255,))
-    shade.putalpha(grad.resize((w, h)))
-    img = Image.alpha_composite(img, shade)
+        t = min(1, max(0, (y - start) / lay["fade"]))
+        a = 255 * t * t * (3 - 2 * t)
+        if y < lay["logo"] + 190:  # light shade so the white logo reads on bright pictures
+            a = max(a, 105 * (1 - y / (lay["logo"] + 190)) ** 0.8)
+        alpha.putpixel((0, y), int(a))
+    img = Image.new("RGBA", (w, h), PANEL + (255,))
+    img.putalpha(alpha.resize((w, h)))
     d = ImageDraw.Draw(img)
-    logo(d, 70, 110 if h > 1500 else 70, 44 if h > 1500 else 34)
-    _credit(d, credit, w, 185 if h > 1500 else 125)
-    bottom = h - (300 if h > 1500 else 170)  # keep clear of Reels UI at the bottom
-    draw_highlighted_centered(d, text, w // 2, bottom, w - 140)
-    if show_arrows:
-        af = font(64, "Black")
-        d.text((w - 190, h - (260 if h > 1500 else 130)), "›››", font=af, fill=C["text"])
+    size = 40 if h > 1500 else 34
+    g, gf = icon_glyph("shield-check", int(size * 1.4))
+    d.text((70, lay["logo"]), g, font=gf, fill=C["text"], anchor="lm")
+    d.text((70 + size * 1.4 + 12, lay["logo"]), uz(config.BRAND_NAME), font=font(size, "ExtraBold"),
+           fill=C["text"], anchor="lm")
+    if arrows:
+        for i in range(3):
+            x, y = w - 170 + i * 30, lay["arrows"]
+            d.line([(x, y - 20), (x + 20, y), (x, y + 20)], fill=C["text"], width=8, joint="curve")
     return img
+
+
+def frame_text(text: str, w: int, h: int, figure: str = "", note: str = "") -> Image.Image:
+    """The changing part: an optional big number, the headline and a small source/credit line."""
+    lay = frame_layout(h)
+    img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    top, bottom = lay["text"]
+    maxw = w - 160
+    start, lines_max = (72, 4)
+    fh = 0
+    if figure:
+        figure = uz(figure)
+        fs = 150 if h > 1500 else 124
+        while d.textlength(figure, font=font(fs, "Black")) > maxw:
+            fs -= 4
+        fh = int(fs * 1.12)
+        start, lines_max = 54, 3
+    # measure, then centre number + headline together in the text zone
+    text = uz(text)
+    scratch = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
+    while True:
+        height = bottom - draw_highlighted_centered(scratch, text, w // 2, bottom, maxw, start, 44, lines_max)
+        if fh + height <= bottom - top or start <= 44:
+            break
+        start -= 4
+    y = top + max(0, (bottom - top - fh - height) // 2)
+    if figure:
+        d.text((w / 2, y + fh / 2 - 8), figure, font=font(fs, "Black"), fill=C["accent"], anchor="mm")
+    draw_highlighted_centered(d, text, w // 2, y + fh + height, maxw, start, 44, lines_max)
+    if note:
+        nf = font(26, "Medium")
+        note = uz(note) if d.textlength(note, font=nf) <= maxw else note[:58] + "..."
+        d.text((w / 2, lay["note"]), note, font=nf, fill=C["muted"], anchor="mm")
+    return img
+
+
+def fit_photo(bg: Image.Image, w: int, h: int) -> Image.Image:
+    """Crops a picture to the visible part of the frame (nothing is lost behind the panel)."""
+    ph = frame_layout(h)["photo"]
+    scale = max(w / bg.width, ph / bg.height)
+    img = bg.convert("RGB").resize((round(bg.width * scale + 0.5), round(bg.height * scale + 0.5)), Image.LANCZOS)
+    left, top = (img.width - w) // 2, (img.height - ph) // 3  # keep more of the top: that is where faces are
+    return img.crop((left, top, left + w, top + ph))
 
 
 def render_news_text_slide(slide: Slide, idx: int, total: int) -> Image.Image:
     """Plain navy slide with bold paragraphs, logo bottom-right (reference style)."""
-    img = Image.new("RGB", (W, H), C["bg_top"])
+    img = Image.new("RGB", (W, H), C["panel"])
     d = ImageDraw.Draw(img)
     text = slide.body or slide.title
     if slide.title and slide.body:
         text = slide.title + "\n" + slide.body
+    text = uz(no_emoji_lines(text))
     paras = [p for p in text.split("\n") if p.strip()]
     maxw, maxh = W - 2 * PAD, H - 2 * PAD - 120
     size = 54
@@ -340,29 +427,10 @@ def render_news_slides(post: Post, folder: Path) -> list[Path]:
     return paths
 
 
-def reel_cover(bg: Image.Image, text: str, credit: str = "") -> Image.Image:
-    """1080x1920 Reel cover: the photo/clip still stays bright and visible, a navy gradient rises from
-    the bottom, headline in large type. Everything important sits inside y 240-1680, the part the
-    profile grid's 3:4 crop shows."""
+def reel_cover(bg: Image.Image, text: str, credit: str = "", figure: str = "") -> Image.Image:
+    """1080x1920 Reel cover: the same frame as the Reel itself."""
     w, h = 1080, 1920
-    img = bg.convert("RGBA")
-    scale = max(w / img.width, h / img.height)
-    img = img.resize((int(img.width * scale) + 1, int(img.height * scale) + 1))
-    left, top = (img.width - w) // 2, (img.height - h) // 2
-    img = img.crop((left, top, left + w, top + h))
-    grad = Image.new("L", (1, h))
-    for y in range(h):
-        t = y / h
-        a = 0 if t < 0.38 else min(245, int(((t - 0.38) / 0.40) ** 1.2 * 245))
-        if t < 0.2:
-            a = max(a, int((0.2 - t) / 0.2 * 150))
-        grad.putpixel((0, y), a)
-    shade = Image.new("RGBA", (w, h), C["bg_top"] + (255,))
-    shade.putalpha(grad.resize((w, h)))
-    img = Image.alpha_composite(img, shade)
-    d = ImageDraw.Draw(img)
-    logo(d, 80, 270, 40)
-    _credit(d, credit, w, 335)
-    head_top = draw_highlighted_centered(d, text, w // 2, 1600, w - 130, start=92, minimum=58, max_lines=5)
-    d.rectangle((w // 2 - 70, head_top - 46, w // 2 + 70, head_top - 34), fill=C["accent"])
-    return img.convert("RGB")
+    img = Image.new("RGBA", (w, h), PANEL + (255,))
+    img.paste(fit_photo(bg, w, h), (0, 0))
+    img = Image.alpha_composite(img, frame_panel(w, h))
+    return Image.alpha_composite(img, frame_text(text, w, h, figure, credit)).convert("RGB")
