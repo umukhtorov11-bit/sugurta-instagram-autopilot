@@ -113,7 +113,7 @@ Famous film scenes you may use as the picture (set `film` to the id):
 The audience likes it most when the film scene and the headline tell the same story, with a light touch of
 humour: e.g. Chaplin repairs a broken window under a policeman's eye + "Derazangizni birov *sindirib ketsa*,
 zararni *kim to\u2018laydi?*". If a scene clearly fits this topic, use it in a one-scene Reel and word the headline
-so that it matches what is seen. If none fits naturally, leave `film` empty: a well-matched stock clip is better
+so that it matches what is seen. When two scenes fit equally well, take the colour one. If none fits naturally, leave `film` empty: a well-matched stock clip is better
 than a forced film scene. Never use a film scene with deaths, disasters or real victims, never next to a
 company's name, and never suggest that the actor recommends anything. Keep footage_query filled in as well."""
 

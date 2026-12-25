@@ -106,5 +106,41 @@
   "star": "Laurel and Hardy",
   "shows": "Laurel and Hardy break things off a house front while its owner watches helplessly",
   "topics": "home damage, neighbours, home insurance, liability to others"
+ },
+ {
+  "id": "spilled_ice_cream",
+  "film": "Charade",
+  "year": 1963,
+  "credit": "Kadr: «Charade», 1963",
+  "star": "Audrey Hepburn",
+  "shows": "Colour. A woman in a red coat accidentally drops her ice cream on a man's suit; both look at the stain",
+  "topics": "small accidents, damage to someone else, liability to others, who pays, everyday surprises"
+ },
+ {
+  "id": "friendly_advice",
+  "film": "Charade",
+  "year": 1963,
+  "credit": "Kadr: «Charade», 1963",
+  "star": "Audrey Hepburn",
+  "shows": "Colour. A woman in a red coat looks up at a man in a suit and listens to him doubtfully, by a river",
+  "topics": "advice, trust, agreement, asking questions, couples and family budget"
+ },
+ {
+  "id": "song_and_dance",
+  "film": "Royal Wedding",
+  "year": 1951,
+  "credit": "Kadr: «Royal Wedding», 1951",
+  "star": "Fred Astaire",
+  "shows": "Colour. Fred Astaire sings and dances in a bright yellow suit",
+  "topics": "good news, holidays, travel insurance, bonuses, growth, celebrations"
+ },
+ {
+  "id": "hidden_danger",
+  "film": "Big Buck Bunny",
+  "year": 2008,
+  "credit": "«Big Buck Bunny», 2008 © Blender Foundation, CC BY 3.0",
+  "star": "Big Buck Bunny",
+  "shows": "Colour cartoon. A big rabbit relaxes under a tree and does not notice the squirrels planning mischief above him",
+  "topics": "unexpected risk, being unprepared, carelessness, explaining insurance to families and young people"
  }
 ]
