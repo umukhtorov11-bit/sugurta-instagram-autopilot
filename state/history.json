@@ -4724,5 +4724,70 @@
         "https://daryo.uz/2026/12/21/world-boxing-reytingi-yangilandi-ozbekistonlik-bokschilarning-natijalari-qanday/"
       ]
     }
+  },
+  {
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "approved": true,
+    "issues": [],
+    "slot": "2026-12-25T17:00",
+    "topic": "15 ming dollarlik kabutar: sizning eng qimmat narsangiz nima?",
+    "post": {
+      "category": "literacy",
+      "topic": "15 ming dollarlik kabutar: sizning eng qimmat narsangiz nima?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "animation",
+          "text": "*$15 000*: bitta kabutar narxi",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Zotdor kabutar = 1 ta yangi *mashina*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Ronaldo oyog‘i: *€100 000 000*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Oyoq, ovoz, qo‘l",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Qimmat narsa = *himoya kerak*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Mashina, uy, sog‘liq",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Izohda yozing",
+          "seconds": 6
+        }
+      ],
+      "caption": "15 ming dollarlik kabutar, 100 million yevrolik oyoqlar... 😳 Har kimning o‘z “eng qimmat” narsasi bor.\n\nSizniki nima? Izohda yozing, eng qiziq javobni keyingi videoda ko‘rsatamiz 👇",
+      "hashtags": [
+        "#kabutar",
+        "#ronaldo",
+        "#qimmat",
+        "#sugurta",
+        "#kasko",
+        "#sugurtaolami"
+      ],
+      "sources": [
+        "https://zamin.uz/uz/jamiyat/228644-ozbekistonda-zotdor-kabutarning-15-ming-dollarga-baholangani-muhokamalarga-sabab-boldi.html",
+        "https://www.goal.com/en/news/real-madrid-insure-cristiano-ronaldos-legs-for-100m/blt101c6b4ff144d09c"
+      ]
+    }
   }
 ]
