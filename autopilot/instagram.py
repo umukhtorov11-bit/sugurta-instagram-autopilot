@@ -17,13 +17,18 @@ def _call(method: str, path: str, **params):
     return data
 
 
+class ContainerFailed(RuntimeError):
+    """Instagram could not process an uploaded file. Nothing was published, so trying again is safe."""
+
+
 def _wait_ready(container_id: str, tries: int = 30):
     for _ in range(tries):
-        status = _call("GET", container_id, fields="status_code").get("status_code")
+        info = _call("GET", container_id, fields="status_code,status")
+        status = info.get("status_code")
         if status == "FINISHED":
             return
         if status in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Container {container_id} failed: {status}")
+            raise ContainerFailed(f"Container {container_id} failed: {info.get('status') or status}")
         time.sleep(5)
     raise TimeoutError(f"Container {container_id} not ready")
 
@@ -54,9 +59,17 @@ def publish(media_urls: list[str], caption: str) -> str:
 def publish_reel(video_url: str, caption: str, cover_url: str | None = None) -> str:
     uid = config.IG_USER_ID
     extra = {"cover_url": cover_url} if cover_url else {}
-    cid = _call("POST", f"{uid}/media", media_type="REELS", video_url=video_url,
-                caption=caption, share_to_feed="true", **extra)["id"]
-    _wait_ready(cid, tries=90)
+    for attempt in range(3):  # Instagram sometimes fails to process a good file; a new upload usually works
+        cid = _call("POST", f"{uid}/media", media_type="REELS", video_url=video_url,
+                    caption=caption, share_to_feed="true", **extra)["id"]
+        try:
+            _wait_ready(cid, tries=90)
+            break
+        except ContainerFailed as e:
+            print(f"::warning::{e} (attempt {attempt + 1} of 3)")
+            if attempt == 2:
+                raise
+            time.sleep(60)
     return _call("POST", f"{uid}/media_publish", creation_id=cid)["id"]
 
 

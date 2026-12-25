@@ -370,9 +370,10 @@ def _compose(clips: list[Path], texts: list, lengths: list[float], w: int, h: in
         chain.append(f"[{k + 1 + i}:v]{fx}[t{i}]")
         chain.append(f"[v{i}][t{i}]overlay=x={box[0]}:y='{box[1]}{rise}':format=rgb:"
                      f"enable='between(t,{a:.3f},{b + 0.1:.3f})'[v{i + 1}]")
-    chain.append(f"[v{len(texts)}]format=yuv420p[v]")
+    chain.append(f"[v{len(texts)}]scale=out_range=tv:out_color_matrix=bt709,format=yuv420p[v]")
     _ff(*inputs, "-filter_complex", ";".join(chain), "-map", "[v]", "-t", f"{total:.3f}", "-r", str(FPS),
-        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "8M", "-bufsize", "16M", str(out))
+        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "8M", "-bufsize", "16M",
+        "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", str(out))
 
 
 def _duration(video: Path) -> float:

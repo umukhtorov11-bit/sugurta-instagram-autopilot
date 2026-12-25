@@ -39,6 +39,10 @@ jobs:
       TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A run can wait in the queue behind another one. Start from the newest state, not from the
+          # commit at queue time, or it would publish the same post again.
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
