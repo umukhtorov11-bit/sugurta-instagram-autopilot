@@ -36,7 +36,7 @@ def archive(q):
 
 def ff(*a):
     import imageio_ffmpeg
-    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", *a], check=True)
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", *a], check=True, timeout=200)
 
 def film(url):
     f = Path("/tmp") / re.sub(r"\W", "_", url)[-60:]
@@ -55,16 +55,18 @@ def main():
             try: res.append([src, q, list({"commons": commons, "archive": archive}[src](q))])
             except Exception as e: res.append([src, q, repr(e)[:300]])
         (OUT / f"{req['tag']}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
-    elif req["mode"] == "sheet":  # one small frame every N seconds, to choose scenes
+    elif req["mode"] == "sheet":  # one small frame every N seconds of a part of the film, read over HTTP
         from concurrent.futures import ThreadPoolExecutor
         def one(x):
-            name, url, step, start = x
-            try: ff("-ss", str(start), "-skip_frame", "nokey", "-i", film(url), "-vf",
-               f"fps=1/{step},scale=200:-2,tile=10x12", "-q:v", "5", str(OUT / f"{name}_%02d.jpg"))
-            except Exception as e: print("FAILED", name, repr(e)[:300])
-        with ThreadPoolExecutor(4) as ex: list(ex.map(one, req["films"]))
+            name, url, step, start, length = x
+            try:
+                ff("-user_agent", S.headers["User-Agent"], "-ss", str(start), "-t", str(length), "-i", url, "-an", "-vf",
+                   f"fps=1/{step},scale=200:-2,tile=10x10", "-q:v", "5", str(OUT / f"{name}_%02d.jpg"))
+                print("ok", name, flush=True)
+            except Exception as e: print("FAILED", name, repr(e)[:300], flush=True)
+        with ThreadPoolExecutor(3) as ex: list(ex.map(one, req["films"]))
     else:  # cut: chosen scenes, without sound
         for name, url, a, secs in req["cuts"]:
-            ff("-ss", str(a), "-i", film(url), "-t", str(secs), "-an", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", str(OUT / f"{name}.mp4"))
+            ff("-user_agent", S.headers["User-Agent"], "-ss", str(a), "-i", url, "-t", str(secs), "-an", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", str(OUT / f"{name}.mp4"))
 
 main()

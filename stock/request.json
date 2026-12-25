@@ -2,28 +2,25 @@
  "mode": "sheet",
  "films": [
   [
-   "kid",
+   "lion",
+   "https://archive.org/download/charlie-chaplin-the-lion-cage-full-scene-the-circus-1928/Charlie%20Chaplin%20%20The%20Lion%20Cage%20%20Full%20Scene%20The%20Circus%201928.mp4",
+   2.2,
+   0,
+   220
+  ],
+  [
+   "kid1",
    "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
-   10,
-   0
+   4,
+   840,
+   400
   ],
   [
-   "circus",
-   "https://archive.org/download/the-circus-charlie-chaplin/Charlie.Chaplin.The.Circus.1928.720p.x264.mp4",
-   10,
-   0
-  ],
-  [
-   "gold",
-   "https://archive.org/download/the-gold-rush-film-1925/The-Gold-Rush-1925.mp4",
-   12,
-   0
-  ],
-  [
-   "charade",
-   "https://archive.org/download/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie/Charade_READY.mp4",
-   14,
-   0
+   "kid2",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+   4,
+   1240,
+   400
   ]
  ]
 }
