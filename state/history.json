@@ -4922,5 +4922,70 @@
     "published_at": "2026-12-25T07:09:36+00:00",
     "youtube_id": "Wzi5z68C0sk",
     "telegram_id": 166
+  },
+  {
+    "slot": "2026-12-25T15:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Uzbek boxers No. 1 in 5 of 9 men's weight classes in the World Boxing December rankings",
+    "post": {
+      "category": "literacy",
+      "topic": "World Boxing dekabr reytingi: o‘zbek bokschilari erkaklar o‘rtasidagi 9 vazndan 5 tasida 1-o‘rinda. Moliyaviy himoya bokschi himoyasi kabi ishlaydi",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "boxing gloves close up",
+          "text": "9 vazndan 5 tasida *1-o‘rin* — O‘zbekiston! 🥊 *5/9* Tabriklaymiz!",
+          "seconds": 5
+        },
+        {
+          "footage_query": "boxing gloves punching bag",
+          "text": "Chempion avval *himoyani* o‘rganadi, keyin zarbani.",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator documents desk",
+          "text": "Sizning himoyangiz: *favqulodda jamg‘arma*, *tibbiy polis*, mashina polisi.",
+          "seconds": 6
+        },
+        {
+          "footage_query": "empty boxing ring",
+          "text": "Hayot zarbasi ogohlantirmaydi. *Qo‘lqopsiz* ringga chiqmang.",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands holding phone",
+          "text": "Saqlab qo‘ying va *@sugurtaolami* ga obuna bo‘ling!",
+          "seconds": 4
+        }
+      ],
+      "caption": "9 vazndan 5 tasida 1-o‘rin — O‘zbekiston! 🥊 Tabriklaymiz!\n\nWorld Boxing’ning dekabr reytingida o‘zbekistonlik bokschilar erkaklar o‘rtasidagi 9 ta vazn toifasidan 5 tasida peshqadam bo‘ldi.\n\nAbdumalik Xalakov (−60 kg, 3 075 ochko) va Asadxo‘ja Mo‘ydinxo‘jayev (−65 kg, 2 125 ochko) — 1-o‘rinda. Ayollar o‘rtasida Navbahor Hamidova (−65 kg) 2-o‘rinda. Barcha bokschilarimizni tabriklaymiz! 🇺🇿\n\nRingdan bir saboq: chempion avval himoyani o‘rganadi, keyin zarbani.\n\nHayotda ham shunday. Kasallik, avtohalokat yoki daromadning to‘satdan to‘xtashi oldindan ogohlantirmaydi. Sizning «himoyangiz»:\n🛡 favqulodda jamg‘arma\n🛡 tibbiy polis\n🛡 mashina polisi\n\nQo‘lqopsiz ringga chiqmang.\n\nSizning himoyangizda nimalar bor? Izohda yozing va postni saqlab qo‘ying 👇",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "boks",
+        "Ozbekiston",
+        "WorldBoxing",
+        "moliyaviysavodxonlik",
+        "himoya",
+        "страхование",
+        "финансоваяграмотность",
+        "бокс"
+      ],
+      "sources": [
+        "https://zamin.uz/uz/sport/230696-world-boxing-dekabr-reytingi-ozbekistonlik-bokschilar-5-vaznda-birinchi-orinni-egalladi.html",
+        "https://zamin.uz/uz/sport/230484-world-boxing-reytingi-erkaklar-ortasida-5-ta-vaznda-ozbekistonlik-bokschilar-peshqadam.html",
+        "https://daryo.uz/2026/12/21/world-boxing-reytingi-yangilandi-ozbekistonlik-bokschilarning-natijalari-qanday/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18114172952189515",
+    "done": true,
+    "published_at": "2026-12-25T10:01:30+00:00",
+    "youtube_id": "0HTZB2yTmqU",
+    "telegram_id": 168
   }
 ]
