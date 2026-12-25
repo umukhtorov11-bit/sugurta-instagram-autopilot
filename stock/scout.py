@@ -61,7 +61,7 @@ def main():
             name, url, step, start, length = x
             try:
                 ff("-user_agent", S.headers["User-Agent"], "-ss", str(start), "-t", str(length), "-i", url, "-an", "-vf",
-                   f"fps=1/{step},scale=200:-2,tile=10x10", "-q:v", "5", str(OUT / f"{name}_%02d.jpg"))
+                   f"fps=1/{step},scale=200:-2:out_range=pc,format=yuvj420p,tile=10x10", "-q:v", "5", str(OUT / f"{name}_%02d.jpg"))
                 print("ok", name, flush=True)
             except Exception as e: print("FAILED", name, repr(e)[:300], flush=True)
         with ThreadPoolExecutor(3) as ex: list(ex.map(one, req["films"]))

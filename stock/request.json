@@ -2,25 +2,25 @@
  "mode": "sheet",
  "films": [
   [
-   "lion",
-   "https://archive.org/download/charlie-chaplin-the-lion-cage-full-scene-the-circus-1928/Charlie%20Chaplin%20%20The%20Lion%20Cage%20%20Full%20Scene%20The%20Circus%201928.mp4",
-   2.2,
-   0,
-   220
-  ],
-  [
    "kid1",
    "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
-   4,
-   840,
-   400
+   5,
+   700,
+   500
   ],
   [
    "kid2",
    "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
-   4,
-   1240,
-   400
+   5,
+   1200,
+   500
+  ],
+  [
+   "kid3",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+   5,
+   1700,
+   500
   ]
  ]
 }
