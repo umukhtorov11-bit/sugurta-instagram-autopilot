@@ -5438,5 +5438,225 @@
       ],
       "sources": []
     }
+  },
+  {
+    "slot": "2026-12-26T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Thick fog diverts flights from Tashkent: the flight delay and diversion clause",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Thick fog diverts flights from Tashkent: the flight delay and diversion clause",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "airplane window view",
+          "footage_alt": "airplane window",
+          "film": "",
+          "figure": "",
+          "text": "Bilet *Toshkentga*. Qo'nish *Samarqandda*.",
+          "seconds": 4
+        },
+        {
+          "footage_query": "foggy airport runway",
+          "footage_alt": "airport fog",
+          "film": "",
+          "figure": "5 ta reys",
+          "text": "24-dekabr: tuman sabab Toshkent va Buxoroga *qo'na olmadi*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "airplane landing fog",
+          "footage_alt": "fog runway lights",
+          "film": "",
+          "figure": "50–100 metr",
+          "text": "Ko'rinish shuncha: uchuvchi *xavf qilmaydi*, to'g'ri qiladi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "reading insurance policy",
+          "footage_alt": "document reading",
+          "film": "reading_papers",
+          "figure": "",
+          "text": "Polisda *reys kechikishi* bandi bormi? Hammasida bo'lmaydi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "boarding pass hand",
+          "footage_alt": "boarding pass",
+          "film": "",
+          "figure": "",
+          "text": "*Boarding pass* va aviakompaniya ma'lumotnomasini saqlang",
+          "seconds": 5
+        }
+      ],
+      "caption": "Bilet Toshkentga. Qo'nish Samarqandda.\n\n24-dekabr kuni O'zbekistondagi oltita aeroportda tuman qayd etildi. Ayrimlarida ko'rinish 50–100 metrgacha tushdi. Kun.uz ma'lumotiga ko'ra, Toshkent va Buxoroga uchayotgan 5 ta reys Samarqand va Farg'onaga yo'naltirildi. Ular orasida Istanbul–Toshkent va Madina–Toshkent reyslari ham bor.\n\n25-dekabr kuni quyuq tuman Andijon va Namanganda parvozlarni chekladi: Madina–Andijon reysi Namanganga qo'ndi.\n\nBunday vaziyatda uchuvchining qarori xavfsizlik uchun. Lekin yo'lovchi uchun bu kechikish, qo'shimcha yo'l va xarajat degani.\n\nSafardan oldin bitta bandni tekshiring:\nSayohat polisingizda \"reys kechikishi\" yoki \"yo'nalish o'zgarishi\" bandi bormi? Bu band hamma polisda bo'lmaydi. Bo'lsa ham, shartlari, limitlari va istisnolari har xil.\n\nAgar reysingiz kechiksa yoki boshqa shaharga qo'nsa:\n- boarding pass va biletni saqlang;\n- aviakompaniyadan kechikish yoki yo'nalish o'zgargani haqida ma'lumotnoma so'rang;\n- qo'shimcha xarajatlar cheklarini yig'ing.\nBu hujjatlar keyinchalik murojaat uchun kerak bo'lishi mumkin. Har qanday to'lov faqat shartnoma shartlariga bog'liq.\n\nYangi yil safariga chiqayotgan yaqinlaringizga yuboring va postni saqlab qo'ying.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#sayohatsugurtasi",
+        "#reyskechikishi",
+        "#moliyaviysavodxonlik",
+        "#Toshkent",
+        "#страхование",
+        "#страхованиепутешествий",
+        "#задержкарейса"
+      ],
+      "sources": [
+        "https://kun.uz/news/2026/12/24/qalin-tuman-sabab-5-ta-samolyot-toshkent-va-buxoroga-qona-olmadi-66219",
+        "https://kun.uz/news/2026/12/24/istanbul-va-madinadan-uchgan-samolyotlar-tuman-sabab-toshkentga-qona-olmadi-66237",
+        "https://kun.uz/news/2026/12/25/quyuq-tuman-sabab-madinadan-andijonga-uchgan-samolyot-namanganga-yonaltirildi-66371"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-26T15:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "New Year table budget and a January emergency fund",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Yangi yil dasturxoni byudjeti va yanvar uchun zaxira",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "january calendar page",
+          "footage_alt": "calendar",
+          "film": "",
+          "figure": "",
+          "text": "Dasturxon 31-dekabrda tugaydi, *yanvar esa 31 kun*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "grocery shopping list",
+          "footage_alt": "shopping list",
+          "film": "",
+          "figure": "1–3 mln so‘m",
+          "text": "Yangi yil xaridlariga *o‘rtacha* sarf: Spot so‘rovi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "onions market stall",
+          "footage_alt": "onions",
+          "film": "",
+          "figure": "5 ming so‘m",
+          "text": "Piyoz yarmarkada, bozor ichida *7–8 ming*. Taqqoslagan yutadi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "envelope on kitchen table",
+          "footage_alt": "envelope",
+          "film": "hidden_danger",
+          "figure": "",
+          "text": "Bayramdan oldin *yanvar uchun zaxira* ajrating",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator notebook desk",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "",
+          "text": "Bayram bir kecha, *xotirjamlik* butun yil",
+          "seconds": 4
+        }
+      ],
+      "caption": "Dasturxon 31-dekabrda tugaydi, yanvar esa 31 kun.\n\nSpot.uz 25-dekabrda e'lon qilgan so‘rovda ko‘pchilik Yangi yil xaridlariga o‘rtacha 1–3 mln so‘m sarflashini aytgan. Ayrimlar dasturxon kattaligi va narxlarga qarab bu summa 4 mln so‘mgacha yetishi mumkinligini qayd etgan.\n\nNarxlarni taqqoslash ham foyda beradi. Chegirmali yarmarkadagi xaridor aytishicha, piyoz bozor ichida 7–8 ming so‘m, yarmarkada esa 5 ming so‘m.\n\nBayramdan keyin esa kutilmagan xarajatlar chiqishi mumkin: uydagi biror narsani ta'mirlash yoki shifokor ko‘rigi. Shuning uchun xarid ro‘yxatini tuzayotganda yoniga kichik konvert qo‘ying: \"Yanvar uchun zaxira\".\n\nOddiy qadamlar:\n- bayram byudjetini oldindan belgilang;\n- narxlarni bir necha joyda solishtiring;\n- tejalgan pulning bir qismini zaxiraga o‘tkazing;\n- zaxirani faqat haqiqiy favqulodda holat uchun ishlating.\n\nBu umumiy maslahat, har bir oilaning imkoniyati turlicha. Kichik zaxira barcha muammolarni hal qilmaydi, lekin yanvarni xotirjamroq boshlashga yordam beradi.\n\nSiz Yangi yil dasturxoniga qancha ajratdingiz? Postni saqlab qo‘ying va oilangiz bilan ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#yangiyil",
+        "#oilabyudjeti",
+        "#zaxirafond",
+        "#финансоваяграмотность",
+        "#семейныйбюджет",
+        "#новыйгод",
+        "#страхование"
+      ],
+      "sources": [
+        "https://www.spot.uz/oz/2026/12/25/discount-markets"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-26T21:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Biggest supermoon since 2018: a year-end check of policy expiry dates",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Biggest supermoon since 2018: a year-end check of policy expiry dates",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "full moon night sky",
+          "footage_alt": "moon",
+          "film": "",
+          "figure": "",
+          "text": "Oy 2018-yildan beri eng yirik. *Polisingiz muddati*-chi?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "supermoon rising clouds",
+          "footage_alt": "full moon",
+          "film": "",
+          "figure": "357 000 km",
+          "text": "2018-yildan beri eng yirik *superoy*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "desk calendar december",
+          "footage_alt": "calendar",
+          "film": "",
+          "figure": "",
+          "text": "Oy yaqinlashdi, *2027-yil* ham yaqinlashdi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "phone calendar reminder",
+          "footage_alt": "smartphone calendar",
+          "film": "",
+          "figure": "",
+          "text": "Polis qachon tugaydi? *2 hafta oldin* eslatma qo‘ying",
+          "seconds": 5
+        },
+        {
+          "footage_query": "insurance document desk",
+          "footage_alt": "document signing",
+          "film": "",
+          "figure": "",
+          "text": "Muddati o‘tgan polis = *polis yo‘q*",
+          "seconds": 4
+        }
+      ],
+      "caption": "Oy 2018-yildan beri eng yirik ko‘rindi. Polisingiz muddati-chi?\n\n24-dekabr kuni yilning so‘nggi va eng yirik superoyi kuzatildi. Oy Yerdan taxminan 357 000 km masofada bo‘ldi. Buyuk Britaniya Met Office xizmati ma’lumotiga ko‘ra, bu 2018-yildan beri eng yirik superoy. To‘lin oy Toshkent vaqti bilan soat 06:28 da yuz berdi.\n\nOy yaqinlashdi, 2027-yil ham yaqinlashdi. Yil yakuni – polislaringizni tekshirish uchun qulay payt.\n\nNimalarni tekshirish kerak:\n– avtomobil sug‘urtasi polisi qachon tugaydi;\n– uy-joy sug‘urtasi muddati;\n– sog‘liq va sayohat sug‘urtasi muddati.\n\nHar bir polis tugash sanasini telefoningizga yozib qo‘ying va 2 hafta oldin eslatma o‘rnating. Shunda yangilashga ulgurasiz.\n\nEsda tuting: muddati o‘tgan polis bo‘yicha himoya yo‘q. Shartnoma tugagach yuz bergan hodisa odatda qoplanmaydi.\n\nPostni saqlab qo‘ying va yaqinlaringizga ham yuboring. Sizning qaysi polisingiz birinchi bo‘lib tugaydi?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#superoy",
+        "#moliyaviysavodxonlik",
+        "#polis",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#суперлуние",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://daryo.uz/2026/12/24/2026-yilning-songgi-va-eng-yirik-superoyi-kuzatildi-foto/",
+        "https://aniq.uz/uz/yangiliklar/2026-yilning-eng-katta-superoyi-butun-uzbekiston-buylab-kuzatiladi"
+      ]
+    }
   }
 ]
