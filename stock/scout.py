@@ -56,9 +56,13 @@ def main():
             except Exception as e: res.append([src, q, repr(e)[:300]])
         (OUT / f"{req['tag']}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     elif req["mode"] == "sheet":  # one small frame every N seconds, to choose scenes
-        for name, url, step, start in req["films"]:
-            ff("-ss", str(start), "-skip_frame", "nokey", "-i", film(url), "-vf",
+        from concurrent.futures import ThreadPoolExecutor
+        def one(x):
+            name, url, step, start = x
+            try: ff("-ss", str(start), "-skip_frame", "nokey", "-i", film(url), "-vf",
                f"fps=1/{step},scale=200:-2,tile=10x12", "-q:v", "5", str(OUT / f"{name}_%02d.jpg"))
+            except Exception as e: print("FAILED", name, repr(e)[:300])
+        with ThreadPoolExecutor(4) as ex: list(ex.map(one, req["films"]))
     else:  # cut: chosen scenes, without sound
         for name, url, a, secs in req["cuts"]:
             ff("-ss", str(a), "-i", film(url), "-t", str(secs), "-an", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", str(OUT / f"{name}.mp4"))

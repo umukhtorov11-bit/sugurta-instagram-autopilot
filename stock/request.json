@@ -1,3 +1,29 @@
-{"mode":"search","tag":"A","queries":[
-["commons","The Kid 1921 Chaplin"],["commons","The Gold Rush 1925 Chaplin"],["commons","The Circus 1928 Chaplin"],["commons","Charade 1963 film"],["commons","His Girl Friday 1940"],
-["archive","title:(\"The Kid\") AND chaplin"],["archive","title:(\"The Gold Rush\") AND chaplin"],["archive","title:(\"The Circus\") AND chaplin"],["archive","title:(charade) AND hepburn"],["archive","title:(\"His Girl Friday\")"]]}
+{
+ "mode": "sheet",
+ "films": [
+  [
+   "kid",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+   10,
+   0
+  ],
+  [
+   "circus",
+   "https://archive.org/download/the-circus-charlie-chaplin/Charlie.Chaplin.The.Circus.1928.720p.x264.mp4",
+   10,
+   0
+  ],
+  [
+   "gold",
+   "https://archive.org/download/the-gold-rush-film-1925/The-Gold-Rush-1925.mp4",
+   12,
+   0
+  ],
+  [
+   "charade",
+   "https://archive.org/download/charade-1963-cary-grant-audrey-hepburn-comedy-mystery-romance-thriller-full-movie/Charade_READY.mp4",
+   14,
+   0
+  ]
+ ]
+}
