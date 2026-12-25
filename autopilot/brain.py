@@ -192,6 +192,8 @@ scene of an Instagram Reel. On-screen text of the scene (Uzbek): "{scene_text}"
 Choose the candidate that fits the scene's meaning best AND breaks none of the reject rules. Prefer sharp,
 bright, well-composed images that look like press photography. The viewer must see at once why this picture
 goes with this text: a flower, a cup, tree bark or an anonymous blur next to a news headline is a failure.
+Reject any picture that shows a readable year other than this year or next year (it is {date.today().year} now), such as
+an old calendar.
 If every candidate breaks a rule or has only a loose link to the text, choose -1."""})
     try:
         choice = _parse(ClipChoice, "", effort="low", max_tokens=4000, content=content)
