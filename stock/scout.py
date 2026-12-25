@@ -39,12 +39,23 @@ def ff(*a):
     subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-v", "error", *a], check=True, timeout=200)
 
 def film(url):
-    f = Path("/tmp") / re.sub(r"\W", "_", url)[-60:]
-    if not f.exists():
-        with S.get(url, stream=True, timeout=300) as r:
+    """Downloads a film once (one connection, resumes after a break); the workflow caches the folder."""
+    d = Path.home() / "films"; d.mkdir(exist_ok=True)
+    f = d / re.sub(r"\W", "_", url)[-60:]; done = Path(str(f) + ".ok")
+    for k in range(12):
+        if done.exists(): break
+        have = f.stat().st_size if f.exists() else 0
+        with S.get(url, stream=True, timeout=60, headers={"Range": f"bytes={have}-"}) as r:
+            if r.status_code == 429:
+                time.sleep(int(r.headers.get("retry-after", 20)) + 1); continue
             r.raise_for_status()
-            with open(f, "wb") as fh:
-                for c in r.iter_content(1 << 20): fh.write(c)
+            total = have + int(r.headers["content-length"])
+            try:
+                with open(f, "ab") as fh:
+                    for c in r.iter_content(1 << 20): fh.write(c)
+            except requests.RequestException as e: print("break", e, flush=True)
+        print(k, f.stat().st_size, "of", total, flush=True)
+        if f.stat().st_size >= total: done.touch()
     return str(f)
 
 def main():
@@ -55,18 +66,12 @@ def main():
             try: res.append([src, q, list({"commons": commons, "archive": archive}[src](q))])
             except Exception as e: res.append([src, q, repr(e)[:300]])
         (OUT / f"{req['tag']}.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
-    elif req["mode"] == "sheet":  # one small frame every N seconds of a part of the film, read over HTTP
-        from concurrent.futures import ThreadPoolExecutor
-        def one(x):
-            name, url, step, start, length = x
-            try:
-                ff("-user_agent", S.headers["User-Agent"], "-ss", str(start), "-t", str(length), "-i", url, "-an", "-vf",
-                   f"fps=1/{step},scale=200:-2:out_range=pc,format=yuvj420p,tile=10x10", "-q:v", "5", str(OUT / f"{name}_%02d.jpg"))
-                print("ok", name, flush=True)
-            except Exception as e: print("FAILED", name, repr(e)[:300], flush=True)
-        with ThreadPoolExecutor(3) as ex: list(ex.map(one, req["films"]))
+    elif req["mode"] == "sheet":  # one small frame every N seconds, to choose scenes
+        for name, url, step, start, length in req["films"]:
+            ff("-skip_frame", "nokey", "-ss", str(start), "-t", str(length), "-i", film(url), "-an", "-vf",
+               f"fps=1/{step},scale=200:-2:out_range=pc,format=yuvj420p,tile=10x10", "-q:v", "5", str(OUT / f"{name}_%02d.jpg"))
     else:  # cut: chosen scenes, without sound
         for name, url, a, secs in req["cuts"]:
-            ff("-user_agent", S.headers["User-Agent"], "-ss", str(a), "-i", url, "-t", str(secs), "-an", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", str(OUT / f"{name}.mp4"))
+            ff("-ss", str(a), "-i", film(url), "-t", str(secs), "-an", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", str(OUT / f"{name}.mp4"))
 
 main()
