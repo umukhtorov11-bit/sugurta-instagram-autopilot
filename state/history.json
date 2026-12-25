@@ -5658,5 +5658,77 @@
         "https://aniq.uz/uz/yangiliklar/2026-yilning-eng-katta-superoyi-butun-uzbekiston-buylab-kuzatiladi"
       ]
     }
+  },
+  {
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "approved": true,
+    "issues": [],
+    "slot": "2026-12-29T17:00",
+    "topic": "Birovning kiyimiga zarar yetkazdingiz: kim to‘laydi?",
+    "post": {
+      "category": "literacy",
+      "topic": "Birovning kiyimiga zarar yetkazdingiz: kim to‘laydi?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "ice cream suit",
+          "footage_alt": "",
+          "film": "spilled_ice_cream",
+          "figure": "",
+          "text": "Birovning kiyimiga *zarar yetkazdingiz*. Kim to‘laydi?",
+          "seconds": 8
+        }
+      ],
+      "caption": "Muzqaymoq begona kostyumga tushdi 🍦 Kim to‘laydi?\n\nFuqarolik kodeksidagi umumiy qoida: birovning mol-mulkiga yetkazilgan zararni uni yetkazgan odam qoplaydi.\n\nKostyumdagi dog‘ arzon tushishi mumkin. Lekin kvartirangizdan suv ketib, pastdagi qo‘shnining ta’mirini buzsa-chi?\n\nShunday holatlar uchun fuqarolik javobgarligi sug‘urtasi bor. U siz boshqalarga tasodifan yetkazgan zararni polis shartlariga ko‘ra qoplaydi. Olishdan oldin qarang:\n✅ qaysi holatlar kiradi, qaysilari kirmaydi\n✅ sug‘urta summasi qancha\n✅ zararning bir qismini o‘zingiz to‘laysizmi\n\nSizda shunday holat bo‘lganmi? Izohda yozing 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#javobgarlik",
+        "#qoshnichilik",
+        "#foydalimaslahat",
+        "#страхование"
+      ],
+      "sources": [
+        "https://lex.uz/docs/-2836549"
+      ]
+    }
+  },
+  {
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "approved": true,
+    "issues": [],
+    "slot": "2026-12-30T17:00",
+    "topic": "Bayramga tayyormisiz? Yangi yil oldidan 4 ta tekshiruv",
+    "post": {
+      "category": "literacy",
+      "topic": "Bayramga tayyormisiz? Yangi yil oldidan 4 ta tekshiruv",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "celebration",
+          "footage_alt": "",
+          "film": "song_and_dance",
+          "figure": "",
+          "text": "Bayramga *tayyormisiz?*",
+          "seconds": 10
+        }
+      ],
+      "caption": "Kostyum tayyor, kayfiyat a’lo 🎉 Polislar-chi?\n\nYangi yil oldidan 4 narsani tekshiring:\n✅ avtomobil sug‘urtasi muddati bayram kunlarida tugab qolmaydimi\n✅ safarga chiqsangiz, sayohat polisi barcha kunlarni qamrab oladimi\n✅ uydan chiqishda archa chiroqlari va isitgichlar o‘chirilganmi\n✅ polislar surati va sug‘urta kompaniyasi raqami telefoningizda bormi\n\nBesh daqiqada hammasi tayyor. Qolgani bayram!\n\nBu ro‘yxatni oilangizga yuboring 📌",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#yangiyil",
+        "#bayram",
+        "#xavfsizlik",
+        "#новыйгод"
+      ],
+      "sources": []
+    }
   }
 ]
