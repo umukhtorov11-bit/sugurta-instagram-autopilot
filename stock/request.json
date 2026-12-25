@@ -1,0 +1,41 @@
+{
+ "mode": "cut",
+ "cuts": [
+  [
+   "car",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+   276,
+   50
+  ],
+  [
+   "dinner",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+   1116,
+   50
+  ],
+  [
+   "meal",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+   2070,
+   50
+  ],
+  [
+   "fight",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+   2330,
+   50
+  ],
+  [
+   "doctor",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+   2575,
+   60
+  ],
+  [
+   "roof",
+   "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
+   3000,
+   40
+  ]
+ ]
+}
