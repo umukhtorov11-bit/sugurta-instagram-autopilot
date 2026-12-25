@@ -199,10 +199,11 @@ def post(slot: str | None, preview: bool = False, reuse_text: bool = False):
         if fmt == "reel":
             stills, cover_scene = _photo_overrides(item, draft)
             credits = make_video(draft.scenes, folder / "reel.mp4", reel=True,
-                                 stills=stills, cover_scene=cover_scene)
+                                 stills=stills, cover_scene=cover_scene,
+                                 source=_source_label(draft))
             media = [folder / "reel.mp4"]
         elif fmt == "video_carousel":
-            make_video(draft.scenes[:1], folder / "slide_1.mp4", reel=False)
+            make_video(draft.scenes[:1], folder / "slide_1.mp4", reel=False, source=_source_label(draft))
             media = [folder / "slide_1.mp4"] + render_news_slides(draft, folder)
         else:
             media = render_post(draft, folder)
@@ -322,6 +323,13 @@ def crosspost_sync():
             changed = True
     if changed:
         _save(HISTORY, history)
+
+
+def _source_label(draft: Post) -> str:
+    """Site names of the first two sources, e.g. "uzdaily.uz, gazeta.uz"."""
+    from urllib.parse import urlparse
+    sites = [urlparse(u).netloc.removeprefix("www.") for u in draft.sources]
+    return ", ".join(list(dict.fromkeys(filter(None, sites)))[:2])
 
 
 def _photo_overrides(item: dict, draft: Post):

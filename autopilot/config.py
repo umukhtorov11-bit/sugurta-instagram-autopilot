@@ -14,6 +14,7 @@ LANGUAGE = os.getenv("POST_LANGUAGE", "Uzbek (Latin script)")
 COLORS = {
     "bg_top": (8, 27, 56),       # deep navy
     "bg_bottom": (14, 52, 96),   # ocean blue
+    "panel": (0, 48, 88),       # solid news-panel blue (videos and covers)
     "accent": (255, 190, 30),    # gold
     "text": (255, 255, 255),
     "muted": (178, 196, 222),

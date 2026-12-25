@@ -76,7 +76,7 @@ Exactly {config.POSTS_PER_DAY} posts per day at these Tashkent times: {times}.
 Category mix: {mix}. Formats:
 - video_carousel (news style: short video with the headline, then 2-4 text slides) for most news
   and regulation items - about 1 per day;
-- reel (15-30 s vertical video, 3-6 captioned scenes) for the most shareable topic - 3 to 4 per week;
+- reel (short vertical news video) for the most shareable topic - 3 to 4 per week;
 - carousel (icon cards) for literacy explainers; single for one striking number.
 Do not repeat a topic within the week.
 Every news/stats/regulation item must cite source_urls from the briefing.
@@ -95,7 +95,10 @@ FORMAT_RULES = {
     "video_carousel": "exactly 1 scene (opening video, its text is the news headline, like a news channel) "
                       "plus 2-4 slides of kind text that explain the news in short paragraphs (body up to 220 chars); "
                       "last slide may name the source",
-    "reel": "3-6 scenes, 15-30 seconds total, first scene is a hook, last scene invites to follow/save; slides empty",
+    "reel": "slides empty. Default: exactly 1 scene of 8-12 seconds, one unbroken shot under one news headline "
+            "that says the whole story; the details go in the caption. Only when the story needs several numbers or "
+            "steps: 3-5 scenes, 15-25 seconds, first scene a hook, each key number in `figure` on its own scene. "
+            "Tone: a news channel, calm and official; no emoji and no exclamation marks on screen",
 }
 
 
@@ -170,7 +173,9 @@ he is hard to see, unflattering or blurry photos, and photos that do not seem to
 scene of an Instagram Reel. On-screen text of the scene (Uzbek): "{scene_text}"
 {rules}
 Choose the candidate that fits the scene's meaning best AND breaks none of the reject rules. Prefer sharp,
-bright, eye-catching images. If every candidate breaks a rule or is clearly unrelated, choose -1."""})
+bright, well-composed images that look like press photography. The viewer must see at once why this picture
+goes with this text: a flower, a cup, tree bark or an anonymous blur next to a news headline is a failure.
+If every candidate breaks a rule or has only a loose link to the text, choose -1."""})
     try:
         choice = _parse(ClipChoice, "", effort="low", max_tokens=4000, content=content)
     except Exception as e:

@@ -26,8 +26,10 @@ class Slide(BaseModel):
 
 
 class Scene(BaseModel):
-    footage_query: str = Field(description="2-4 English words to search free stock video, e.g. 'car traffic city night'. Concrete and visual, matching the scene's meaning. Prefer scenes WITHOUT people's faces: hands, documents, calculator, phone, car, road, building, hospital, office desk, nature. Never ask for money/cash/banknotes, children, women, couples, parties, flags or foreign cities. No brands or people's names")
-    text: str = Field(description="On-screen headline, max ~90 characters. Wrap 1-3 key words in *asterisks* to highlight them in gold")
+    footage_query: str = Field(description="2-4 English words to search free stock photos and video, e.g. 'signing contract pen'. Name ONE concrete object or place that a viewer connects with the headline at once; no abstract or decorative ideas. Prefer scenes WITHOUT people's faces: hands, documents, calculator, phone, car, road, building, hospital, office desk. Never ask for money/cash/banknotes, children, women, couples, parties, flags or foreign cities. No brands or people's names")
+    footage_alt: str = Field(default="", description="A second, simpler search with the same meaning, used if the first finds nothing suitable, e.g. 'contract'")
+    figure: str = Field(default="", description="Only when the scene is about ONE key number: that number with its unit, max 14 characters, e.g. '12,5 trln so‘m' or '+27,3%'. It is shown very large, so do not repeat it in text")
+    text: str = Field(description="On-screen news headline, max ~60 characters, one plain sentence, no emoji. Wrap 1-3 key words in *asterisks* to highlight them in gold")
     seconds: int = Field(description="3-8 seconds")
 
 

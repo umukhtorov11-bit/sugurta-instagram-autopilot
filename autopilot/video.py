@@ -14,7 +14,7 @@ import requests
 
 from . import brain, config
 from .models import Scene
-from .render import ICONS, ICON_FONT, reel_cover, video_overlay
+from .render import fit_photo, frame_layout, frame_panel, frame_text, reel_cover
 
 PIXABAY_KEY = os.getenv("PIXABAY_API_KEY", "")
 PEXELS_KEY = os.getenv("PEXELS_API_KEY", "")
@@ -153,9 +153,11 @@ def _pixabay_photo(query: str, scene_text: str, dest: Path, person: str | None, 
                              "orientation": "vertical", "safesearch": "true", "per_page": 30})
     if r.status_code != 200:
         return None
+    used = _used()
     blocked = BLOCKED_TAGS | {"pork", "bacon", "ham", "salami", "pig", "beer"}
     hits = [h for h in r.json().get("hits", [])
-            if not ({t.strip().lower() for t in h.get("tags", "").split(",")} & blocked)]
+            if not ({t.strip().lower() for t in h.get("tags", "").split(",")} & blocked)
+            and f"pixabay-photo:{h['id']}" not in used]
     shortlist = [(h, t) for h in hits[:12] if (t := _thumb(h.get("webformatURL", "")))][:8]
     if not shortlist:
         return None
@@ -163,6 +165,7 @@ def _pixabay_photo(query: str, scene_text: str, dest: Path, person: str | None, 
     if pick < 0:
         return None
     _download(shortlist[pick][0]["largeImageURL"], dest)
+    _mark_used(f"pixabay-photo:{shortlist[pick][0]['id']}")
     return dest, ""  # Pixabay Content License: no attribution required
 
 
@@ -235,18 +238,34 @@ def find_still(spec: dict, scene_text: str, dest: Path):
     return None
 
 
-def _still_to_clip(img: Path, w: int, h: int, seconds: float, out: Path) -> Path:
-    """Slow push-in on a photo."""
-    frames = int(seconds * FPS)
-    _ff("-loop", "1", "-i", str(img), "-vf",
-        f"scale={w * 2}:{h * 2}:force_original_aspect_ratio=increase,crop={w * 2}:{h * 2},"
-        f"zoompan=z='1+0.08*on/{frames}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={FPS}",
-        "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(out))
-    return out
+def _too_dark(img: Path) -> bool:
+    """Murky pictures make the whole Reel look cheap, so they are not used."""
+    from PIL import Image, ImageStat
+    return ImageStat.Stat(Image.open(img).convert("L")).mean[0] < 45
+
+
+def find_picture(scene: Scene, h: int, work: Path, i: int, still: dict | None) -> tuple[Path | None, str]:
+    """Picture for a scene: the requested photo, else a stock photo, else a stock clip. (path, credit)"""
+    portrait = h > 1500
+    if still:
+        got = find_still(still, scene.text, work / f"still_{i}.jpg")
+        if got:
+            return got
+        print(f"No acceptable photo for scene {i} ({still.get('source')}); searching stock")
+    for query in filter(None, (scene.footage_query, scene.footage_alt)):
+        got = find_still({"source": f"pixabay:{query}"}, scene.text, work / f"photo_{i}.jpg")
+        if got and not _too_dark(got[0]):
+            return got
+        clip = find_footage(query, portrait, work / f"src_{i}.mp4", scene.text)
+        if clip:
+            _ff("-ss", "1", "-i", str(clip), "-frames:v", "1", str(work / f"check_{i}.jpg"))
+            if not _too_dark(work / f"check_{i}.jpg"):
+                return clip, ""
+    return None, ""
 
 
 def find_footage(query: str, portrait: bool, dest: Path, scene_text: str = "") -> Path | None:
-    """Free-to-use stock clip that passed the audience check, or None (brand background is used)."""
+    """Free-to-use stock clip that passed the audience check, or None."""
     for source in (_pixabay,):  # Pexels has no preview check yet, so it is not used for now
         try:
             clip = source(query, portrait, dest, scene_text)
@@ -257,67 +276,80 @@ def find_footage(query: str, portrait: bool, dest: Path, scene_text: str = "") -
     return None
 
 
-def _fallback_background(w: int, h: int, seconds: float, out: Path, seed: int):
-    """Animated brand background used when no stock clip is found."""
-    from PIL import Image, ImageDraw, ImageFont
-    rnd = random.Random(seed)
-    icon = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    d = ImageDraw.Draw(icon)
-    f = ImageFont.truetype(ICON_FONT, int(w * 0.75))
-    name = rnd.choice(["shield-check", "umbrella", "landmark", "chart-line", "hand-coins", "house", "car"])
-    d.text((w * 0.12, h * 0.12), chr(ICONS[name]), font=f, fill=(255, 255, 255, 22))
-    png = out.with_suffix(".icon.png")
-    icon.save(png)
-    _ff("-f", "lavfi", "-i",
-        f"gradients=s={w}x{h}:c0=0x081B38:c1=0x0E3460:c2=0x14467F:n=3:speed=0.015:rate={FPS}",
-        "-loop", "1", "-i", str(png),
-        "-filter_complex", f"[1:v]scale=iw*1.08:-1,zoompan=z='min(zoom+0.0007,1.15)':d={int(seconds * FPS)}:s={w}x{h}:fps={FPS}[ic];[0:v][ic]overlay=0:0",
-        "-t", str(seconds), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(out))
+# --- Composition -----------------------------------------------------------
+XFADE = 0.4  # seconds the pictures dissolve into each other
+
+
+def _background(src: Path | None, w: int, h: int, seconds: float, out: Path, zoom_in: bool = True) -> Path:
+    """The picture part of the frame for one scene: a clip, a photo with a slow move, or plain navy."""
+    from PIL import Image
+    ph = frame_layout(h)["photo"]
+    enc = ("-t", f"{seconds:.3f}", "-an", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast",
+           "-crf", "16", "-pix_fmt", "yuv420p", str(out))
+    if src is None:
+        _ff("-f", "lavfi", "-i", f"color=c=0x{'%02X%02X%02X' % config.COLORS['panel']}:s={w}x{ph}:r={FPS}", *enc)
+    elif src.suffix == ".mp4":
+        _ff("-stream_loop", "-1", "-i", str(src), "-vf",
+            f"scale={w}:{ph}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{ph}:(iw-ow)/2:(ih-oh)/3,"
+            f"setsar=1,fps={FPS}", *enc)
+    else:
+        n = round(seconds * FPS)
+        big = out.with_suffix(".jpg")
+        # 3x size before the move, otherwise the slow zoom visibly shakes
+        fit_photo(Image.open(src), w, h).resize((w * 3, ph * 3), Image.BICUBIC).save(big, quality=92)
+        z = f"1+0.06*on/{n}" if zoom_in else f"1.06-0.06*on/{n}"
+        _ff("-i", str(big), "-vf", f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':"
+            f"d={n}:s={w}x{ph}:fps={FPS},setsar=1", *enc)
     return out
 
 
-# --- Composition -----------------------------------------------------------
-def render_scene(scene: Scene, w: int, h: int, work: Path, i: int, arrows: bool,
-                 still: dict | None = None) -> tuple[Path, str]:
-    """Returns the scene video and the photo credit to show (empty if none)."""
-    seconds = max(3, min(8, scene.seconds))
-    clip, credit = None, ""
-    if still:
-        got = find_still(still, scene.text, work / f"still_{i}.jpg")
-        if got:
-            img, credit = got
-            clip = _still_to_clip(img, w, h, seconds, work / f"stillclip_{i}.mp4")
-            from shutil import copyfile
-            copyfile(img, work / f"still_src_{i}.jpg")
-        else:
-            print(f"No acceptable photo for scene {i} ({still.get('source')}); using video footage")
-    if clip is None:
-        clip = find_footage(scene.footage_query, portrait=h > w, dest=work / f"src_{i}.mp4", scene_text=scene.text)
-    if clip is None:
-        clip = _fallback_background(w, h, seconds, work / f"bg_{i}.mp4", seed=i + len(scene.text))
-    overlay = work / f"ov_{i}.png"
-    video_overlay(scene.text, w, h, show_arrows=arrows, credit=credit).save(overlay)
-    out = work / f"scene_{i}.mp4"
-    # clean still (no text) of every scene, so the cover can use any of them
-    src = work / f"still_src_{i}.jpg"
-    if not src.exists():
-        _ff("-ss", "1", "-i", str(clip), "-frames:v", "1", "-vf",
-            f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h}", str(src))
-    _ff("-stream_loop", "-1", "-i", str(clip), "-loop", "1", "-i", str(overlay),
-        "-filter_complex",
-        f"[0:v]scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},setsar=1,fps={FPS},"
-        f"eq=brightness=-0.04:saturation=0.9[bg];"
-        f"[bg][1:v]overlay=0:0,format=yuv420p[v]",
-        "-map", "[v]", "-t", str(seconds), "-an",
-        "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-maxrate", "4M", "-bufsize", "8M",
-        "-r", str(FPS), str(out))
-    return out, credit
+def _compose(clips: list[Path], texts: list, lengths: list[float], w: int, h: int, arrows: bool,
+             work: Path, out: Path):
+    """Dissolves the pictures under one steady panel; each headline rises in as its scene starts."""
+    inputs, chain = [], []
+    for c in clips:
+        inputs += ["-i", str(c)]
+    last, starts, t = "0:v", [0.0], 0.0
+    for i in range(1, len(clips)):
+        t += lengths[i - 1]
+        starts.append(t)
+        chain.append(f"[{last}][{i}:v]xfade=transition=fade:duration={XFADE}:offset={t:.3f}[x{i}]")
+        last = f"x{i}"
+    total = t + lengths[-1]
+    panel = work / "panel.png"
+    frame_panel(w, h, arrows).save(panel)
+    k = len(clips)
+    inputs += ["-loop", "1", "-r", str(FPS), "-i", str(panel)]
+    chain.append(f"[{last}]pad={w}:{h}:0:0:color=0x{'%02X%02X%02X' % config.COLORS['panel']}[p]")
+    chain.append(f"[p][{k}:v]overlay=0:0:format=rgb[v0]")
+    for i, img in enumerate(texts):
+        box = img.getbbox() or (0, 0, 2, 2)
+        png = work / f"text_{i}.png"
+        img.crop(box).save(png)
+        inputs += ["-loop", "1", "-r", str(FPS), "-i", str(png)]
+        a, b = starts[i], starts[i] + lengths[i]
+        fx = "format=rgba"
+        if i:  # the first headline is there from the very first frame
+            fx += f",fade=t=in:st={a + 0.15:.3f}:d=0.3:alpha=1"
+        if i < len(texts) - 1:
+            fx += f",fade=t=out:st={b - 0.1:.3f}:d=0.2:alpha=1"
+        rise = f"+34*pow(1-min(max((t-{a + 0.15:.3f})/0.45,0),1),3)" if i else ""
+        chain.append(f"[{k + 1 + i}:v]{fx}[t{i}]")
+        chain.append(f"[v{i}][t{i}]overlay=x={box[0]}:y='{box[1]}{rise}':format=rgb:"
+                     f"enable='between(t,{a:.3f},{b + 0.1:.3f})'[v{i + 1}]")
+    chain.append(f"[v{len(texts)}]format=yuv420p[v]")
+    _ff(*inputs, "-filter_complex", ";".join(chain), "-map", "[v]", "-t", f"{total:.3f}", "-r", str(FPS),
+        "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "8M", "-bufsize", "16M", str(out))
+
+
+def _duration(video: Path) -> float:
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                 str(video)], capture_output=True, text=True, check=True).stdout.strip())
 
 
 def _add_audio(video: Path, out: Path):
     tracks = sorted(MUSIC_DIR.glob("*.mp3")) if MUSIC_DIR.exists() else []
-    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
-                                str(video)], capture_output=True, text=True, check=True).stdout.strip())
+    dur = _duration(video)
     if tracks:
         music = random.choice(tracks)
         _ff("-i", str(video), "-stream_loop", "-1", "-i", str(music),
@@ -331,31 +363,41 @@ def _add_audio(video: Path, out: Path):
 
 
 def make_video(scenes: list[Scene], out: Path, reel: bool, stills: dict | None = None,
-               cover_scene: int = 0) -> list[str]:
+               cover_scene: int = 0, source: str = "") -> list[str]:
     """Builds the MP4 (and cover.jpg for Reels). stills: {scene index: photo spec}.
-    Returns the photo credits used, for the caption."""
+    source: shown under scenes with a key number. Returns the photo credits used, for the caption."""
+    from PIL import Image
     w, h = (1080, 1920) if reel else (1080, 1350)
     out.parent.mkdir(parents=True, exist_ok=True)
     stills = stills or {}
-    credits = []
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp)
-        parts, scene_credits = [], {}
-        for i, s in enumerate(scenes):
-            part, credit = render_scene(s, w, h, work, i, arrows=not reel, still=stills.get(i))
-            parts.append(part)
-            scene_credits[i] = credit
-            if credit and credit not in credits:
-                credits.append(credit)
-        listing = work / "list.txt"
-        listing.write_text("".join(f"file '{p}'\n" for p in parts))
+        found = [find_picture(s, h, work, i, stills.get(i)) for i, s in enumerate(scenes)]
+        have = [i for i, (p, _) in enumerate(found) if p]
+        for i, (p, _) in enumerate(found):  # nothing fits: stay on the closest scene's picture
+            if not p and have:
+                found[i] = found[min(have, key=lambda j: abs(j - i))]
+        longest = 12 if len(scenes) == 1 else 8
+        lengths = [float(max(3, min(longest, s.seconds))) for s in scenes]
+        if len(scenes) == 1 and found[0][0] and found[0][0].suffix == ".mp4":
+            lengths[0] = max(5.0, min(lengths[0], _duration(found[0][0])))  # one unbroken shot, no visible loop
+        clips, texts, notes = [], [], []
+        for i, (s, (pic, credit)) in enumerate(zip(scenes, found)):
+            tail = XFADE if i < len(scenes) - 1 else 0
+            clips.append(_background(pic, w, h, lengths[i] + tail, work / f"bg_{i}.mp4", zoom_in=i % 2 == 0))
+            notes.append(" · ".join(filter(None, (f"Manba: {source}" if s.figure and source else "", credit))))
+            texts.append(frame_text(s.text, w, h, s.figure, notes[i]))
         joined = work / "joined.mp4"
-        _ff("-f", "concat", "-safe", "0", "-i", str(listing), "-c", "copy", str(joined))
+        _compose(clips, texts, lengths, w, h, True, work, joined)
         _add_audio(joined, out)
         ci = cover_scene if 0 <= cover_scene < len(scenes) else 0
-        bg = work / f"still_src_{ci}.jpg"
-        if reel and bg.exists():
-            from PIL import Image
-            reel_cover(Image.open(bg), scenes[ci].text, scene_credits.get(ci, "")).save(
-                out.parent / "cover.jpg", "JPEG", quality=92)
-    return credits
+        if reel:
+            pic, credit = found[ci]
+            still = work / "cover_src.jpg"
+            if pic and pic.suffix == ".mp4":
+                _ff("-ss", "1", "-i", str(pic), "-frames:v", "1", "-q:v", "2", str(still))
+                pic = still
+            bg = Image.open(pic) if pic else Image.new("RGB", (w, h), config.COLORS["panel"])
+            reel_cover(bg, scenes[ci].text, notes[ci], scenes[ci].figure).save(
+                out.parent / "cover.jpg", "JPEG", quality=93)
+        return list(dict.fromkeys(c for _, c in found if c))
