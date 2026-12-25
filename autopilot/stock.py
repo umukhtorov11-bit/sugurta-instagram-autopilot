@@ -1,5 +1,5 @@
 """Footage and photo lookup for hand-made Reels (reads stock/request.json, writes stock/out/)."""
-import io, json, re, subprocess, time
+import io, json, re, time
 import requests
 from PIL import Image, ImageDraw
 from .config import ROOT
@@ -53,8 +53,7 @@ def main():
             print(f"{i}.{k}", p["title"], m.get("LicenseShortName", {}).get("value"), re.sub("<.*?>", "", m.get("Artist", {}).get("value", "")).strip()[:50])
     for i in req.get("fetch", []):
         v = pix("videos/", id=i)[0]["videos"].values(); v = min((x for x in v if x.get("url") and x.get("height")), key=lambda x: abs(x["height"] - 1920))
-        src = OUT / "d.tmp"; src.write_bytes(get(v["url"]).content)
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(src), "-t", "14", "-an", "-vf", "scale=-2:1920,fps=30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", str(OUT / f"{i}.mp4")], check=True); src.unlink()
+        (OUT / f"{i}.mp4").write_bytes(get(v["url"]).content)
     for i in req.get("fetch_photos", []):
         (OUT / f"{i}.jpg").write_bytes(get(pix("", id=i)[0]["largeImageURL"]).content)
     for n, t in req.get("fetch_commons", {}).items():

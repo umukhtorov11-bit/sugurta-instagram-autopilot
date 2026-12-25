@@ -9,7 +9,6 @@ on:
 permissions:
   contents: write
 
-concurrency: stock
 
 jobs:
   stock:
@@ -22,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
       - run: python -m autopilot.stock
       - name: Save clips
         if: always()
