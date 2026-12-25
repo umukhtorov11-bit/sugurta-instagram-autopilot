@@ -1,12 +1,11 @@
 {
- "mode": "sheet",
- "films": [
+ "mode": "cut",
+ "cuts": [
   [
-   "kid",
+   "window",
    "https://upload.wikimedia.org/wikipedia/commons/d/d1/The_Kid_%281921%29_by_Charlie_Chaplin.webm",
-   8,
-   0,
-   3200
+   1215,
+   130
   ]
  ]
 }

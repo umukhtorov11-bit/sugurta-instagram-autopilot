@@ -72,6 +72,6 @@ def main():
                f"fps=1/{step},scale=200:-2:out_range=pc,format=yuvj420p,tile=10x10", "-q:v", "5", str(OUT / f"{name}_%02d.jpg"))
     else:  # cut: chosen scenes, without sound
         for name, url, a, secs in req["cuts"]:
-            ff("-ss", str(a), "-i", film(url), "-t", str(secs), "-an", "-c:v", "libx264", "-crf", "17", "-pix_fmt", "yuv420p", str(OUT / f"{name}.mp4"))
+            ff("-ss", str(a), "-i", film(url), "-t", str(secs), "-an", "-c:v", "libx264", "-crf", "22", "-pix_fmt", "yuv420p", str(OUT / f"{name}.mp4"))
 
 main()
