@@ -581,5 +581,20 @@
     ],
     "trend": true,
     "brief": "TREND: Zamin.uz (24 December) gives that day's Central Bank prices: 5 g 7,543,000 so'm, 10 g 15,086,000 so'm, 20 g 30,172,000 so'm, 50 g 75,429,000 so'm and 100 g 150,858,000 so'm. Vaqt.uz reports that on 18 June the 5 g bar was priced at 9,243,000 so'm, which makes it about 1.7 million so'm (~18%) cheaper now. A January 2026 vaqt.uz article puts the gap between the selling and buy-back price at 3.9–4.9%.\nSources: https://zamin.uz/uz/iqtisodiyot/230691-ozbekistonda-24-dekabr-kuni-oltin-quymalar-narxi-pasaydi.html, https://vaqt.uz/uz/news/24-foizgacha-zarar-2026-yilda-oltin-quymalari-narxi-qanday-ozgarmoqda-27901, https://vaqt.uz/uz/news/oltin-quymalarini-qaytarib-sotib-olish-narxi-qancha-17169\nReel idea: Hook: \"5 grammlik quyma: 18-iyunda 9,24 mln → 24-dekabrda 7,54 mln so‘m\" Scenes: 1) A price card showing the decline (~1,7 mln so‘m, ~18%). 2) \"Narx tushishi ham, chiqishi ham mumkin. Sotish va qaytarib sotib olish narxi farqi — 3,9–4,9%.\" 3) \"Oltinni javonda saqlayapsizmi? O‘g‘irlik va yong‘in narx so‘ramaydi.\" 4) \"Uy sug‘urtasida qimmatbaho buyumlar qoplanadimi? Polisdagi 'istisnolar' bo‘limini o‘qing.\" 5) Disclaimer: \"Bu investitsiya maslahati emas.\" Lesson: gold is a form of savings, not a guarantee, and gold kept at home needs protection too."
+  },
+  {
+    "date": "2026-12-25",
+    "time": "17:00",
+    "category": "literacy",
+    "topic": "15 ming dollarlik kabutar: sizning eng qimmat narsangiz nima?",
+    "angle": "Owner script, hand-made Reel",
+    "format": "reel",
+    "source_urls": [
+      "https://zamin.uz/uz/jamiyat/228644-ozbekistonda-zotdor-kabutarning-15-ming-dollarga-baholangani-muhokamalarga-sabab-boldi.html",
+      "https://www.goal.com/en/news/real-madrid-insure-cristiano-ronaldos-legs-for-100m/blt101c6b4ff144d09c"
+    ],
+    "trend": true,
+    "owner": true,
+    "brief": "Hand-made Reel; publish the approved preview as is."
   }
 ]
