@@ -4789,5 +4789,70 @@
         "https://www.goal.com/en/news/real-madrid-insure-cristiano-ronaldos-legs-for-100m/blt101c6b4ff144d09c"
       ]
     }
+  },
+  {
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "approved": true,
+    "issues": [],
+    "slot": "2026-12-26T10:30",
+    "topic": "Tabib endi videoqo‘ng‘iroqda: nega shifokorga bormaymiz?",
+    "post": {
+      "category": "literacy",
+      "topic": "Tabib endi videoqo‘ng‘iroqda: nega shifokorga bormaymiz?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "animation",
+          "text": "“Shifo” qo‘ng‘iroq",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Qo‘qon: *avval jarimaga tortilgan*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Nega *shifokorga* bormaymiz?",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Qimmat, navbat, vaqt yo‘q",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "*Tibbiy sug‘urta*: polis shartlariga qarab",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Sog‘liq ≠ videoqo‘ng‘iroq",
+          "seconds": 6
+        },
+        {
+          "footage_query": "animation",
+          "text": "Izohda yozing",
+          "seconds": 6
+        }
+      ],
+      "caption": "Qo‘qonlik tabib endi videoqo‘ng‘iroq orqali “davolayapti” 📱\n\nKulgili, lekin ko‘pchilik shifokorga xarajat va navbat sababli bormaydi. Tibbiy sug‘urta bilan haqiqiy ko‘rik xotirjam bo‘ladi 🩺\n\nSiz oxirgi marta shifokorga qachon borgansiz? Izohda yozing 👇",
+      "hashtags": [
+        "#tabib",
+        "#shifokor",
+        "#salomatlik",
+        "#tibbiysugurta",
+        "#sugurta",
+        "#sugurtaolami"
+      ],
+      "sources": [
+        "https://zamin.uz/uz/jamiyat/230512-qoqonlik-tabib-yangi-xizmatni-yolga-qoydi-endi-mijozlariga-videomuloqot-orqali-shifo-ulashmoqda-video.html",
+        "https://kun.uz/news/2025/12/17/qoqonlik-tabib-10-sutkaga-qamaldi"
+      ]
+    }
   }
 ]

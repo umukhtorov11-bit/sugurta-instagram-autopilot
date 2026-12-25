@@ -596,5 +596,19 @@
     "trend": true,
     "owner": true,
     "brief": "Hand-made Reel; publish the approved preview as is."
+  },
+  {
+    "date": "2026-12-26",
+    "time": "10:30",
+    "category": "literacy",
+    "topic": "Tabib endi videoqo‘ng‘iroqda: nega shifokorga bormaymiz?",
+    "angle": "Owner script, hand-made Reel",
+    "format": "reel",
+    "source_urls": [
+      "https://zamin.uz/uz/jamiyat/230512-qoqonlik-tabib-yangi-xizmatni-yolga-qoydi-endi-mijozlariga-videomuloqot-orqali-shifo-ulashmoqda-video.html",
+      "https://kun.uz/news/2025/12/17/qoqonlik-tabib-10-sutkaga-qamaldi"
+    ],
+    "trend": true,
+    "brief": "Hand-made Reel; publish the approved preview as is."
   }
 ]
