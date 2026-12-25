@@ -142,5 +142,59 @@
   "star": "Big Buck Bunny",
   "shows": "Colour cartoon. A big rabbit relaxes under a tree and does not notice the squirrels planning mischief above him",
   "topics": "unexpected risk, being unprepared, carelessness, explaining insurance to families and young people"
+ },
+ {
+  "id": "umbrella_rain",
+  "film": "Shree 420",
+  "year": 1955,
+  "credit": "Kadr: «Shree 420», 1955",
+  "star": "Raj Kapoor",
+  "shows": "Black and white. Raj Kapoor and Nargis shelter from heavy rain under one umbrella",
+  "topics": "protection, being covered, sharing risk, family, bad weather, preparing in advance"
+ },
+ {
+  "id": "children_raincoats",
+  "film": "Shree 420",
+  "year": 1955,
+  "credit": "Kadr: «Shree 420», 1955",
+  "star": "Raj Kapoor",
+  "shows": "Black and white. Three small children in raincoats walk hand in hand through the rain",
+  "topics": "children, protecting a family, savings for children, prevention, bad weather"
+ },
+ {
+  "id": "cheerful_walk",
+  "film": "Shree 420",
+  "year": 1955,
+  "credit": "Kadr: «Shree 420», 1955",
+  "star": "Raj Kapoor",
+  "shows": "Black and white. Raj Kapoor in a hat, with a bundle on a stick, sings cheerfully on the road",
+  "topics": "travel, optimism, starting out, small savings, everyday life"
+ },
+ {
+  "id": "long_road",
+  "film": "Shree 420",
+  "year": 1955,
+  "credit": "Kadr: «Shree 420», 1955",
+  "star": "Raj Kapoor",
+  "shows": "Black and white. A man with a bundle on his shoulder walks away along an empty road",
+  "topics": "travel insurance, roads, a long journey, pension, planning ahead"
+ },
+ {
+  "id": "waving_goodbye",
+  "film": "Awaara",
+  "year": 1951,
+  "credit": "Kadr: «Awaara», 1951",
+  "star": "Raj Kapoor",
+  "shows": "Black and white. Raj Kapoor in a hat leans out of a moving vehicle and waves happily",
+  "topics": "travel, passengers, leaving without a care, transport, summer trips"
+ },
+ {
+  "id": "boat_search",
+  "film": "Sangam",
+  "year": 1964,
+  "credit": "Kadr: «Sangam», 1964",
+  "star": "Raj Kapoor",
+  "shows": "Colour. Raj Kapoor in a red shirt stands in a motorboat and looks around anxiously, a hand on his head",
+  "topics": "water and boat risks, searching for something, worry, being late, holidays"
  }
 ]
