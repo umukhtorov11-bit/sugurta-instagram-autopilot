@@ -242,6 +242,8 @@ def find_still(spec: dict, scene_text: str, dest: Path):
 FILMS = config.ASSETS / "films"
 USED_FILMS = config.STATE / "used_films.json"
 FILM_REST_DAYS = 21  # the same film scene does not come back sooner
+STAR_REST_DAYS = {"Chaplin": 7}  # nor the same star: the channel must not look like one actor's fan page
+STAR_REST_DEFAULT = 3
 
 
 def film_scenes() -> list[dict]:
@@ -250,8 +252,10 @@ def film_scenes() -> list[dict]:
     if not index.exists():
         return []
     used = json.loads(USED_FILMS.read_text()) if USED_FILMS.exists() else {}
-    limit = (date.today() - timedelta(days=FILM_REST_DAYS)).isoformat()
-    return [f for f in json.loads(index.read_text()) if used.get(f["id"], "") < limit]
+    films = json.loads(index.read_text())
+    age = lambda f: (date.today() - date.fromisoformat(used.get(f["id"], "2000-01-01"))).days
+    resting = {f["star"] for f in films if age(f) < STAR_REST_DAYS.get(f["star"], STAR_REST_DEFAULT)}
+    return [f for f in films if age(f) >= FILM_REST_DAYS and f["star"] not in resting]
 
 
 def _film(film_id: str) -> tuple[Path, str] | None:

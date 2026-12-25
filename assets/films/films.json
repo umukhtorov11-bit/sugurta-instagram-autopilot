@@ -3,64 +3,108 @@
   "id": "window_repair",
   "film": "The Kid",
   "year": 1921,
-  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "credit": "Kadr: «The Kid», 1921",
   "shows": "Chaplin repairs a broken window while a suspicious policeman stands behind him",
-  "topics": "damage to a home or property, repairs, who pays for damage, liability, dishonest claims"
+  "topics": "damage to a home or property, repairs, who pays for damage, liability, dishonest claims",
+  "star": "Chaplin"
  },
  {
   "id": "police_window",
   "film": "The Kid",
   "year": 1921,
-  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "credit": "Kadr: «The Kid», 1921",
   "shows": "A policeman examines a smashed window",
-  "topics": "investigation of a claim, evidence after damage, burglary, calling the police"
+  "topics": "investigation of a claim, evidence after damage, burglary, calling the police",
+  "star": "Chaplin"
  },
  {
   "id": "car_theft",
   "film": "The Kid",
   "year": 1921,
-  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "credit": "Kadr: «The Kid», 1921",
   "shows": "Two men walk around a parked old car and get into it to steal it",
-  "topics": "car theft, OSAGO and KASKO, parking, car prices, car owners"
+  "topics": "car theft, OSAGO and KASKO, parking, car prices, car owners",
+  "star": "Chaplin"
  },
  {
   "id": "child_care",
   "film": "The Kid",
   "year": 1921,
-  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "credit": "Kadr: «The Kid», 1921",
   "shows": "Chaplin carefully looks after a small boy at home",
-  "topics": "family protection, parents and children, care for loved ones, daily habits"
+  "topics": "family protection, parents and children, care for loved ones, daily habits",
+  "star": "Chaplin"
  },
  {
   "id": "family_meal",
   "film": "The Kid",
   "year": 1921,
-  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "credit": "Kadr: «The Kid», 1921",
   "shows": "Chaplin and the boy eat a simple meal and share the food equally",
-  "topics": "family budget, saving, prices, sharing costs, income"
+  "topics": "family budget, saving, prices, sharing costs, income",
+  "star": "Chaplin"
  },
  {
   "id": "street_fight",
   "film": "The Kid",
   "year": 1921,
-  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "credit": "Kadr: «The Kid», 1921",
   "shows": "A strong man and Chaplin clash in the street while people watch",
-  "topics": "conflict, dispute, competition, injury, risk"
+  "topics": "conflict, dispute, competition, injury, risk",
+  "star": "Chaplin"
  },
  {
   "id": "sick_child",
   "film": "The Kid",
   "year": 1921,
-  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "credit": "Kadr: «The Kid», 1921",
   "shows": "A doctor examines a sick boy with a thermometer while Chaplin watches anxiously",
-  "topics": "health insurance, doctors, medicine, illness, medical costs"
+  "topics": "health insurance, doctors, medicine, illness, medical costs",
+  "star": "Chaplin"
  },
  {
   "id": "roof_walk",
   "film": "The Kid",
   "year": 1921,
-  "credit": "Kadr: \u00abThe Kid\u00bb, 1921",
+  "credit": "Kadr: «The Kid», 1921",
   "shows": "One man runs over a steep roof and a policeman climbs after him",
-  "topics": "danger, accidents, risk at height, taking risks without protection, home roof"
+  "topics": "danger, accidents, risk at height, taking risks without protection, home roof",
+  "star": "Chaplin"
+ },
+ {
+  "id": "listening_woman",
+  "film": "Charade",
+  "year": 1963,
+  "credit": "Kadr: «Charade», 1963",
+  "star": "Audrey Hepburn",
+  "shows": "Colour. An elegant woman stands and listens with a worried, surprised look while a man reads out a document",
+  "topics": "surprising news, fine print, refused claims, conditions of a contract, price changes"
+ },
+ {
+  "id": "reading_papers",
+  "film": "Charade",
+  "year": 1963,
+  "credit": "Kadr: «Charade», 1963",
+  "star": "Audrey Hepburn",
+  "shows": "Colour. A woman sits at a desk and studies papers closely",
+  "topics": "reading a contract, documents, statistics, checking a policy, new rules"
+ },
+ {
+  "id": "car_wreck",
+  "film": "Big Business",
+  "year": 1929,
+  "credit": "Kadr: «Big Business», 1929",
+  "star": "Laurel and Hardy",
+  "shows": "Laurel and Hardy stand by a damaged old car, arguing calmly in front of a crowd",
+  "topics": "car damage, OSAGO and KASKO, road disputes, who pays for repairs"
+ },
+ {
+  "id": "house_damage",
+  "film": "Big Business",
+  "year": 1929,
+  "credit": "Kadr: «Big Business», 1929",
+  "star": "Laurel and Hardy",
+  "shows": "Laurel and Hardy break things off a house front while its owner watches helplessly",
+  "topics": "home damage, neighbours, home insurance, liability to others"
  }
 ]
