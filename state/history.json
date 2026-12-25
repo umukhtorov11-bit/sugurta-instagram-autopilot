@@ -5329,5 +5329,114 @@
     "published_at": "2026-12-25T16:38:24+00:00",
     "youtube_id": "Bvyl1Ay4jlA",
     "telegram_id": 172
+  },
+  {
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "approved": true,
+    "issues": [],
+    "slot": "2026-12-26T17:00",
+    "topic": "Soyabon yomg‘irdan oldin kerak, sug‘urta ham",
+    "post": {
+      "category": "literacy",
+      "topic": "Soyabon yomg‘irdan oldin kerak, sug‘urta ham",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "umbrella rain",
+          "footage_alt": "",
+          "film": "umbrella_rain",
+          "figure": "",
+          "text": "Soyabon yomg‘irdan *oldin* kerak. *Sug‘urta ham*",
+          "seconds": 10
+        }
+      ],
+      "caption": "Soyabonni yomg‘ir boshlanganda emas, oldinroq tayyorlab qo‘yamiz ☔️\n\nSug‘urta ham shunday. U hali yuz bermagan, lekin yuz berishi mumkin bo‘lgan voqeadan himoya qiladi. Zarar yetib bo‘lgach olingan polis o‘sha zararni qoplamaydi.\n\nPolis olishdan oldin 3 narsani tekshiring:\n✅ himoya qaysi kundan boshlanadi\n✅ qaysi holatlar qoplanadi, qaysilari yo‘q\n✅ sug‘urta summasi qancha\n\nSizning «soyaboningiz» bormi? Izohda yozing 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#himoya",
+        "#polis",
+        "#страхование"
+      ],
+      "sources": [
+        "https://lex.uz/uz/acts/-5739117"
+      ]
+    }
+  },
+  {
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "approved": true,
+    "issues": [],
+    "slot": "2026-12-27T17:00",
+    "topic": "Safar oldidan sug‘urta polisida nimani tekshirish kerak",
+    "post": {
+      "category": "literacy",
+      "topic": "Safar oldidan sug‘urta polisida nimani tekshirish kerak",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "travel road",
+          "footage_alt": "",
+          "film": "waving_goodbye",
+          "figure": "",
+          "text": "Safarga chiqyapsizmi? *Polisni tekshirdingizmi?*",
+          "seconds": 8
+        }
+      ],
+      "caption": "Safarga chiqyapsizmi? Chamadon bilan birga polisni ham tekshiring 🧳\n\nXorijga safar sug‘urtasida 4 narsaga qarang:\n✅ boradigan davlatingiz polisda ko‘rsatilganmi\n✅ safarning barcha kunlari, qaytish kuni ham kiritilganmi\n✅ tibbiy xarajatlar uchun summa qancha\n✅ nimalar qoplanmaydi (masalan, rejali davolanish)\n\nPolisdagi yordam xizmati raqamini telefoningizga saqlab qo‘ying. Shifokor kerak bo‘lsa, imkon bo‘lishi bilan o‘sha raqamga xabar bering va cheklarni saqlang.\n\nBu postni safar oldidan ko‘rish uchun saqlab qo‘ying 📌",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#safar",
+        "#sayohat",
+        "#sayohatsugurtasi",
+        "#туризм"
+      ],
+      "sources": [
+        "https://www.aviasales.uz/yolovchi/uz/article/sayohatni-xavfsiz-boshlash"
+      ]
+    }
+  },
+  {
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "approved": true,
+    "issues": [],
+    "slot": "2026-12-28T17:00",
+    "topic": "Sug‘urta polisingiz qayerda? Uni saqlashning 3 usuli",
+    "post": {
+      "category": "literacy",
+      "topic": "Sug‘urta polisingiz qayerda? Uni saqlashning 3 usuli",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "searching documents",
+          "footage_alt": "",
+          "film": "boat_search",
+          "figure": "",
+          "text": "Polisingiz qayerda? *Hozir topa olasizmi?*",
+          "seconds": 7
+        }
+      ],
+      "caption": "Sug‘urta polisingiz qayerda? Hozir bir daqiqada topa olasizmi? 🔎\n\nPolis eng kerakli paytda topilmay qolmasligi uchun:\n✅ faylini yoki suratini telefoningizga saqlang\n✅ nusxasini yaqin insoningizga yuboring\n✅ polis raqami, tugash sanasi va kompaniya telefonini yozib qo‘ying\n\nPolis topilmasa, sug‘urta kompaniyangizga murojaat qiling va uni qanday tiklashni so‘rang.\n\nPolisingizni qayerda saqlaysiz: telefondami yoki qog‘ozda? Izohda yozing 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#polis",
+        "#hujjatlar",
+        "#foydalimaslahat",
+        "#страховка"
+      ],
+      "sources": []
+    }
   }
 ]

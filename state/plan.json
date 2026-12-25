@@ -610,5 +610,42 @@
     ],
     "trend": true,
     "brief": "Hand-made Reel; publish the approved preview as is."
+  },
+  {
+    "date": "2026-12-26",
+    "time": "17:00",
+    "category": "literacy",
+    "topic": "Soyabon yomg‘irdan oldin kerak, sug‘urta ham",
+    "angle": "Famous film scene, hand-made Reel",
+    "format": "reel",
+    "source_urls": [
+      "https://lex.uz/uz/acts/-5739117"
+    ],
+    "trend": true,
+    "brief": "Hand-made Reel; publish the approved preview as is."
+  },
+  {
+    "date": "2026-12-27",
+    "time": "17:00",
+    "category": "literacy",
+    "topic": "Safar oldidan sug‘urta polisida nimani tekshirish kerak",
+    "angle": "Famous film scene, hand-made Reel",
+    "format": "reel",
+    "source_urls": [
+      "https://www.aviasales.uz/yolovchi/uz/article/sayohatni-xavfsiz-boshlash"
+    ],
+    "trend": true,
+    "brief": "Hand-made Reel; publish the approved preview as is."
+  },
+  {
+    "date": "2026-12-28",
+    "time": "17:00",
+    "category": "literacy",
+    "topic": "Sug‘urta polisingiz qayerda? Uni saqlashning 3 usuli",
+    "angle": "Famous film scene, hand-made Reel",
+    "format": "reel",
+    "source_urls": [],
+    "trend": true,
+    "brief": "Hand-made Reel; publish the approved preview as is."
   }
 ]
