@@ -5803,5 +5803,163 @@
     "preview": true,
     "approved": true,
     "issues": []
+  },
+  {
+    "slot": "2026-12-26T09:00",
+    "live": false,
+    "preview": true,
+    "category": "regulation",
+    "format": "video_carousel",
+    "topic": "Tibbiyot xodimlari uchun majburiy sug‘urta 2027-yil sentyabrdan",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "regulation",
+      "topic": "Tibbiyot xodimlari uchun majburiy sug‘urta 2027-yil sentyabrdan",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "stethoscope",
+          "title": "Nima o‘zgaradi?",
+          "body": "Tibbiyot xodimlarini sug‘urtalash 2027-yil sentyabrdan majburiy bo‘lishi rejalashtirilgan. Bu shifokor va hamshiralar uchun sug‘urta himoyasi ixtiyoriy emas, majburiy bo‘ladi degani.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "briefcase",
+          "title": "Sug‘urtani kim to‘laydi?",
+          "body": "Rejaga ko‘ra, sug‘urta uchun xodimning o‘zi emas, ish beruvchi to‘lashi ko‘zda tutilgan.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "coins",
+          "title": "277 mlrd so‘mlik qo‘llab-quvvatlash",
+          "body": "Xabar sarlavhasida tibbiyot xodimlarini qo‘llab-quvvatlash uchun 277 mlrd so‘m tilga olingan. Aniq shartlar rasmiy hujjat e’lon qilinganda ma’lum bo‘ladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "Manba va eslatma",
+          "body": "Manba: Kursiv (uz.kursiv.media), 10-dekabr 2026. Hozircha bu reja: yakuniy tartib rasmiy hujjat bilan belgilanadi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "hospital corridor",
+          "footage_alt": "hospital",
+          "film": "",
+          "figure": "",
+          "text": "Tibbiyot xodimlari uchun *majburiy sug‘urta* rejalashtirilmoqda",
+          "seconds": 6
+        }
+      ],
+      "caption": "Shifokor va hamshiralar uchun sug‘urta majburiy bo‘lishi rejalashtirilmoqda 🩺\n\nKursiv xabariga ko‘ra, tibbiyot xodimlarini sug‘urtalash 2027-yil sentyabrdan majburiy bo‘lishi rejalashtirilgan.\n\nAsosiy jihat: sug‘urta uchun xodim emas, ish beruvchi to‘lashi ko‘zda tutilgan.\n\nXabar sarlavhasida tibbiyot xodimlarini qo‘llab-quvvatlash uchun 277 mlrd so‘m ham tilga olingan.\n\nEslatma: bu hozircha reja. Aniq shartlar, qamrov va tartib rasmiy hujjat e’lon qilinganda ma’lum bo‘ladi. Biz kuzatib boramiz.\n\nTanishingiz tibbiyotda ishlaydimi? Ushbu postni unga yuboring va saqlab qo‘ying 📌",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#tibbiyot",
+        "#shifokor",
+        "#majburiysugurta",
+        "#ozbekiston",
+        "#страхование",
+        "#медики",
+        "#обязательноестрахование"
+      ],
+      "sources": [
+        "https://uz.kursiv.media/2026-12-10/strahovanie-medikov/"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-26T09:00",
+    "live": true,
+    "preview": false,
+    "category": "regulation",
+    "format": "video_carousel",
+    "topic": "Tibbiyot xodimlari uchun majburiy sug‘urta 2027-yil sentyabrdan",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "regulation",
+      "topic": "Tibbiyot xodimlari uchun majburiy sug‘urta 2027-yil sentyabrdan",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "stethoscope",
+          "title": "Nima o‘zgaradi?",
+          "body": "Tibbiyot xodimlarini sug‘urtalash 2027-yil sentyabrdan majburiy bo‘lishi rejalashtirilgan. Bu shifokor va hamshiralar uchun sug‘urta himoyasi ixtiyoriy emas, majburiy bo‘ladi degani.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "briefcase",
+          "title": "Sug‘urtani kim to‘laydi?",
+          "body": "Rejaga ko‘ra, sug‘urta uchun xodimning o‘zi emas, ish beruvchi to‘lashi ko‘zda tutilgan.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "coins",
+          "title": "277 mlrd so‘mlik qo‘llab-quvvatlash",
+          "body": "Xabar sarlavhasida tibbiyot xodimlarini qo‘llab-quvvatlash uchun 277 mlrd so‘m tilga olingan. Aniq shartlar rasmiy hujjat e’lon qilinganda ma’lum bo‘ladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "Manba va eslatma",
+          "body": "Manba: Kursiv (uz.kursiv.media), 10-dekabr 2026. Hozircha bu reja: yakuniy tartib rasmiy hujjat bilan belgilanadi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "hospital corridor",
+          "footage_alt": "hospital",
+          "film": "",
+          "figure": "",
+          "text": "Tibbiyot xodimlari uchun *majburiy sug‘urta* rejalashtirilmoqda",
+          "seconds": 6
+        }
+      ],
+      "caption": "Shifokor va hamshiralar uchun sug‘urta majburiy bo‘lishi rejalashtirilmoqda 🩺\n\nKursiv xabariga ko‘ra, tibbiyot xodimlarini sug‘urtalash 2027-yil sentyabrdan majburiy bo‘lishi rejalashtirilgan.\n\nAsosiy jihat: sug‘urta uchun xodim emas, ish beruvchi to‘lashi ko‘zda tutilgan.\n\nXabar sarlavhasida tibbiyot xodimlarini qo‘llab-quvvatlash uchun 277 mlrd so‘m ham tilga olingan.\n\nEslatma: bu hozircha reja. Aniq shartlar, qamrov va tartib rasmiy hujjat e’lon qilinganda ma’lum bo‘ladi. Biz kuzatib boramiz.\n\nTanishingiz tibbiyotda ishlaydimi? Ushbu postni unga yuboring va saqlab qo‘ying 📌",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#tibbiyot",
+        "#shifokor",
+        "#majburiysugurta",
+        "#ozbekiston",
+        "#страхование",
+        "#медики",
+        "#обязательноестрахование"
+      ],
+      "sources": [
+        "https://uz.kursiv.media/2026-12-10/strahovanie-medikov/"
+      ]
+    },
+    "media_id": "18476509918141878",
+    "done": true,
+    "published_at": "2026-12-26T04:02:40+00:00",
+    "telegram_id": 177
   }
 ]
