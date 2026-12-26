@@ -6318,5 +6318,83 @@
     "done": true,
     "published_at": "2026-12-26T14:00:25+00:00",
     "telegram_id": 189
+  },
+  {
+    "slot": "2026-12-26T21:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Biggest supermoon since 2018: a year-end check of policy expiry dates",
+    "post": {
+      "category": "literacy",
+      "topic": "Biggest supermoon since 2018: a year-end check of policy expiry dates",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "full moon night sky",
+          "footage_alt": "moon",
+          "film": "",
+          "figure": "",
+          "text": "Oy 2018-yildan beri eng yirik. *Polisingiz muddati*-chi?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "supermoon rising clouds",
+          "footage_alt": "full moon",
+          "film": "",
+          "figure": "357 000 km",
+          "text": "2018-yildan beri eng yirik *superoy*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "desk calendar december",
+          "footage_alt": "calendar",
+          "film": "",
+          "figure": "",
+          "text": "Oy yaqinlashdi, *2027-yil* ham yaqinlashdi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "phone calendar reminder",
+          "footage_alt": "smartphone calendar",
+          "film": "",
+          "figure": "",
+          "text": "Polis qachon tugaydi? *2 hafta oldin* eslatma qo‘ying",
+          "seconds": 5
+        },
+        {
+          "footage_query": "insurance document desk",
+          "footage_alt": "document signing",
+          "film": "",
+          "figure": "",
+          "text": "Muddati o‘tgan polis = *polis yo‘q*",
+          "seconds": 4
+        }
+      ],
+      "caption": "Oy 2018-yildan beri eng yirik ko‘rindi. Polisingiz muddati-chi?\n\n24-dekabr kuni yilning so‘nggi va eng yirik superoyi kuzatildi. Oy Yerdan taxminan 357 000 km masofada bo‘ldi. Buyuk Britaniya Met Office xizmati ma’lumotiga ko‘ra, bu 2018-yildan beri eng yirik superoy. To‘lin oy Toshkent vaqti bilan soat 06:28 da yuz berdi.\n\nOy yaqinlashdi, 2027-yil ham yaqinlashdi. Yil yakuni – polislaringizni tekshirish uchun qulay payt.\n\nNimalarni tekshirish kerak:\n– avtomobil sug‘urtasi polisi qachon tugaydi;\n– uy-joy sug‘urtasi muddati;\n– sog‘liq va sayohat sug‘urtasi muddati.\n\nHar bir polis tugash sanasini telefoningizga yozib qo‘ying va 2 hafta oldin eslatma o‘rnating. Shunda yangilashga ulgurasiz.\n\nEsda tuting: muddati o‘tgan polis bo‘yicha himoya yo‘q. Shartnoma tugagach yuz bergan hodisa odatda qoplanmaydi.\n\nPostni saqlab qo‘ying va yaqinlaringizga ham yuboring. Sizning qaysi polisingiz birinchi bo‘lib tugaydi?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#superoy",
+        "#moliyaviysavodxonlik",
+        "#polis",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#суперлуние",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://daryo.uz/2026/12/24/2026-yilning-songgi-va-eng-yirik-superoyi-kuzatildi-foto/",
+        "https://aniq.uz/uz/yangiliklar/2026-yilning-eng-katta-superoyi-butun-uzbekiston-buylab-kuzatiladi"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18143040991648163",
+    "done": true,
+    "published_at": "2026-12-26T16:10:27+00:00",
+    "youtube_id": "M2XNypvcpi8",
+    "telegram_id": 191
   }
 ]
