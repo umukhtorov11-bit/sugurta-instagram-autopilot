@@ -6230,5 +6230,93 @@
     "published_at": "2026-12-26T12:09:26+00:00",
     "youtube_id": "1aj6yE2Whnw",
     "telegram_id": 188
+  },
+  {
+    "slot": "2026-12-26T19:00",
+    "live": false,
+    "preview": true,
+    "category": "stats",
+    "format": "single",
+    "topic": "9 oyda sug‘urta mukofotlari 12,5 trln so‘mga yetdi",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "stats",
+      "topic": "9 oyda sug‘urta mukofotlari 12,5 trln so‘mga yetdi",
+      "slides": [
+        {
+          "kind": "stat",
+          "icon": "trending-up",
+          "title": "9 oyda sug‘urta mukofotlari 12,5 trln so‘mga yetdi",
+          "body": "Bir yil oldin xuddi shu davrda 9,8 trln so‘m edi. To‘lovlar 68,3% o‘sib, 3,2 trln so‘mga yetdi. Manba: NAPP ma’lumotlari, UzDaily.",
+          "stat_value": "+27,3%",
+          "stat_label": "yillik o‘sish",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Sug‘urta bozori bir yilda 27,3% o‘sdi 📈\n\n2026-yilning 9 oyida O‘zbekistonda sug‘urta mukofotlari 12,5 trln so‘mga yetdi. Bir yil oldin bu ko‘rsatkich 9,8 trln so‘m edi.\n\nTo‘lovlar yanada tez o‘sdi: 1 912,3 mlrd so‘mdan 3 219,6 mlrd so‘mga, ya’ni +68,3%. To‘lovlar mukofotlarning 25,8 foizini tashkil etdi.\n\nTuzilgan shartnomalar soni 9,0 mln dan 9,6 mln ga yetdi (+6,7%). Aholi jon boshiga sug‘urta mukofoti 315 300 so‘mni tashkil qildi.\n\nManba: NAPP ma’lumotlari asosida UzDaily.\n\nSizningcha, bozor nima hisobiga bunchalik tez o‘smoqda? Fikringizni izohda yozing va postni saqlab qo‘ying.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#sugurtabozori",
+        "#statistika",
+        "#moliya",
+        "#ozbekiston",
+        "#страхование",
+        "#страховойрынок",
+        "#финансы",
+        "#узбекистан"
+      ],
+      "sources": [
+        "https://www.uzdaily.uz/ru/strakhovye-premii-v-uzbekistane-vyrosli-na-273-za-9-mesiatsev/"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-26T19:00",
+    "live": true,
+    "preview": false,
+    "category": "stats",
+    "format": "single",
+    "topic": "9 oyda sug‘urta mukofotlari 12,5 trln so‘mga yetdi",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "stats",
+      "topic": "9 oyda sug‘urta mukofotlari 12,5 trln so‘mga yetdi",
+      "slides": [
+        {
+          "kind": "stat",
+          "icon": "trending-up",
+          "title": "9 oyda sug‘urta mukofotlari 12,5 trln so‘mga yetdi",
+          "body": "Bir yil oldin xuddi shu davrda 9,8 trln so‘m edi. To‘lovlar 68,3% o‘sib, 3,2 trln so‘mga yetdi. Manba: NAPP ma’lumotlari, UzDaily.",
+          "stat_value": "+27,3%",
+          "stat_label": "yillik o‘sish",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Sug‘urta bozori bir yilda 27,3% o‘sdi 📈\n\n2026-yilning 9 oyida O‘zbekistonda sug‘urta mukofotlari 12,5 trln so‘mga yetdi. Bir yil oldin bu ko‘rsatkich 9,8 trln so‘m edi.\n\nTo‘lovlar yanada tez o‘sdi: 1 912,3 mlrd so‘mdan 3 219,6 mlrd so‘mga, ya’ni +68,3%. To‘lovlar mukofotlarning 25,8 foizini tashkil etdi.\n\nTuzilgan shartnomalar soni 9,0 mln dan 9,6 mln ga yetdi (+6,7%). Aholi jon boshiga sug‘urta mukofoti 315 300 so‘mni tashkil qildi.\n\nManba: NAPP ma’lumotlari asosida UzDaily.\n\nSizningcha, bozor nima hisobiga bunchalik tez o‘smoqda? Fikringizni izohda yozing va postni saqlab qo‘ying.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#sugurtabozori",
+        "#statistika",
+        "#moliya",
+        "#ozbekiston",
+        "#страхование",
+        "#страховойрынок",
+        "#финансы",
+        "#узбекистан"
+      ],
+      "sources": [
+        "https://www.uzdaily.uz/ru/strakhovye-premii-v-uzbekistane-vyrosli-na-273-za-9-mesiatsev/"
+      ]
+    },
+    "media_id": "17919577260283497",
+    "done": true,
+    "published_at": "2026-12-26T14:00:25+00:00",
+    "telegram_id": 189
   }
 ]
