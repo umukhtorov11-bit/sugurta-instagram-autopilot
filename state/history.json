@@ -6396,5 +6396,226 @@
     "published_at": "2026-12-26T16:10:27+00:00",
     "youtube_id": "M2XNypvcpi8",
     "telegram_id": 191
+  },
+  {
+    "slot": "2026-12-27T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "World Rapid Chess Championship in Istanbul: 12 Uzbek players",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Istanbulda rapid bo'yicha jahon chempionati: 12 nafar o'zbek shaxmatchi va polis imzolashdan oldingi 3 yurish",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "chess board pieces",
+          "footage_alt": "chessboard",
+          "film": "",
+          "figure": "",
+          "text": "Tezkor shaxmat — ha. *Tezkor imzo* — yo'q.",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chess pieces closeup",
+          "footage_alt": "chess",
+          "film": "",
+          "figure": "12 shaxmatchi",
+          "text": "O'zbekiston Istanbulda *jahon chempionati*da",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chess move hand",
+          "footage_alt": "chess game",
+          "film": "",
+          "figure": "",
+          "text": "Rapidda ham shaxmatchi *bir necha yurish* oldinni o'ylaydi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "reading contract document",
+          "footage_alt": "contract",
+          "film": "",
+          "figure": "",
+          "text": "Polisdan oldin 3 yurish: *istisnolar*, *franshiza*, *limit*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "chess king piece",
+          "footage_alt": "chess king",
+          "film": "",
+          "figure": "",
+          "text": "Omad, *O'zbekiston*",
+          "seconds": 3
+        }
+      ],
+      "caption": "Tezkor shaxmat — ha. Tezkor imzo — yo'q.\n\nIstanbulda 26-dekabr kuni rapid bo'yicha jahon chempionati boshlandi. Rapid o'yinlari 26–28-dekabr kunlari o'tadi, 29-dekabrdan esa blits bo'yicha jahon chempionati start oladi.\n\nO'zbekistondan 12 nafar shaxmatchi ishtirok etmoqda: 7 nafari ochiq turnirda, 5 nafari ayollar o'rtasida. Abdusattorov navbatdagi unvon uchun kurashmoqda, Sindarov esa bu safar o'ynamayapti. 60 dan ortiq davlat vakillari to'rtta jahon unvoni va 1,05 mln yevro sovrin jamg'armasi uchun bellashmoqda.\n\nRapidda qaror tez qabul qilinadi, lekin kuchli shaxmatchi baribir bir necha yurish oldinni o'ylaydi. Sug'urta polisi ham shunday.\n\nImzolashdan oldin 3 ta yurish:\n1) Nimalar qoplanmaydi? Istisnolar ro'yxatini o'qing.\n2) Franshiza qancha? Zararning qaysi qismini o'zingiz to'laysiz.\n3) Qoplash limiti qancha? Eng ko'p qancha to'lanadi.\n\nBu uch savolga javobni shartnomaning o'zidan toping va tushunmagan joyingizni imzodan oldin so'rang.\n\nOmad, O'zbekiston.\n\nSiz polisni imzolashdan oldin shartlarini o'qiysizmi? Postni saqlab qo'ying va do'stlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#shaxmat",
+        "#moliyaviysavodxonlik",
+        "#polis",
+        "#franshiza",
+        "#ozbekiston",
+        "#страхование",
+        "#шахматы",
+        "#финансоваяграмотность"
+      ],
+      "sources": [
+        "https://tribuna.uz/news/shaxmat-bugun-istanbulda-rapid-boyicha-jahon-chempionati-start-oladi-1459769/",
+        "https://daryo.uz/2026/12/26/istanbulda-rapid-boyicha-jahon-chempionati-26-dekabr-kuni-boshlanadi/"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-27T15:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "105 heating emergency crews on duty over New Year: home and neighbour liability",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Yangi yil bayramida 105 ta issiqlik brigadasi navbatchilikda: uy va qo'shnilar oldidagi javobgarlik",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "leaking radiator pipe",
+          "footage_alt": "radiator",
+          "film": "",
+          "figure": "",
+          "text": "Bayram kechasi *batareya oqib ketsa*, nima qilish kerak?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "repair truck night",
+          "footage_alt": "service truck",
+          "film": "",
+          "figure": "105 brigada",
+          "text": "Yangi yil bayramida *navbatchilikda*: 429 xodim, 116 texnika",
+          "seconds": 5
+        },
+        {
+          "footage_query": "heating pipes repair",
+          "footage_alt": "heating pipes",
+          "film": "",
+          "figure": "703 uzilish",
+          "text": "Isitish mavsumi boshidan *25-dekabrgacha* qayd etilgan",
+          "seconds": 4
+        },
+        {
+          "footage_query": "hand closing valve",
+          "footage_alt": "water valve",
+          "film": "",
+          "figure": "",
+          "text": "Kranni yoping va *55 516-10-04* raqamiga qo'ng'iroq qiling",
+          "seconds": 5
+        },
+        {
+          "footage_query": "water damaged ceiling",
+          "footage_alt": "house damage",
+          "film": "house_damage",
+          "figure": "",
+          "text": "Zarar qo'shniga yetsa, polisda *javobgarlik* bormi?",
+          "seconds": 5
+        }
+      ],
+      "caption": "Bayram kechasi batareya oqib ketsa, kimga qo'ng'iroq qilasiz?\n\nYangi yil bayrami kunlarida hududiy issiqlik ta'minoti korxonalarining 105 ta avariya-tiklash brigadasi (429 xodim), 116 ta maxsus texnika va 105 ta jihozlar to'plami to'liq shay holatda navbatchilik qiladi.\n\nIsitish mavsumi boshidan 25-dekabrgacha issiqlik ta'minoti obyektlarida 703 ta uzilish qayd etilgan.\n\nSiz bayram dasturxonini tayyorlayotganingizda batareya pastki qo'shningizga \"suv sovg'a qilishi\" ham mumkin. Shunday holatda:\n\n1) Kranni yoping, suv oqimini to'xtating.\n2) Nosozlik haqida xabar bering: 55 516-10-04, 71 207-02-54 (qo'shimcha 1409) yoki Telegram: @issiqlikaj_bot\n3) Zararni foto va videoga oling: o'z uyingizdagi va qo'shnidagi holatni ham.\n\nBayramdan oldin uy polisingizni tekshiring: unda suv bosish xavfi va qo'shnilar oldidagi fuqarolik javobgarligi qoplanadimi? Shartlar, limit va istisnolarni oldindan bilish keyingi tortishuvlardan saqlaydi.\n\nRaqamlarni saqlab qo'ying va qo'shnilaringizga ham yuboring.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#uysugurtasi",
+        "#issiqlik",
+        "#yangiyil",
+        "#moliyaviysavodxonlik",
+        "#страхование",
+        "#страхованиеквартиры",
+        "#отопление",
+        "#узбекистан"
+      ],
+      "sources": [
+        "https://daryo.uz/2026/12/26/ozbekistonda-yangi-yil-bayrami-kunlari-issiqlik-taminotidagi-uzilishlarni-bartaraf-etish-uchun-105-ta-brigada-navbatchilik-qiladi/",
+        "https://anhor.uz/uzl/news/bayram-isitish-nosozlik-brigada"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-27T21:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Bank app outage after cyberattack in a neighbouring country: have a backup plan",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Bank ilovasi kiberhujum sababli to'xtasa: zaxira reja tuzing",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "smartphone app error",
+          "footage_alt": "phone screen",
+          "film": "",
+          "figure": "",
+          "text": "Ilova ishlamay qoldi. *Endi nima?*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "server room lights",
+          "footage_alt": "server",
+          "film": "",
+          "figure": "",
+          "text": "Qo'shni davlatda bank ilovasi *kiberhujum* sababli to'xtadi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "smartphone notification hand",
+          "footage_alt": "phone message",
+          "film": "",
+          "figure": "",
+          "text": "SMS kelmadi, lekin to'lov *bo'lgan bo'lishi* mumkin",
+          "seconds": 5
+        },
+        {
+          "footage_query": "payment terminal card",
+          "footage_alt": "bank card",
+          "film": "",
+          "figure": "3 qadam",
+          "text": "Ikkinchi to'lov usuli, ozgina naqd, *karta tarixi*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "phone call hand",
+          "footage_alt": "phone call",
+          "film": "",
+          "figure": "",
+          "text": "Uzilishda \"bank xodimi\" kod so'rasa, bu *firibgarlik*",
+          "seconds": 5
+        }
+      ],
+      "caption": "Ilova ishlamay qoldi. Endi nima?\n\n26-dekabr kuni ertalab Tojikistondagi bir bank kiberhujumlarga uchradi. Kun.uz xabariga ko'ra, mamlakatdan tashqarida bankning mobil ilovasi, pul o'tkazmalari, SMS-xabarnomalar, kartadan onlayn to'lovlar, sayt va qo'llab-quvvatlash chati qisman ishlamay qoldi.\n\nBank mijozlarning puli va shaxsiy ma'lumotlari xavfsiz ekanini ma'lum qildi. Shu bilan birga, mijozlardan karta operatsiyalarini tekshirib chiqishni so'radi: uzilish paytida to'lov haqidagi SMS kelmagan bo'lishi mumkin.\n\nDemak, SMS kelmagani to'lov bo'lmaganini bildirmaydi.\n\nBayram oldidan 3 oddiy qadam:\n1. Ikkinchi to'lov usulini tayyorlab qo'ying: boshqa bank kartasi yoki boshqa ilova.\n2. Ozgina naqd pul saqlang: kunlik zarur xarajatlar uchun.\n3. Karta tarixini har kuni o'zingiz tekshiring: SMSga emas, ko'chirmaga qarang.\n\nEng muhimi: uzilish paytida firibgarlar faollashadi. \"Bank xodimi\" qo'ng'iroq qilib SMS kod, karta ma'lumoti yoki parol so'rasa, bu firibgarlik. Telefonni qo'ying va bankning rasmiy raqamiga o'zingiz qo'ng'iroq qiling.\n\nNoyabrdagi karta firibgarligi haqidagi postimiz bilan birga o'qing.\n\nSizda zaxira to'lov usuli bormi? Postni saqlab qo'ying va yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#kiberxavfsizlik",
+        "#firibgarlik",
+        "#bankkarta",
+        "#финансоваяграмотность",
+        "#кибербезопасность",
+        "#мошенничество",
+        "#банк"
+      ],
+      "sources": [
+        "https://kun.uz/news/2026/12/26/tojikiston-banki-kiberhujumlarga-uchradi-66668"
+      ]
+    }
   }
 ]
