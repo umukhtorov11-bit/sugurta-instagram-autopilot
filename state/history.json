@@ -6110,5 +6110,83 @@
     "published_at": "2026-12-26T07:38:31+00:00",
     "youtube_id": "lU3Dzex3Ti4",
     "telegram_id": 183
+  },
+  {
+    "slot": "2026-12-26T15:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "New Year table budget and a January emergency fund",
+    "post": {
+      "category": "literacy",
+      "topic": "Yangi yil dasturxoni byudjeti va yanvar uchun zaxira",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "january calendar page",
+          "footage_alt": "calendar",
+          "film": "",
+          "figure": "",
+          "text": "Dasturxon 31-dekabrda tugaydi, *yanvar esa 31 kun*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "grocery shopping list",
+          "footage_alt": "shopping list",
+          "film": "",
+          "figure": "1–3 mln so‘m",
+          "text": "Yangi yil xaridlariga *o‘rtacha* sarf: Spot so‘rovi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "onions market stall",
+          "footage_alt": "onions",
+          "film": "",
+          "figure": "5 ming so‘m",
+          "text": "Piyoz yarmarkada, bozor ichida *7–8 ming*. Taqqoslagan yutadi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "envelope on kitchen table",
+          "footage_alt": "envelope",
+          "film": "hidden_danger",
+          "figure": "",
+          "text": "Bayramdan oldin *yanvar uchun zaxira* ajrating",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator notebook desk",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "",
+          "text": "Bayram bir kecha, *xotirjamlik* butun yil",
+          "seconds": 4
+        }
+      ],
+      "caption": "Dasturxon 31-dekabrda tugaydi, yanvar esa 31 kun.\n\nSpot.uz 25-dekabrda e'lon qilgan so‘rovda ko‘pchilik Yangi yil xaridlariga o‘rtacha 1–3 mln so‘m sarflashini aytgan. Ayrimlar dasturxon kattaligi va narxlarga qarab bu summa 4 mln so‘mgacha yetishi mumkinligini qayd etgan.\n\nNarxlarni taqqoslash ham foyda beradi. Chegirmali yarmarkadagi xaridor aytishicha, piyoz bozor ichida 7–8 ming so‘m, yarmarkada esa 5 ming so‘m.\n\nBayramdan keyin esa kutilmagan xarajatlar chiqishi mumkin: uydagi biror narsani ta'mirlash yoki shifokor ko‘rigi. Shuning uchun xarid ro‘yxatini tuzayotganda yoniga kichik konvert qo‘ying: \"Yanvar uchun zaxira\".\n\nOddiy qadamlar:\n- bayram byudjetini oldindan belgilang;\n- narxlarni bir necha joyda solishtiring;\n- tejalgan pulning bir qismini zaxiraga o‘tkazing;\n- zaxirani faqat haqiqiy favqulodda holat uchun ishlating.\n\nBu umumiy maslahat, har bir oilaning imkoniyati turlicha. Kichik zaxira barcha muammolarni hal qilmaydi, lekin yanvarni xotirjamroq boshlashga yordam beradi.\n\nSiz Yangi yil dasturxoniga qancha ajratdingiz? Postni saqlab qo‘ying va oilangiz bilan ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#yangiyil",
+        "#oilabyudjeti",
+        "#zaxirafond",
+        "#финансоваяграмотность",
+        "#семейныйбюджет",
+        "#новыйгод",
+        "#страхование"
+      ],
+      "sources": [
+        "https://www.spot.uz/oz/2026/12/25/discount-markets"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18114843413330415",
+    "done": true,
+    "published_at": "2026-12-26T10:13:33+00:00",
+    "youtube_id": "MvoRZ3W7SHc",
+    "telegram_id": 186
   }
 ]
