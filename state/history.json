@@ -6188,5 +6188,47 @@
     "published_at": "2026-12-26T10:13:33+00:00",
     "youtube_id": "MvoRZ3W7SHc",
     "telegram_id": 186
+  },
+  {
+    "slot": "2026-12-26T17:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Soyabon yomg‘irdan oldin kerak, sug‘urta ham",
+    "post": {
+      "category": "literacy",
+      "topic": "Soyabon yomg‘irdan oldin kerak, sug‘urta ham",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "umbrella rain",
+          "footage_alt": "",
+          "film": "umbrella_rain",
+          "figure": "",
+          "text": "Soyabon yomg‘irdan *oldin* kerak. *Sug‘urta ham*",
+          "seconds": 10
+        }
+      ],
+      "caption": "Soyabonni yomg‘ir boshlanganda emas, oldinroq tayyorlab qo‘yamiz ☔️\n\nSug‘urta ham shunday. U hali yuz bermagan, lekin yuz berishi mumkin bo‘lgan voqeadan himoya qiladi. Zarar yetib bo‘lgach olingan polis o‘sha zararni qoplamaydi.\n\nPolis olishdan oldin 3 narsani tekshiring:\n✅ himoya qaysi kundan boshlanadi\n✅ qaysi holatlar qoplanadi, qaysilari yo‘q\n✅ sug‘urta summasi qancha\n\nSizning «soyaboningiz» bormi? Izohda yozing 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#himoya",
+        "#polis",
+        "#страхование"
+      ],
+      "sources": [
+        "https://lex.uz/uz/acts/-5739117"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18016982855990979",
+    "done": true,
+    "published_at": "2026-12-26T12:09:26+00:00",
+    "youtube_id": "1aj6yE2Whnw",
+    "telegram_id": 188
   }
 ]
