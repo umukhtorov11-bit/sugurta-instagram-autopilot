@@ -1,116 +1,135 @@
-I found only four confirmed insurance and finance items from the last 7 days (13–20 December). I also checked for new decrees on lex.uz, a regulator decision, 11-month market statistics and new products in that window and found nothing confirmed. My search tool also hit its limit before I could check the regulator's site (napp.uz) directly. To fill the gap, I've added a second section of recent stories (1–11 December) that you can still post about.
+I found **2 Uzbekistan items and 1 global item dated inside the 20–27 December window**. The rest of the list below is recent background (16 December and earlier). I ran out of searches before I could find January–November market statistics, and I didn't check the original texts on lex.uz. Before you publish item 1, confirm the resolution number on lex.uz.
 
-## A. Last 7 days (13–20 December 2026)
+---
 
-**1. Central Bank keeps the key rate at 14% (16 December)**
-- **Summary:** 
-The Central Bank board decided on 16 December to keep the key rate at 14% a year.
+## Briefing: Insurance news, 20–27 December 2026
 
-- **Key numbers:** 
-Annual inflation reached 7% in November because some regulated prices went up, while core inflation stayed at 5.6%.
- 
-The forecast for end-2026 inflation stays at about 7%.
+### Uzbekistan: inside the 7-day window
 
-- **Source:** https://www.gazeta.uz/oz/2026/12/16/stavka/
-- **Post idea:** "Asosiy stavka – 14%, inflyatsiya – 7%: jamg‘armangizga nima bo‘ladi?"
+**1. Medical and pharmacy workers' professional liability insurance becomes mandatory from 1 September 2027**
+- **Summary:** A presidential resolution signed 17 December makes professional liability insurance mandatory for medical and pharmaceutical workers. It covers staff of both public and private inpatient medical organisations, and employers pay the premiums.
+- **Key numbers:**
+  - Starts 1 September 2027.
+  - Premium rates will depend on the type of work and the level of professional risk.
+  - The Health Ministry and the National Agency of Perspective Projects (NAPP, the insurance regulator) must prepare the detailed rules (normative act) by July 2027.
+  - The same resolution has the Medical Development Fund pay 25% of the initial mortgage payment for some health workers, capped at 22 million so'm (50 base calculation units). That's 1,000 payments a year for public-hospital staff with at least 15 years' service, plus 500 for staff under 35 with at least 3 years' experience.
+- **Date:** signed 17 December, reported 22 December 2026
+- **Sources:**
+  - https://uza.uz/uz/posts/tibbiyot-va-farmacevtika-xodimlarining-kasbiy-zhavobgarligi-mazhburiy-sugurtalanadi_962606
+  - https://www.uzdaily.uz/en/uzbekistan-to-introduce-mandatory-medical-liability-insurance/
+  - https://www.spot.uz/ru/2026/12/22/doctors-insurance
+- **Possible headline:** *"Shifokorlar javobgarligi majburiy sug‘urtalanadi: 2027-yil 1-sentabrdan"*
 
-**2. Global natural-disaster insured losses fall below $100bn for the first time in 7 years (Swiss Re, ~16 December)**
-- **Key numbers:** 
-Swiss Re Institute expects about US$90 billion for the year.
- That is 
-down from US$112 billion in 2025.
- 
-Economic losses came to $210 billion, compared with just $90 billion insured.
+**2. Draft social protection strategy for 2027–2033 proposes unemployment insurance (public comments closed 25 December)**
+- **Summary:** Unemployment insurance would be tested in 3 regions in 2029 and launched nationwide in 2031. Payments would depend on a person's insurance record and previous salary.
+- **Key numbers:**
+  - State social insurance coverage would rise from 61% to 75% of the economically active population by 2033.
+  - The number of insured events would grow from 2 today (pregnancy/childbirth and temporary incapacity) to at least 5.
+- **Date:** published 11 December, comment deadline 25 December 2026
+- **Sources:**
+  - https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031
+  - https://www.spot.uz/ru/2026/12/11/unemployment-insurance
+- **Note:** This is still a **draft**. Label it "taklif" (proposal), not "qaror" (decision).
 
-- **Key angle:** 
-Swiss Re says insured disaster losses still grow 5–7% a year.
- More than half of the damage was uninsured, which is a strong "protection gap" topic.
-- **Source:** https://www.artemis.bm/news/insured-catastrophe-losses-set-to-fall-under-100bn-in-2026-first-time-in-seven-years-swiss-re/ (also insurancebusinessmag.com)
+### Uzbekistan: recent background (outside the 7 days)
 
-**3. EUROASIA Insurance: premiums up 46% in 9 months (UzDaily, ~15 December)**
-- **Key numbers:** 
-Premiums for the nine months were 335.5 billion so'm, up 46% from 230.2 billion a year earlier.
- The headline says the company ranks 5th in the regulator's reliability rating.
-- **Warning:** The article reads like a company press release. Use it only as market news, not as a recommendation.
-- **Source:** https://www.uzdaily.uz/ru/euroasia-insurance-5-e-mesto-v-reitinge-nadiozhnosti-napp-i-rost-premii-na-46-za-deviat-mesiatsev-2026-goda/
+**3. Central Bank kept its main rate at 14%**
+- **Key numbers:**
+  - The rate has been unchanged for about 21 months, since March 2025.
+  - The 2026 inflation forecast is about 7%; the target is 5% by the end of 2027.
+  - Expected 2026 economic growth is about 8%.
+  - The average UZONIA rate in November was 13.75%.
+- **Date:** 16 December 2026
+- **Source:** https://www.gazeta.uz/ru/2026/12/16/policy-rate-uzbekistan/
+- **Why it matters for insurance:** It affects insurers' investment income and the real return on savings and life insurance products.
 
-**4. Insurer ranking from an aggregator site (uzobmen.com, ~17 December)**
-- **Key numbers:** 
-Apex Insurance is 1st in general insurance with 1.52 trillion so'm in net premiums (+41.2%), a 25.6% market share and 927 billion so'm in payouts.
-
-- **Warning:** This is not an official source, and the reporting period isn't stated. Check the figures against the regulator's (NAPP) data before posting.
-- **Source:** https://uzobmen.com/insurance/rating/
-
-## B. Slightly older (1–11 December) but still worth posting
-
-**5. Proposed unemployment insurance (draft published 11 December)**
-- **Summary:** 
-The National Agency for Social Protection published a draft presidential decree on its 2027–2033 social protection strategy.
- 
-Unemployment payments would depend on a person's insurance record and previous salary.
-
-- **Key numbers:** 
-A pilot in 3 regions in 2029 and a nationwide launch in 2031.
- 
-Social insurance coverage would rise from 61% to 75% of the economically active population by 2033.
- 
-Public comments are open until 25 December.
-
-- **Note:** An ILO article 
-expects unemployment insurance in 2030
-. Use the dates from the draft and say it is still only a proposal.
-- **Source:** https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031
-
-**6. Mandatory insurance for medical workers from September 2027 (10 December)**
-- **Summary:** 
-Insurance for medical workers is planned to become mandatory from September 2027, paid for by employers.
- The headline also mentions 277 billion so'm to support them.
-- **Source:** https://uz.kursiv.media/2026-12-10/strahovanie-medikov/
-
-**7. S&P upgrades Apex Insurance to BB+ (7 December)**
-- **Summary:** 
-S&P Global Ratings raised the financial strength rating of Apex Insurance, Uzbekistan's largest insurer, from "BB" to "BB+"
-, with a stable outlook.
-- **Source:** https://www.interfax.ru/business/1133796
-
-**8. Uzbekistan and Jordan discuss export credit insurance (9 December)**
-- **Summary:** 
-The two countries discussed ways to support trade, including export credit insurance to cut risks for Uzbek exporters entering Jordan.
- This one is mainly for professionals.
-- **Source:** https://www.trend.az/casia/uzbekistan/4255454.html
-
-**9. Proposal to make social insurance mandatory for entrepreneurs and self-employed people (1 December)**
-- **Summary:** 
-The proposal covers self-employed people, individual entrepreneurs and foreigners working in Uzbekistan; for labour migrants it stays voluntary.
- This is a draft, not a law yet.
+**4. Draft law would extend mandatory social insurance to individual entrepreneurs, the self-employed and foreigners working in Uzbekistan**
+- **Key numbers:** For labour migrants, it would stay voluntary. The draft amends the law "On State Social Insurance" and the Labour Code.
+- **Date:** 1 December 2026 (draft)
 - **Source:** https://tafs.uz/en/2026/12/01/uzbekistan-proposes-extending-mandatory-social-insurance-to-individual-entrepreneurs-and-self-employed-persons
 
-**10. Consumer case: does compulsory car insurance cover damage from a loose wheel? (6 December)**
-- **Summary:** A wheel came off on the road and damaged a Nexia-2. The article explains whether compulsory third-party car insurance (OSAGO) covers it and what the driver should do. This is the kind of practical question people search for.
-- **Source:** https://zamin.uz/uz/jamiyat/229103-yol-ortasida-sayr-qilgan-gildirak-neksiya-ni-pachoq-qildi-sugurta-zararni-qoplaydimi.html
+**5. Latest official market statistics (January–September 2026, NAPP)**
+- **Key numbers:**
+  - Premiums: 12.5 trillion so'm, **up 27.3%** (from 9.8 trillion).
+  - Payouts: 3,219.6 billion so'm, **up 68.3%**. Of this, general insurance was 3,057.7 billion and life insurance 161.9 billion.
+  - Payouts equal 25.8% of premiums.
+  - Insurers' total authorised capital: 4.5 trillion so'm, up 23.1%.
+  - Contracts: 9.6 million, up 6.7%.
+  - Premiums per person: 315,300 so'm.
+- **Date:** 13 November 2026
+- **Source:** https://www.uzdaily.uz/en/uzbekistans-insurance-premiums-rise-273-in-nine-months/
+- **Note:** January–November figures may already be out on napp.uz. Check there; I couldn't confirm them.
 
-**Background statistics: 9 months of 2026 (NAPP via UzDaily, mid-November)**
-- 
-Premiums reached 12.5 trillion so'm, up 27.3% from 9.8 trillion a year earlier.
+**6. First-half 2026 detail: mandatory auto insurance (OSGO, also called OSAGO) premiums more than tripled**
+- **Key numbers:**
+  - First-half premiums: 8.02 trillion so'm, up 28.6%.
+  - OSGO: from 180.8 to 570.8 billion so'm.
+  - All mandatory insurance: from 415.7 to 875.7 billion so'm.
+  - Voluntary general insurance: 6.62 trillion so'm, up 21.8%.
+  - Payouts: 2.25 trillion so'm, up 80.9%.
+  - The top 5 companies hold about 62% of net premiums in general insurance; the top 10 hold about 80%.
+- **Date:** 12 November 2026 (opinion piece with data)
+- **Source:** https://kun.uz/news/2026/11/12/ozbekiston-sugurta-bozori-hajm-osishidan-sifat-jihatidan-rivojlanish-sari-60286
 
-- 
-Payouts grew 68.3%, from 1,912.3 billion to 3,219.6 billion so'm.
- 
-Payouts equalled 25.8% of premiums.
+**7. Research: small businesses see insurance as less relevant**
+- **Key numbers:** The share of firms that see a risk they could insure fell from 20.1% to 14.9%. The share seeing a partly insurable risk rose from 12.5% to 17.8%.
+- **Date:** 19 December 2026
+- **Source:** https://zenodo.org/records/25409148
+- **Note:** This is an academic paper. Fine for the professional audience, but say where it comes from.
 
-- 
-Contracts signed rose 6.7%, from 9.0 to 9.6 million. Premiums per person were 315,300 so'm.
+### Global context
 
-- **Source:** https://www.uzdaily.uz/ru/strakhovye-premii-v-uzbekistane-vyrosli-na-273-za-9-mesiatsev/
+**8. Chubb is buying ASSA Seguros, Central America's largest private insurer, for about $1.2 billion in cash**
+- **Key numbers:** ASSA Seguros has about $1 billion in gross premiums and about 11.8% of the regional market. The deal should close in 2027, subject to regulator approval.
+- **Date:** announced 22 December 2026
+- **Source:** https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/chubb-acquires-central-americas-top-private-insurer-for-1-2-billion-601889.aspx
+
+**9. Swiss Re: insured natural-disaster losses in 2026 were $90 billion, below $100 billion for the first time in 7 years**
+- **Key numbers:**
+  - 2025 losses were $112 billion.
+  - Severe thunderstorms caused at least $53 billion.
+  - Europe had more than $7 billion in losses.
+  - A strong El Niño kept the Atlantic hurricane season quiet. Swiss Re warns this doesn't mean the long-term risk is falling.
+- **Date:** 16 December, re-reported 24 December 2026
+- **Sources:**
+  - https://www.tipranks.com/news/company-announcements/swiss-re-estimates-2026-global-insured-natural-catastrophe-losses-at-usd-90-billion-down-from-usd-112-billion
+  - https://www.preventionweb.net/news/global-insured-natural-catastrophe-losses-2026-fall-below-usd-100-billion-first-time-seven
+
+**10. Reinsurance outlook for 2027 (DBRS Morningstar): reinsurers have record capital but will earn less**
+- **Summary:** DBRS expects further price cuts at the 1 January 2027 contract renewals.
+- **Key numbers:** Reinsurers' average combined ratio (claims plus costs as a share of premiums) is expected to rise to about 90% in 2027, assuming a normal disaster year.
+- **Date:** 10 December 2026
+- **Source:** https://dbrs.morningstar.com/insights/commentary/495382/global-reinsurance-outlook-2027-strong-capital-softer-earnings
+
+---
 
 ## 5 evergreen financial-literacy ideas
 
-1. **"Sug‘urta 100 so‘mining qanchasi qaytadi?"** Explain the payouts-to-premiums ratio using the official 25.8% figure (item above). Teach people to look at payout rates when choosing an insurer, not only at the price.
-2. **"Polis olishdan oldin 5 ta savol"** A carousel covering the limit, exclusions, deductible, claim deadline and how to check a policy is real. Make clear it is general advice, not a recommendation for any company.
-3. **"Avtohalokat bo‘ldi: 1-soatdagi harakatlar"** A step-by-step checklist, built on item 10. Link to the official claim rules rather than promising a result. For the coverage limit, you can use the change 
-from 2026, when the compulsory car insurance payout doubled to 80 million so'm
-.
-4. **"Inflyatsiya 7% – jamg‘armangiz yemirilmayaptimi?"** Explain the difference between the key rate and inflation (item 1) and what a real return is. Do not frame it as a guaranteed return.
-5. **"Sug‘urtalanmagan zarar – eng qimmat zarar"** Explain the protection gap: worldwide, more than half of disaster losses were uninsured (item 2). Link it to home and agricultural risks, without pushing any product.
+**1. "OSGO va KASKO: farqi nimada?"** (OSGO vs KASKO: what's the difference?)
+- OSGO is mandatory and pays for damage you cause to others. KASKO is voluntary and covers your own car.
+- OSGO prices are set by Cabinet of Ministers Resolution No. 458. KASKO prices are set by each company.
+- Since 1 January 2026, OSGO coverage has been 80 million so'm.
+- Source: https://hbr.uz/maqola/sugurta-polisi
 
-**Before publishing:** check whether new decrees appeared on lex.uz from 13–20 December, and whether napp.uz has published January–November statistics. I couldn't confirm either.
+**2. "OSGO narxi qanday hisoblanadi?"** (How is the OSGO price calculated?)
+- The base is 0.2% of the 80 million so'm coverage. It is then adjusted for region, number of drivers and accident history.
+- Practical tip: check your policy is valid at ersp.e-osgo.uz.
+- Source: https://hbr.uz/maqola/sugurta-polisi
+
+**3. "To‘lov darajasi nima?"** (What is the payout ratio?)
+- Explain the market's 25.8% payout-to-premium ratio and what it tells a customer.
+- Explain how to read company rankings. Stay neutral: don't rank or recommend any company.
+- Source: item 5 above.
+
+**4. "Inflyatsiya va jamg‘arma: real daromad nima?"** (Inflation and savings: what is real return?)
+- Use the Central Bank's ~7% inflation forecast and 14% main rate to show nominal vs real return.
+- Keep it purely educational, with no product promises.
+- Source: item 3 above.
+
+**5. "Polisni imzolashdan oldin 5 savol"** (5 questions before you sign a policy)
+- What is covered and what is excluded?
+- Is there a deductible (franshiza)?
+- How soon must you report a claim?
+- Which documents do you need?
+- How do you complain to the regulator (NAPP)?
+- No numbers, so nothing to invent. It also works well as a New Year travel-insurance post.
