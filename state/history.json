@@ -6852,5 +6852,84 @@
     "published_at": "2026-12-27T07:02:57+00:00",
     "youtube_id": "bBIGbZn04Uo",
     "telegram_id": 198
+  },
+  {
+    "slot": "2026-12-27T15:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "105 heating emergency crews on duty over New Year: home and neighbour liability",
+    "post": {
+      "category": "literacy",
+      "topic": "Yangi yil bayramida 105 ta issiqlik brigadasi navbatchilikda: uy va qo'shnilar oldidagi javobgarlik",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "leaking radiator pipe",
+          "footage_alt": "radiator",
+          "film": "",
+          "figure": "",
+          "text": "Bayram kechasi *batareya oqib ketsa*, nima qilish kerak?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "repair truck night",
+          "footage_alt": "service truck",
+          "film": "",
+          "figure": "105 brigada",
+          "text": "Yangi yil bayramida *navbatchilikda*: 429 xodim, 116 texnika",
+          "seconds": 5
+        },
+        {
+          "footage_query": "heating pipes repair",
+          "footage_alt": "heating pipes",
+          "film": "",
+          "figure": "703 uzilish",
+          "text": "Isitish mavsumi boshidan *25-dekabrgacha* qayd etilgan",
+          "seconds": 4
+        },
+        {
+          "footage_query": "hand closing valve",
+          "footage_alt": "water valve",
+          "film": "",
+          "figure": "",
+          "text": "Kranni yoping va *55 516-10-04* raqamiga qo'ng'iroq qiling",
+          "seconds": 5
+        },
+        {
+          "footage_query": "water damaged ceiling",
+          "footage_alt": "house damage",
+          "film": "house_damage",
+          "figure": "",
+          "text": "Zarar qo'shniga yetsa, polisda *javobgarlik* bormi?",
+          "seconds": 5
+        }
+      ],
+      "caption": "Bayram kechasi batareya oqib ketsa, kimga qo'ng'iroq qilasiz?\n\nYangi yil bayrami kunlarida hududiy issiqlik ta'minoti korxonalarining 105 ta avariya-tiklash brigadasi (429 xodim), 116 ta maxsus texnika va 105 ta jihozlar to'plami to'liq shay holatda navbatchilik qiladi.\n\nIsitish mavsumi boshidan 25-dekabrgacha issiqlik ta'minoti obyektlarida 703 ta uzilish qayd etilgan.\n\nSiz bayram dasturxonini tayyorlayotganingizda batareya pastki qo'shningizga \"suv sovg'a qilishi\" ham mumkin. Shunday holatda:\n\n1) Kranni yoping, suv oqimini to'xtating.\n2) Nosozlik haqida xabar bering: 55 516-10-04, 71 207-02-54 (qo'shimcha 1409) yoki Telegram: @issiqlikaj_bot\n3) Zararni foto va videoga oling: o'z uyingizdagi va qo'shnidagi holatni ham.\n\nBayramdan oldin uy polisingizni tekshiring: unda suv bosish xavfi va qo'shnilar oldidagi fuqarolik javobgarligi qoplanadimi? Shartlar, limit va istisnolarni oldindan bilish keyingi tortishuvlardan saqlaydi.\n\nRaqamlarni saqlab qo'ying va qo'shnilaringizga ham yuboring.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#uysugurtasi",
+        "#issiqlik",
+        "#yangiyil",
+        "#moliyaviysavodxonlik",
+        "#страхование",
+        "#страхованиеквартиры",
+        "#отопление",
+        "#узбекистан"
+      ],
+      "sources": [
+        "https://daryo.uz/2026/12/26/ozbekistonda-yangi-yil-bayrami-kunlari-issiqlik-taminotidagi-uzilishlarni-bartaraf-etish-uchun-105-ta-brigada-navbatchilik-qiladi/",
+        "https://anhor.uz/uzl/news/bayram-isitish-nosozlik-brigada"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18141225355797268",
+    "done": true,
+    "published_at": "2026-12-27T10:00:45+00:00",
+    "youtube_id": "PX_DmUOCVB8",
+    "telegram_id": 201
   }
 ]
