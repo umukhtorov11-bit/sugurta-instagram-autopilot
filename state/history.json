@@ -6931,5 +6931,47 @@
     "published_at": "2026-12-27T10:00:45+00:00",
     "youtube_id": "PX_DmUOCVB8",
     "telegram_id": 201
+  },
+  {
+    "slot": "2026-12-27T17:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Safar oldidan sug‘urta polisida nimani tekshirish kerak",
+    "post": {
+      "category": "literacy",
+      "topic": "Safar oldidan sug‘urta polisida nimani tekshirish kerak",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "travel road",
+          "footage_alt": "",
+          "film": "waving_goodbye",
+          "figure": "",
+          "text": "Safarga chiqyapsizmi? *Polisni tekshirdingizmi?*",
+          "seconds": 8
+        }
+      ],
+      "caption": "Safarga chiqyapsizmi? Chamadon bilan birga polisni ham tekshiring 🧳\n\nXorijga safar sug‘urtasida 4 narsaga qarang:\n✅ boradigan davlatingiz polisda ko‘rsatilganmi\n✅ safarning barcha kunlari, qaytish kuni ham kiritilganmi\n✅ tibbiy xarajatlar uchun summa qancha\n✅ nimalar qoplanmaydi (masalan, rejali davolanish)\n\nPolisdagi yordam xizmati raqamini telefoningizga saqlab qo‘ying. Shifokor kerak bo‘lsa, imkon bo‘lishi bilan o‘sha raqamga xabar bering va cheklarni saqlang.\n\nBu postni safar oldidan ko‘rish uchun saqlab qo‘ying 📌",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#safar",
+        "#sayohat",
+        "#sayohatsugurtasi",
+        "#туризм"
+      ],
+      "sources": [
+        "https://www.aviasales.uz/yolovchi/uz/article/sayohatni-xavfsiz-boshlash"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18129460393712968",
+    "done": true,
+    "published_at": "2026-12-27T12:01:38+00:00",
+    "youtube_id": "IOPbvsvC6FQ",
+    "telegram_id": 204
   }
 ]
