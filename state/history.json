@@ -6617,5 +6617,161 @@
         "https://kun.uz/news/2026/12/26/tojikiston-banki-kiberhujumlarga-uchradi-66668"
       ]
     }
+  },
+  {
+    "slot": "2026-12-27T09:00",
+    "live": false,
+    "preview": true,
+    "category": "news",
+    "format": "video_carousel",
+    "topic": "S&P Apex Insurance reytingini BB+ ga ko‘tardi",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "news",
+      "topic": "S&P Apex Insurance reytingini BB+ ga ko‘tardi",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "trending-up",
+          "title": "Nima o‘zgardi?",
+          "body": "S&P Global Ratings O‘zbekistonning eng yirik sug‘urtachisi Apex Insurance’ning moliyaviy barqarorlik reytingini “BB” dan “BB+” ga ko‘tardi. Prognoz – “barqaror”.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "shield-check",
+          "title": "Moliyaviy barqarorlik reytingi nima?",
+          "body": "Bu xalqaro reyting agentligining bahosi: sug‘urtachi o‘z majburiyatlarini, jumladan, sug‘urta to‘lovlarini bajarishga qanchalik qodir. Reyting qanchalik yuqori bo‘lsa, baho shunchalik kuchli.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "scale",
+          "title": "“Barqaror” prognoz nimani anglatadi?",
+          "body": "Agentlik yaqin davrda reyting o‘zgarishini kutmayotganini bildiradi. Reyting – tavsiya emas: polis tanlashda shartlar, limitlar va istisnolarni o‘zingiz solishtiring.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "newspaper",
+          "title": "Manba",
+          "body": "Interfax, 2026-yil 7-dekabr. Post faqat axborot uchun, reklama emas.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "financial report documents",
+          "footage_alt": "documents",
+          "film": "",
+          "figure": "BB+",
+          "text": "S&P *Apex Insurance* reytingini ko‘tardi",
+          "seconds": 6
+        }
+      ],
+      "caption": "S&P O‘zbekistonning eng yirik sug‘urtachisi reytingini ko‘tardi: “BB” dan “BB+” ga.\n\nS&P Global Ratings Apex Insurance’ning moliyaviy barqarorlik reytingini oshirdi. Prognoz – “barqaror”.\n\nMoliyaviy barqarorlik reytingi sug‘urtachining o‘z majburiyatlarini, jumladan, to‘lovlarni bajarish qobiliyatiga berilgan mustaqil baho.\n\nMuhim: reyting – tavsiya emas. Polis tanlashda shartlar, limitlar va istisnolarni albatta o‘qing.\n\nSiz sug‘urtachi tanlashda reytingga qaraysizmi? Fikringizni izohda yozing va postni saqlab qo‘ying.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#reyting",
+        "#SandP",
+        "#moliya",
+        "#страхование",
+        "#рейтинг",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://www.interfax.ru/business/1133796"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-27T09:00",
+    "live": true,
+    "preview": false,
+    "category": "news",
+    "format": "video_carousel",
+    "topic": "S&P Apex Insurance reytingini BB+ ga ko‘tardi",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "news",
+      "topic": "S&P Apex Insurance reytingini BB+ ga ko‘tardi",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "trending-up",
+          "title": "Nima o‘zgardi?",
+          "body": "S&P Global Ratings O‘zbekistonning eng yirik sug‘urtachisi Apex Insurance’ning moliyaviy barqarorlik reytingini “BB” dan “BB+” ga ko‘tardi. Prognoz – “barqaror”.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "shield-check",
+          "title": "Moliyaviy barqarorlik reytingi nima?",
+          "body": "Bu xalqaro reyting agentligining bahosi: sug‘urtachi o‘z majburiyatlarini, jumladan, sug‘urta to‘lovlarini bajarishga qanchalik qodir. Reyting qanchalik yuqori bo‘lsa, baho shunchalik kuchli.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "scale",
+          "title": "“Barqaror” prognoz nimani anglatadi?",
+          "body": "Agentlik yaqin davrda reyting o‘zgarishini kutmayotganini bildiradi. Reyting – tavsiya emas: polis tanlashda shartlar, limitlar va istisnolarni o‘zingiz solishtiring.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "newspaper",
+          "title": "Manba",
+          "body": "Interfax, 2026-yil 7-dekabr. Post faqat axborot uchun, reklama emas.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "financial report documents",
+          "footage_alt": "documents",
+          "film": "",
+          "figure": "BB+",
+          "text": "S&P *Apex Insurance* reytingini ko‘tardi",
+          "seconds": 6
+        }
+      ],
+      "caption": "S&P O‘zbekistonning eng yirik sug‘urtachisi reytingini ko‘tardi: “BB” dan “BB+” ga.\n\nS&P Global Ratings Apex Insurance’ning moliyaviy barqarorlik reytingini oshirdi. Prognoz – “barqaror”.\n\nMoliyaviy barqarorlik reytingi sug‘urtachining o‘z majburiyatlarini, jumladan, to‘lovlarni bajarish qobiliyatiga berilgan mustaqil baho.\n\nMuhim: reyting – tavsiya emas. Polis tanlashda shartlar, limitlar va istisnolarni albatta o‘qing.\n\nSiz sug‘urtachi tanlashda reytingga qaraysizmi? Fikringizni izohda yozing va postni saqlab qo‘ying.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#reyting",
+        "#SandP",
+        "#moliya",
+        "#страхование",
+        "#рейтинг",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://www.interfax.ru/business/1133796"
+      ]
+    },
+    "instagram_error": "Instagram API error on 17841480314520714/media: {'message': 'Only photo or video can be accepted as media type.', 'code': 9004, 'type': 'OAuthException', 'error_subcode': 2207052, 'is_transient': False, 'error_user_msg': 'Не удалось извлечь медиафайл по URI: https://cdn.jsdelivr.net/gh/umukhtorov11-",
+    "done": true,
+    "published_at": "2026-12-27T04:01:37+00:00",
+    "telegram_id": 193
   }
 ]
