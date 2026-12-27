@@ -7061,5 +7061,83 @@
     "done": true,
     "published_at": "2026-12-27T14:00:20+00:00",
     "telegram_id": 205
+  },
+  {
+    "slot": "2026-12-27T21:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Bank app outage after cyberattack in a neighbouring country: have a backup plan",
+    "post": {
+      "category": "literacy",
+      "topic": "Bank ilovasi kiberhujum sababli to'xtasa: zaxira reja tuzing",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "smartphone app error",
+          "footage_alt": "phone screen",
+          "film": "",
+          "figure": "",
+          "text": "Ilova ishlamay qoldi. *Endi nima?*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "server room lights",
+          "footage_alt": "server",
+          "film": "",
+          "figure": "",
+          "text": "Qo'shni davlatda bank ilovasi *kiberhujum* sababli to'xtadi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "smartphone notification hand",
+          "footage_alt": "phone message",
+          "film": "",
+          "figure": "",
+          "text": "SMS kelmadi, lekin to'lov *bo'lgan bo'lishi* mumkin",
+          "seconds": 5
+        },
+        {
+          "footage_query": "payment terminal card",
+          "footage_alt": "bank card",
+          "film": "",
+          "figure": "3 qadam",
+          "text": "Ikkinchi to'lov usuli, ozgina naqd, *karta tarixi*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "phone call hand",
+          "footage_alt": "phone call",
+          "film": "",
+          "figure": "",
+          "text": "Uzilishda \"bank xodimi\" kod so'rasa, bu *firibgarlik*",
+          "seconds": 5
+        }
+      ],
+      "caption": "Ilova ishlamay qoldi. Endi nima?\n\n26-dekabr kuni ertalab Tojikistondagi bir bank kiberhujumlarga uchradi. Kun.uz xabariga ko'ra, mamlakatdan tashqarida bankning mobil ilovasi, pul o'tkazmalari, SMS-xabarnomalar, kartadan onlayn to'lovlar, sayt va qo'llab-quvvatlash chati qisman ishlamay qoldi.\n\nBank mijozlarning puli va shaxsiy ma'lumotlari xavfsiz ekanini ma'lum qildi. Shu bilan birga, mijozlardan karta operatsiyalarini tekshirib chiqishni so'radi: uzilish paytida to'lov haqidagi SMS kelmagan bo'lishi mumkin.\n\nDemak, SMS kelmagani to'lov bo'lmaganini bildirmaydi.\n\nBayram oldidan 3 oddiy qadam:\n1. Ikkinchi to'lov usulini tayyorlab qo'ying: boshqa bank kartasi yoki boshqa ilova.\n2. Ozgina naqd pul saqlang: kunlik zarur xarajatlar uchun.\n3. Karta tarixini har kuni o'zingiz tekshiring: SMSga emas, ko'chirmaga qarang.\n\nEng muhimi: uzilish paytida firibgarlar faollashadi. \"Bank xodimi\" qo'ng'iroq qilib SMS kod, karta ma'lumoti yoki parol so'rasa, bu firibgarlik. Telefonni qo'ying va bankning rasmiy raqamiga o'zingiz qo'ng'iroq qiling.\n\nNoyabrdagi karta firibgarligi haqidagi postimiz bilan birga o'qing.\n\nSizda zaxira to'lov usuli bormi? Postni saqlab qo'ying va yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#kiberxavfsizlik",
+        "#firibgarlik",
+        "#bankkarta",
+        "#финансоваяграмотность",
+        "#кибербезопасность",
+        "#мошенничество",
+        "#банк"
+      ],
+      "sources": [
+        "https://kun.uz/news/2026/12/26/tojikiston-banki-kiberhujumlarga-uchradi-66668"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18151836604717238",
+    "done": true,
+    "published_at": "2026-12-27T16:03:16+00:00",
+    "youtube_id": "SFkMXbIryTs",
+    "telegram_id": 207
   }
 ]
