@@ -6773,5 +6773,84 @@
     "done": true,
     "published_at": "2026-12-27T04:01:37+00:00",
     "telegram_id": 193
+  },
+  {
+    "slot": "2026-12-27T12:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "World Rapid Chess Championship in Istanbul: 12 Uzbek players",
+    "post": {
+      "category": "literacy",
+      "topic": "Istanbulda rapid bo'yicha jahon chempionati: 12 nafar o'zbek shaxmatchi va polis imzolashdan oldingi 3 yurish",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "chess board pieces",
+          "footage_alt": "chessboard",
+          "film": "",
+          "figure": "",
+          "text": "Tezkor shaxmat — ha. *Tezkor imzo* — yo'q.",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chess pieces closeup",
+          "footage_alt": "chess",
+          "film": "",
+          "figure": "12 shaxmatchi",
+          "text": "O'zbekiston Istanbulda *jahon chempionati*da",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chess move hand",
+          "footage_alt": "chess game",
+          "film": "",
+          "figure": "",
+          "text": "Rapidda ham shaxmatchi *bir necha yurish* oldinni o'ylaydi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "reading contract document",
+          "footage_alt": "contract",
+          "film": "",
+          "figure": "",
+          "text": "Polisdan oldin 3 yurish: *istisnolar*, *franshiza*, *limit*",
+          "seconds": 6
+        },
+        {
+          "footage_query": "chess king piece",
+          "footage_alt": "chess king",
+          "film": "",
+          "figure": "",
+          "text": "Omad, *O'zbekiston*",
+          "seconds": 3
+        }
+      ],
+      "caption": "Tezkor shaxmat — ha. Tezkor imzo — yo'q.\n\nIstanbulda 26-dekabr kuni rapid bo'yicha jahon chempionati boshlandi. Rapid o'yinlari 26–28-dekabr kunlari o'tadi, 29-dekabrdan esa blits bo'yicha jahon chempionati start oladi.\n\nO'zbekistondan 12 nafar shaxmatchi ishtirok etmoqda: 7 nafari ochiq turnirda, 5 nafari ayollar o'rtasida. Abdusattorov navbatdagi unvon uchun kurashmoqda, Sindarov esa bu safar o'ynamayapti. 60 dan ortiq davlat vakillari to'rtta jahon unvoni va 1,05 mln yevro sovrin jamg'armasi uchun bellashmoqda.\n\nRapidda qaror tez qabul qilinadi, lekin kuchli shaxmatchi baribir bir necha yurish oldinni o'ylaydi. Sug'urta polisi ham shunday.\n\nImzolashdan oldin 3 ta yurish:\n1) Nimalar qoplanmaydi? Istisnolar ro'yxatini o'qing.\n2) Franshiza qancha? Zararning qaysi qismini o'zingiz to'laysiz.\n3) Qoplash limiti qancha? Eng ko'p qancha to'lanadi.\n\nBu uch savolga javobni shartnomaning o'zidan toping va tushunmagan joyingizni imzodan oldin so'rang.\n\nOmad, O'zbekiston.\n\nSiz polisni imzolashdan oldin shartlarini o'qiysizmi? Postni saqlab qo'ying va do'stlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#shaxmat",
+        "#moliyaviysavodxonlik",
+        "#polis",
+        "#franshiza",
+        "#ozbekiston",
+        "#страхование",
+        "#шахматы",
+        "#финансоваяграмотность"
+      ],
+      "sources": [
+        "https://tribuna.uz/news/shaxmat-bugun-istanbulda-rapid-boyicha-jahon-chempionati-start-oladi-1459769/",
+        "https://daryo.uz/2026/12/26/istanbulda-rapid-boyicha-jahon-chempionati-26-dekabr-kuni-boshlanadi/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18123675572519773",
+    "done": true,
+    "published_at": "2026-12-27T07:02:57+00:00",
+    "youtube_id": "bBIGbZn04Uo",
+    "telegram_id": 198
   }
 ]
