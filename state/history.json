@@ -7287,5 +7287,163 @@
     "published_at": "2026-12-28T12:01:14+00:00",
     "youtube_id": "nXatt2UqK6c",
     "telegram_id": 212
+  },
+  {
+    "slot": "2026-12-28T19:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Polisingiz haqiqiymi? OSGO bo'yicha 3 ta asosiy qoida",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Polisingiz haqiqiymi? OSGO bo'yicha 3 ta asosiy qoida",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield-check",
+          "title": "Polisingiz haqiqiymi? OSGO bo'yicha 3 ta qoida",
+          "body": "Har bir haydovchi bilishi kerak bo'lgan asosiy faktlar: limit, narx va muddat.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "shield",
+          "title": "1-qoida: to'lov limiti 80 mln so'm",
+          "body": "2026-yil 1-yanvardan OSGO bo'yicha to'lov limiti ikki baravar oshib, 80 million so'mga yetdi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "wallet",
+          "title": "2-qoida: Toshkentda narx 192 000 so'mdan",
+          "body": "Limit bilan birga polis narxi ham oshdi: Toshkentda OSGO yiliga 192 000 so'mdan boshlanadi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "calendar",
+          "title": "3-qoida: avtomobil olgach 10 kun ichida",
+          "body": "Avtomobil sotib olganingizdan keyin OSGO polisini 10 kun ichida rasmiylashtirishingiz kerak. Muddatni o'tkazib yubormang.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "cta",
+          "icon": "circle-check",
+          "title": "Saqlab qo'ying va ulashing",
+          "body": "Ushbu qoidalar mashina egasi bo'lgan do'stlaringizga ham kerak bo'ladi. @sugurtaolami: sug'urta haqida sodda va aniq.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "OSGO polisingiz 2026-yil qoidalariga mosmi? 🚗\n\n2026-yildan majburiy avtosug'urtada muhim o'zgarishlar kuchga kirdi. Har bir haydovchi bilishi kerak bo'lgan 3 ta qoida:\n\n1️⃣ Limit: 1-yanvardan OSGO bo'yicha to'lov limiti ikki baravar oshib, 80 million so'm bo'ldi.\n\n2️⃣ Narx: Toshkentda polis yiliga 192 000 so'mdan boshlanadi.\n\n3️⃣ Muddat: avtomobil sotib olgach, polisni 10 kun ichida rasmiylashtirish kerak.\n\nPostni saqlab qo'ying va yaqinda mashina olgan do'stingizga yuboring. Sizning polisingiz qachon tugaydi?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#OSGO",
+        "#avtosugurta",
+        "#moliyaviysavodxonlik",
+        "#ОСАГО",
+        "#страхование",
+        "#автострахование",
+        "#финансоваяграмотность"
+      ],
+      "sources": [
+        "https://hbr.uz/ru/maqola/osago-v-uzbekistane"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-28T19:00",
+    "live": true,
+    "preview": false,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Polisingiz haqiqiymi? OSGO bo'yicha 3 ta asosiy qoida",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Polisingiz haqiqiymi? OSGO bo'yicha 3 ta asosiy qoida",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield-check",
+          "title": "Polisingiz haqiqiymi? OSGO bo'yicha 3 ta qoida",
+          "body": "Har bir haydovchi bilishi kerak bo'lgan asosiy faktlar: limit, narx va muddat.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "shield",
+          "title": "1-qoida: to'lov limiti 80 mln so'm",
+          "body": "2026-yil 1-yanvardan OSGO bo'yicha to'lov limiti ikki baravar oshib, 80 million so'mga yetdi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "wallet",
+          "title": "2-qoida: Toshkentda narx 192 000 so'mdan",
+          "body": "Limit bilan birga polis narxi ham oshdi: Toshkentda OSGO yiliga 192 000 so'mdan boshlanadi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "calendar",
+          "title": "3-qoida: avtomobil olgach 10 kun ichida",
+          "body": "Avtomobil sotib olganingizdan keyin OSGO polisini 10 kun ichida rasmiylashtirishingiz kerak. Muddatni o'tkazib yubormang.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "cta",
+          "icon": "circle-check",
+          "title": "Saqlab qo'ying va ulashing",
+          "body": "Ushbu qoidalar mashina egasi bo'lgan do'stlaringizga ham kerak bo'ladi. @sugurtaolami: sug'urta haqida sodda va aniq.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "OSGO polisingiz 2026-yil qoidalariga mosmi? 🚗\n\n2026-yildan majburiy avtosug'urtada muhim o'zgarishlar kuchga kirdi. Har bir haydovchi bilishi kerak bo'lgan 3 ta qoida:\n\n1️⃣ Limit: 1-yanvardan OSGO bo'yicha to'lov limiti ikki baravar oshib, 80 million so'm bo'ldi.\n\n2️⃣ Narx: Toshkentda polis yiliga 192 000 so'mdan boshlanadi.\n\n3️⃣ Muddat: avtomobil sotib olgach, polisni 10 kun ichida rasmiylashtirish kerak.\n\nPostni saqlab qo'ying va yaqinda mashina olgan do'stingizga yuboring. Sizning polisingiz qachon tugaydi?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#OSGO",
+        "#avtosugurta",
+        "#moliyaviysavodxonlik",
+        "#ОСАГО",
+        "#страхование",
+        "#автострахование",
+        "#финансоваяграмотность"
+      ],
+      "sources": [
+        "https://hbr.uz/ru/maqola/osago-v-uzbekistane"
+      ]
+    },
+    "media_id": "18172795726491035",
+    "done": true,
+    "published_at": "2026-12-28T14:12:59+00:00",
+    "telegram_id": 213
   }
 ]
