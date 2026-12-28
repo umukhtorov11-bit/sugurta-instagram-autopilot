@@ -546,7 +546,7 @@
     "youtube_id": "7TuRqah7y_M",
     "youtube_privacy": "public",
     "stats": {
-      "error": "Instagram API error on 18005529162107616/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AXgKPS6LBcAJ2nH5617C2x"
+      "error": "Instagram API error on 18005529162107616/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AS4vLglsYGh8ugd9AOwOs-"
     },
     "telegram_tries": 1,
     "telegram_error": "Telegram sendVideo failed (400): Bad Request: chat not found",
@@ -658,7 +658,7 @@
     "youtube_id": "3Ux9gudWm68",
     "youtube_privacy": "public",
     "stats": {
-      "error": "Instagram API error on 18181886728459157/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AF5em9DTEaR8r6xw1JF8vH"
+      "error": "Instagram API error on 18181886728459157/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AKJjvTgd4sclqZ80BHHvR5"
     },
     "telegram_tries": 1,
     "telegram_error": "Telegram sendMediaGroup failed (400): Bad Request: chat not found",
@@ -2062,7 +2062,7 @@
     "youtube_id": "MF4UaxS2yZ4",
     "telegram_id": 113,
     "stats": {
-      "error": "Instagram API error on 18280775854306365/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A_d96VoxQcj5OJyV7Ha4Ww"
+      "error": "Instagram API error on 18280775854306365/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AtzaxvJqEHu5ICLJLz4G22"
     }
   },
   {
@@ -2525,7 +2525,7 @@
     "youtube_id": "9LIIFJKepQM",
     "telegram_id": 118,
     "stats": {
-      "error": "Instagram API error on 18457597912133020/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AKiIhSjOmggRidoRbPkGQ4"
+      "error": "Instagram API error on 18457597912133020/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A_QqgL0_ztPcpLlt_A08IB"
     }
   },
   {
@@ -2636,7 +2636,7 @@
     "youtube_id": "0k5A0eb5R_A",
     "telegram_id": 121,
     "stats": {
-      "error": "Instagram API error on 18105926384414831/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A2FvSzBjOh48GR6tpios7h"
+      "error": "Instagram API error on 18105926384414831/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'Ad-0Xf9WSfpPqhHHciuuOc"
     }
   },
   {
@@ -2823,7 +2823,7 @@
     "published_at": "2026-12-22T14:00:55+00:00",
     "telegram_id": 122,
     "stats": {
-      "error": "Instagram API error on 18166748950496653/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AfnrM7gz5BdE6Jh--VaPP-"
+      "error": "Instagram API error on 18166748950496653/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'Ac2KCj3PtVIQ2Y6u4Tl2RW"
     }
   },
   {
@@ -2888,7 +2888,7 @@
     "youtube_id": "UZRIG7AOIco",
     "telegram_id": 128,
     "stats": {
-      "error": "Instagram API error on 18137664826762641/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A-5IoCPcIfLBYc4hilV8bH"
+      "error": "Instagram API error on 18137664826762641/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A0G2EOkJJzAVFeCKUy87A8"
     }
   },
   {
@@ -3210,7 +3210,7 @@
     "youtube_id": "NVLZMQr0UP0",
     "telegram_id": 131,
     "stats": {
-      "error": "Instagram API error on 18107418758453414/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AtT13XweXfVslZg0eE7HlV"
+      "error": "Instagram API error on 18107418758453414/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AqIS33IU9Rtjpy9lLLnWuv"
     }
   },
   {
@@ -3283,7 +3283,7 @@
     "youtube_id": "_Kt3zqRKxuw",
     "telegram_id": 132,
     "stats": {
-      "error": "Instagram API error on 18391471765236944/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ACQ1ytpSG8WifR7k-PTdBd"
+      "error": "Instagram API error on 18391471765236944/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A-eTSA-uyeIboc3mskLXmZ"
     }
   },
   {
@@ -3355,7 +3355,7 @@
     "youtube_id": "j_PNnYx3HVE",
     "telegram_id": 135,
     "stats": {
-      "error": "Instagram API error on 17923620345539596/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ARkWa35wEBOgwx5MorUeXV"
+      "error": "Instagram API error on 17923620345539596/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AOp5htq4caHoYPEgciRP0c"
     }
   },
   {
@@ -3479,7 +3479,7 @@
     "youtube_id": "0Smc-oEuEeY",
     "telegram_id": 136,
     "stats": {
-      "error": "Instagram API error on 18123148700083517/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ALJ-O4LfaNjnzt6myZUoYe"
+      "error": "Instagram API error on 18123148700083517/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AxM_m7Fyi0KWOP_uxhmFRG"
     }
   },
   {
@@ -3607,7 +3607,7 @@
     "youtube_id": "7RdAH4-Ib_s",
     "telegram_id": 138,
     "stats": {
-      "error": "Instagram API error on 17976887373076871/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A57JP_WlRVUr1FQYJqflcc"
+      "error": "Instagram API error on 17976887373076871/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AihD3fz1K8ipQMC0BEXBRS"
     }
   },
   {
@@ -3678,7 +3678,7 @@
     "youtube_id": "rEJuzzVIhyo",
     "telegram_id": 139,
     "stats": {
-      "error": "Instagram API error on 18106074908428476/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ACkWWqJaRK5UOTO0WZNtkm"
+      "error": "Instagram API error on 18106074908428476/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AyJvVs7iW-_ZYAR980wmmm"
     }
   },
   {
@@ -4120,7 +4120,7 @@
     "published_at": "2026-12-24T04:02:05+00:00",
     "telegram_id": 145,
     "stats": {
-      "error": "Instagram API error on 18352629061256354/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AL-PzigkP6ghWk2kQDNqR_"
+      "error": "Instagram API error on 18352629061256354/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AL0TLa9iapyvsZFRPkS_GQ"
     }
   },
   {
@@ -4190,7 +4190,7 @@
     "youtube_id": "r5J5lrx9nro",
     "telegram_id": 149,
     "stats": {
-      "error": "Instagram API error on 18105192251537446/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A__1X7jfqzNdgxy-AGwHAI"
+      "error": "Instagram API error on 18105192251537446/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AVPhpwc__9c5TA2UFZphIc"
     }
   },
   {
@@ -4255,7 +4255,7 @@
     "youtube_id": "PvMBBd55hgQ",
     "telegram_id": 150,
     "stats": {
-      "error": "Instagram API error on 18086278796563977/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AsT6oUjOLiUBlZacs2Mp_C"
+      "error": "Instagram API error on 18086278796563977/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AkBNjbIPlm1kr7U9HD3Vuu"
     }
   },
   {
@@ -4327,7 +4327,7 @@
     "youtube_id": "Ttw14fxdfUI",
     "telegram_id": 152,
     "stats": {
-      "error": "Instagram API error on 17945692902123149/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A5B2pcP6YOSLrOO9nDW472"
+      "error": "Instagram API error on 17945692902123149/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A_XFwEM6Px5oxDNjJ7Y3uW"
     }
   },
   {
@@ -4391,7 +4391,7 @@
     "youtube_id": "zHF1_FMKavk",
     "telegram_id": 154,
     "stats": {
-      "error": "Instagram API error on 17956746396052883/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ARTG-usHu0OlolTll3VqIP"
+      "error": "Instagram API error on 17956746396052883/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A6G76BvbKQ9aliNPOwmhup"
     }
   },
   {
@@ -4584,7 +4584,7 @@
     "published_at": "2026-12-24T14:00:50+00:00",
     "telegram_id": 155,
     "stats": {
-      "error": "Instagram API error on 18099424334173443/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ANm_OrjXrhZa44zd21VLkQ"
+      "error": "Instagram API error on 18099424334173443/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AEr6bG5znESVUKwFmHQsRm"
     }
   },
   {
@@ -4656,7 +4656,7 @@
     "youtube_id": "83kLd7LIqIo",
     "telegram_id": 163,
     "stats": {
-      "error": "Instagram API error on 18131059484301027/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AZGBJ1KnTW1WPZjvSKgdqf"
+      "error": "Instagram API error on 18131059484301027/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AQn2ftRByTjDyp_GH2zJmF"
     }
   },
   {
@@ -4980,7 +4980,7 @@
     "youtube_id": "Wzi5z68C0sk",
     "telegram_id": 166,
     "stats": {
-      "error": "Instagram API error on 18125465537283444/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'Acq7gmywBBfRCqutT5Q4SL"
+      "error": "Instagram API error on 18125465537283444/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A5AICFt2A-y6kWb8FOApJb"
     }
   },
   {
@@ -5048,7 +5048,7 @@
     "youtube_id": "0HTZB2yTmqU",
     "telegram_id": 168,
     "stats": {
-      "error": "Instagram API error on 18114172952189515/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AxU9cgvn6ilGiq3EVLpswl"
+      "error": "Instagram API error on 18114172952189515/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A5UzXyF8PhvRLzvQh-UujS"
     }
   },
   {
@@ -5121,7 +5121,7 @@
     "youtube_id": "WyrBFlEtmBI",
     "telegram_id": 169,
     "stats": {
-      "error": "Instagram API error on 17883592002562283/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AkU674cKAf6HsR3ubJg0O-"
+      "error": "Instagram API error on 17883592002562283/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ALRNdSoChk2jKDssGr0Niw"
     }
   },
   {
@@ -5241,7 +5241,7 @@
     "youtube_id": "i_H1QD7cO20",
     "telegram_id": 170,
     "stats": {
-      "error": "Instagram API error on 18224817406358410/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AVkuj0q6-bpxJEHNS5CJ4i"
+      "error": "Instagram API error on 18224817406358410/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AG_4cOQU307x9xWQ5Ru9gW"
     }
   },
   {
@@ -5399,7 +5399,7 @@
     "telegram_id": 172,
     "media_id": "17903374701654882",
     "stats": {
-      "error": "Instagram API error on 17903374701654882/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ABuMu_St1VgTs519M1LTbn"
+      "error": "Instagram API error on 17903374701654882/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AZJNwiIS8h-z5N5Zewzz8f"
     }
   },
   {
@@ -6034,7 +6034,7 @@
     "published_at": "2026-12-26T04:02:40+00:00",
     "telegram_id": 177,
     "stats": {
-      "error": "Instagram API error on 18476509918141878/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AniswCo4ZGG_yzwiclMKPO"
+      "error": "Instagram API error on 18476509918141878/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AkvWu_AExaRDPlEcxdy_sZ"
     }
   },
   {
@@ -6107,7 +6107,7 @@
     "youtube_id": "lZgpE1FKor4",
     "telegram_id": 182,
     "stats": {
-      "error": "Instagram API error on 17917294488669948/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AHyvNEeQQN5OcihQTGkN9B"
+      "error": "Instagram API error on 17917294488669948/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AF49jfCsjVIQFzBBufeimP"
     }
   },
   {
@@ -6189,7 +6189,7 @@
     "youtube_id": "lU3Dzex3Ti4",
     "telegram_id": 183,
     "stats": {
-      "error": "Instagram API error on 18205154155384264/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ApthNhQ78qADsn65zPMYnh"
+      "error": "Instagram API error on 18205154155384264/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A6O8s8m2WVc5XnHL5jkw12"
     }
   },
   {
@@ -6270,7 +6270,7 @@
     "youtube_id": "MvoRZ3W7SHc",
     "telegram_id": 186,
     "stats": {
-      "error": "Instagram API error on 18114843413330415/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ApPftJwL3HFSo0SP9k98fb"
+      "error": "Instagram API error on 18114843413330415/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ACn6fNxzbeHj9TKtarKRhi"
     }
   },
   {
@@ -6315,7 +6315,7 @@
     "youtube_id": "1aj6yE2Whnw",
     "telegram_id": 188,
     "stats": {
-      "error": "Instagram API error on 18016982855990979/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AzlLUbCojdck4vpCKCbPvA"
+      "error": "Instagram API error on 18016982855990979/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AsfKzPPcsGvF-Aa6wKDFQl"
     }
   },
   {
@@ -6406,7 +6406,7 @@
     "published_at": "2026-12-26T14:00:25+00:00",
     "telegram_id": 189,
     "stats": {
-      "error": "Instagram API error on 17919577260283497/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AX_8-6rDTHDMpXGph1x-HY"
+      "error": "Instagram API error on 17919577260283497/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ASrIBnfJmRXYdc-QXNgauX"
     }
   },
   {
@@ -6487,7 +6487,7 @@
     "youtube_id": "M2XNypvcpi8",
     "telegram_id": 191,
     "stats": {
-      "error": "Instagram API error on 18143040991648163/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AHZHR4dDIwIqBzwBnah840"
+      "error": "Instagram API error on 18143040991648163/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AKuSy8mxRW4rCYIiAuSaPW"
     }
   },
   {
@@ -6946,7 +6946,7 @@
     "youtube_id": "bBIGbZn04Uo",
     "telegram_id": 198,
     "stats": {
-      "error": "Instagram API error on 18123675572519773/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AdnBDs8U9ox6gTjQsmo11Q"
+      "error": "Instagram API error on 18123675572519773/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AW6ENTrCcqe9X4dPpOHM_e"
     }
   },
   {
@@ -7028,7 +7028,7 @@
     "youtube_id": "PX_DmUOCVB8",
     "telegram_id": 201,
     "stats": {
-      "error": "Instagram API error on 18141225355797268/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'Ab04ew6TlTrRXOTN2hgL41"
+      "error": "Instagram API error on 18141225355797268/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ARgzmSGbLMZzPTSNTEhpQ2"
     }
   },
   {
@@ -7073,7 +7073,7 @@
     "youtube_id": "IOPbvsvC6FQ",
     "telegram_id": 204,
     "stats": {
-      "error": "Instagram API error on 18129460393712968/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AZUALhWpTx5SIaYd54z_aB"
+      "error": "Instagram API error on 18129460393712968/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AU0TBwqQyix95345_iaLRm"
     }
   },
   {
@@ -7164,7 +7164,7 @@
     "published_at": "2026-12-27T14:00:20+00:00",
     "telegram_id": 205,
     "stats": {
-      "error": "Instagram API error on 18119838368522790/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'AuRP5xXFP6gMCO0g0dbmDZ"
+      "error": "Instagram API error on 18119838368522790/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ALnVCJb6bQlRjd-XUKWAXU"
     }
   },
   {
@@ -7245,7 +7245,7 @@
     "youtube_id": "SFkMXbIryTs",
     "telegram_id": 207,
     "stats": {
-      "error": "Instagram API error on 18151836604717238/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'A7n7ApOEuIDN8XL8B--plC"
+      "error": "Instagram API error on 18151836604717238/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ACzboF9eovzaG1nILZDi5J"
     }
   }
 ]

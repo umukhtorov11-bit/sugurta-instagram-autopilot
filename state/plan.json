@@ -1,643 +1,5 @@
 [
   {
-    "date": "2026-12-21",
-    "time": "09:00",
-    "category": "regulation",
-    "topic": "Ishsizlik sug‘urtasi loyihasi: 2029-yilda 3 viloyatda sinov, 2031-yildan butun mamlakatda",
-    "angle": "Sana va raqam bilan ochiladigan hook: bu hali loyiha, ish haqi va sug‘urta stajiga bog‘liq to‘lov taklif qilinmoqda, jamoatchilik muhokamasi 25-dekabrgacha ochiq, shuning uchun fikr bildirishga hali ulgurish mumkin.",
-    "format": "reel",
-    "source_urls": [
-      "https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "time": "19:00",
-    "category": "news",
-    "topic": "Markaziy bank asosiy stavkani 14% darajasida saqladi",
-    "angle": "Raqamlar birinchi: stavka 14%, noyabrda inflyatsiya 7%, bazaviy inflyatsiya 5,6%, 2026-yil oxiri uchun prognoz taxminan 7%, va bu oddiy odam uchun nimani anglatishi.",
-    "format": "video_carousel",
-    "source_urls": [
-      "https://www.gazeta.uz/oz/2026/12/16/stavka/"
-    ]
-  },
-  {
-    "date": "2026-12-22",
-    "time": "19:00",
-    "category": "literacy",
-    "topic": "Ijtimoiy sug‘urta nima va u sizga nima beradi?",
-    "angle": "Savol shaklidagi hook bilan ishsizlik sug‘urtasi loyihasini davom ettiradi: ijtimoiy sug‘urta tushunchasi va stajning nima uchun muhimligini ikonka-kartalarda sodda tushuntiradi, loyihadagi qamrov maqsadi 2033-yilgacha 61% dan 75% gacha.",
-    "format": "carousel",
-    "source_urls": [
-      "https://tafs.uz/en/2026/12/11/uzbekistan-proposes-introducing-unemployment-insurance-from-2031"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "time": "09:00",
-    "category": "news",
-    "topic": "EUROASIA Insurance: 9 oyda yig‘ilgan mukofotlar 46% oshdi",
-    "angle": "Bozor yangiligi sifatida, tavsiya emas: 230,2 mlrd so‘mdan 335,5 mlrd so‘mga o‘sish, bozor bo‘yicha o‘rtacha o‘sish esa 27,3%, manba kompaniya press-relizi ekani aniq ko‘rsatiladi.",
-    "format": "video_carousel",
-    "source_urls": [
-      "https://www.uzdaily.uz/ru/euroasia-insurance-5-e-mesto-v-reitinge-nadiozhnosti-napp-i-rost-premii-na-46-za-deviat-mesiatsev-2026-goda/",
-      "https://www.uzdaily.uz/ru/strakhovye-premii-v-uzbekistane-vyrosli-na-273-za-9-mesiatsev/"
-    ]
-  },
-  {
-    "date": "2026-12-23",
-    "time": "19:00",
-    "category": "literacy",
-    "topic": "Yo‘lda g‘ildirak chiqib ketib Nexia-2 ni urdi: OSAGO zararni qoplaydimi?",
-    "angle": "Real holat va 'siz uchun nimani anglatadi' hook: haydovchi nima qilishi kerakligini bosqichma-bosqich ko‘rsatadi, 2026-yildan majburiy avtosug‘urta to‘lov limiti 80 mln so‘mga oshganini eslatadi va natijani kafolatlamaydi.",
-    "format": "reel",
-    "source_urls": [
-      "https://zamin.uz/uz/jamiyat/229103-yol-ortasida-sayr-qilgan-gildirak-neksiya-ni-pachoq-qildi-sugurta-zararni-qoplaydimi.html"
-    ]
-  },
-  {
-    "date": "2026-12-24",
-    "time": "09:00",
-    "category": "regulation",
-    "topic": "Tadbirkor va o‘zini o‘zi band qilganlar uchun majburiy ijtimoiy sug‘urta taklifi",
-    "angle": "Kimlarga tegishli bo‘lishi: yakka tartibdagi tadbirkorlar, o‘zini o‘zi band qilganlar va O‘zbekistonda ishlayotgan chet elliklar, mehnat muhojirlari uchun esa ixtiyoriy qoladi, bu hali qonun emas, loyiha.",
-    "format": "video_carousel",
-    "source_urls": [
-      "https://tafs.uz/en/2026/12/01/uzbekistan-proposes-extending-mandatory-social-insurance-to-individual-entrepreneurs-and-self-employed-persons"
-    ]
-  },
-  {
-    "date": "2026-12-24",
-    "time": "19:00",
-    "category": "literacy",
-    "topic": "Polis olishdan oldin beriladigan 5 ta savol",
-    "angle": "Limit, istisnolar, franshiza, ariza berish muddati va polis haqiqiyligini tekshirish: har bir savol uchun bitta karta, hech qaysi kompaniyani tavsiya qilmasdan umumiy maslahat.",
-    "format": "carousel",
-    "source_urls": []
-  },
-  {
-    "date": "2026-12-25",
-    "time": "09:00",
-    "category": "news",
-    "topic": "O‘zbekiston va Iordaniya eksport kreditlarini sug‘urtalashni muhokama qildi",
-    "angle": "Mutaxassislar uchun: eksport kreditini sug‘urtalash Iordaniya bozoriga chiqayotgan o‘zbek eksportchilarining xatarini qanday kamaytirishi mumkin.",
-    "format": "video_carousel",
-    "source_urls": [
-      "https://www.trend.az/casia/uzbekistan/4255454.html"
-    ]
-  },
-  {
-    "date": "2026-12-25",
-    "time": "19:00",
-    "category": "literacy",
-    "topic": "Sug‘urtaga to‘langan 100 so‘mning qanchasi qaytadi?",
-    "angle": "Raqamli hook: 9 oyda to‘lovlar mukofotlarning 25,8% ini tashkil qildi va 68,3% o‘sdi, sug‘urtachini tanlashda faqat narxga emas, to‘lov darajasiga ham qarashni o‘rgatadi.",
-    "format": "reel",
-    "source_urls": [
-      "https://www.uzdaily.uz/ru/strakhovye-premii-v-uzbekistane-vyrosli-na-273-za-9-mesiatsev/"
-    ]
-  },
-  {
-    "date": "2026-12-26",
-    "time": "09:00",
-    "category": "regulation",
-    "topic": "Tibbiyot xodimlari uchun majburiy sug‘urta 2027-yil sentyabrdan",
-    "angle": "Shifokor va hamshiralar uchun nima o‘zgaradi: sug‘urta majburiy bo‘lishi va uni ish beruvchi to‘lashi rejalashtirilgan, sarlavhada 277 mlrd so‘mlik qo‘llab-quvvatlash ham tilga olingan.",
-    "format": "video_carousel",
-    "source_urls": [
-      "https://uz.kursiv.media/2026-12-10/strahovanie-medikov/"
-    ]
-  },
-  {
-    "date": "2026-12-26",
-    "time": "19:00",
-    "category": "stats",
-    "topic": "9 oyda sug‘urta mukofotlari 12,5 trln so‘mga yetdi",
-    "angle": "Bitta kuchli raqam: bir yil oldingi 9,8 trln so‘mga nisbatan +27,3%, bozor qanchalik tez o‘sayotganini bir qarashda ko‘rsatadi.",
-    "format": "single",
-    "source_urls": [
-      "https://www.uzdaily.uz/ru/strakhovye-premii-v-uzbekistane-vyrosli-na-273-za-9-mesiatsev/"
-    ]
-  },
-  {
-    "date": "2026-12-27",
-    "time": "09:00",
-    "category": "news",
-    "topic": "S&P Apex Insurance reytingini BB+ ga ko‘tardi",
-    "angle": "Moliyaviy barqarorlik reytingi nima ekanini qisqa tushuntiradi: 'BB' dan 'BB+' ga, prognoz barqaror, reklama emas, faqat yangilik.",
-    "format": "video_carousel",
-    "source_urls": [
-      "https://www.interfax.ru/business/1133796"
-    ]
-  },
-  {
-    "date": "2026-12-27",
-    "time": "19:00",
-    "category": "stats",
-    "topic": "Har bir aholiga 315 300 so‘mlik sug‘urta mukofoti",
-    "angle": "Shaxsiylashtirilgan raqam: 9 oyda aholi jon boshiga 315 300 so‘m mukofot to‘g‘ri keldi, tuzilgan shartnomalar soni 9,0 mln dan 9,6 mln ga (+6,7%) oshdi.",
-    "format": "single",
-    "source_urls": [
-      "https://www.uzdaily.uz/ru/strakhovye-premii-v-uzbekistane-vyrosli-na-273-za-9-mesiatsev/"
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "time": "12:00",
-    "category": "literacy",
-    "format": "reel",
-    "trend": true,
-    "topic": "2 500 so'mlik kolbasa va 'arzon' sug'urta",
-    "angle": "Light, funny 'too cheap to be true' Reel: read what's inside both. 3 things to check in a policy before buying the cheapest one.",
-    "source_urls": [
-      "https://zamin.uz/"
-    ],
-    "brief": "TREND: Videos of 2,500 so'm sausages back on sale in Tashkent started a heated public debate about what is inside them and whether they are safe (reported by Zamin, Dec 2026). Do NOT state any facts about the sausages' ingredients, makers or safety; only use the 'too cheap to be true' theme and the debate itself.\nReel idea: Hook '2 500 so'mlik kolbasa va arzon sug'urta: ikkalasida ham ichida nima borligini o'qing'. Then 3 things to check in a policy before buying the cheapest one (e.g. what is covered and what is excluded; the payout limit and deductible/franchise; the insurer's licence and how claims are paid). Light humour, no attacks on any company or seller. Footage: shop shelves, price tags, magnifying glass on documents, hands reading a contract. The FIRST scene and the cover show a real, appetizing photo of sausage (beef/halal-looking, never pork) with the hook text. No pork imagery.\nSources: zamin.uz (trend report)",
-    "images": [
-      {
-        "scene": 0,
-        "source": "pixabay:sausages|beef sausage|grilled sausages|sausage",
-        "cover": true,
-        "note": "This scene is ABOUT sausages, so a sausage photo is exactly what we want. Pick the most appetizing, sharp photo of sausages (on a plate, grill or board). Reject only bacon, ham, pork cuts, beer or alcohol in the shot, or people."
-      }
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "time": "15:00",
-    "category": "literacy",
-    "format": "reel",
-    "trend": true,
-    "topic": "Grossmeyster 5 yurish oldinni o'ylaydi. Siz-chi?",
-    "angle": "Chessboard Reel: each piece is a risk (car, home, health, travel); the final move is a policy that protects the king (the family). Congratulate Nodirbek Abdusattorov on his Speed Chess Championship run.",
-    "source_urls": [
-      "https://www.chess.com/news/view/2026-speed-chess-championship-r16-carlsen-movahed-abdusattorov-keymer",
-      "https://www.gazeta.uz/"
-    ],
-    "brief": "TREND: Uzbek grandmaster Nodirbek Abdusattorov reached the quarter-final of the 2026 Speed Chess Championship (chess.com) and played Magnus Carlsen there on Dec 19, 2026, losing the match (reported by Gazeta). Chess is a big national-pride topic in Uzbekistan. Do not state scores or other details beyond this.\nReel idea: Hook 'Grossmeyster 5 yurish oldinni o'ylaydi. Siz-chi?'. Scenes: chess pieces as risks - car (avtomobil), home (uy), health (sog'liq), travel (sayohat); final move: an insurance policy protecting the king = your family. One scene congratulates Nodirbek on reaching the quarter-final ('Nodirbek, ajoyib natija uchun rahmat!' style), that scene (its text must contain the word 'Nodirbek') shows a freely licensed photo of him with credit; it must be a pure congratulation and must not mention insurance, so it never looks like he endorses the channel. Footage: chessboards, chess pieces close-up, hands moving pieces.\nSources: chess.com Speed Chess Championship 2026 round of 16 report; Gazeta (Dec 19 match report)",
-    "images": [
-      {
-        "match": "Nodirbek",
-        "source": "commons:Nodirbek Abdusattorov",
-        "person": "Nodirbek Abdusattorov",
-        "cover": true
-      }
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "time": "21:00",
-    "category": "literacy",
-    "topic": "4-week winter break for schools, colleges and universities",
-    "angle": "Hook: \"28 kun ta'til. Uy kimga qoladi?\" Scenes: 1) Katta raqamlar: \"21-dekabr → 17-yanvar. 28 kun.\" 2) \"3 kunda 108 140 talaba Toshkentdan uyiga jo'nadi\" (manba: Transport vazirligi). 3) \"Bolalar uyda — xavf ham uyda\": dazmol, isitgich, ochiq jo'mrak; yengil hazil: uyni \"qo'riqlayotgan\" bola telefonda o'ynab o'tiribdi. 4) \"Uy sug'urtasi bo'lsa — shartnomani oching: yong'in va suv bosishi qoplanadimi? Istisnolar qaysi?\" 5) \"Yo'lga chiqqan talaba: pasport nusxasi telefonda, pul faqat rasmiy ilovada.\" Saboq: ta'til — dam olish vaqti, lekin uy xavfsizligi va polis shartlarini tekshirish ham shu vaqtda. Ta'til sababi (gaz tanqisligi) haqida gapirilmaydi, faqat \"ta'til\" deyiladi.",
-    "format": "reel",
-    "source_urls": [
-      "https://daryo.uz/ru/2026/12/17/v-uzbekistane-izmenili-dati-zimnix-kanikul-dlya-shkolnikov-i-studentov/",
-      "https://uznews.uz/ru/news/115073",
-      "https://daryo.uz/2026/12/20/uch-kunda-toshkentdan-hududlarga-100-mingdan-ortiq-talaba-yetkazildi/"
-    ],
-    "trend": true,
-    "brief": "TREND: Order No. 128 of the Minister of Education and Science, dated December 16, 2026, sets winter break for all schools, colleges and universities from December 21, 2026 to January 17, 2027; students were previously due to start on December 28. The Ministry of Transport reported on December 20 that from December 17–19, 204,954 passengers left Tashkent for the regions, 108,140 of them students; students get 50% off some fast trains and flights until around January 20–21.\nSources: https://daryo.uz/ru/2026/12/17/v-uzbekistane-izmenili-dati-zimnix-kanikul-dlya-shkolnikov-i-studentov/, https://uznews.uz/ru/news/115073, https://daryo.uz/2026/12/20/uch-kunda-toshkentdan-hududlarga-100-mingdan-ortiq-talaba-yetkazildi/\nReel idea: Hook: \"28 kun ta'til. Uy kimga qoladi?\" Scenes: 1) Katta raqamlar: \"21-dekabr → 17-yanvar. 28 kun.\" 2) \"3 kunda 108 140 talaba Toshkentdan uyiga jo'nadi\" (manba: Transport vazirligi). 3) \"Bolalar uyda — xavf ham uyda\": dazmol, isitgich, ochiq jo'mrak; yengil hazil: uyni \"qo'riqlayotgan\" bola telefonda o'ynab o'tiribdi. 4) \"Uy sug'urtasi bo'lsa — shartnomani oching: yong'in va suv bosishi qoplanadimi? Istisnolar qaysi?\" 5) \"Yo'lga chiqqan talaba: pasport nusxasi telefonda, pul faqat rasmiy ilovada.\" Saboq: ta'til — dam olish vaqti, lekin uy xavfsizligi va polis shartlarini tekshirish ham shu vaqtda. Ta'til sababi (gaz tanqisligi) haqida gapirilmaydi, faqat \"ta'til\" deyiladi."
-  },
-  {
-    "time": "09:00",
-    "category": "literacy",
-    "topic": "Mashinangiz shunchaki turgan edi...",
-    "angle": "Parked car damaged overnight: who pays, 3 steps",
-    "brief": "SCRIPT FROM THE CHANNEL OWNER. Follow it closely: use these on-screen texts (Uzbek Latin, keep the wording, fix only obvious typos, mark 1-3 key words per scene with *asterisks*), this order of scenes and this caption. Use exactly the hashtags given (as the hashtags list, not inside the caption). Remove any [telefon / havola] or [havola] placeholder. The facts in this script were checked by the channel owner, who follows the news: do not reject it for missing source links, and do not add any new facts, numbers or claims. VISUALS: no people's faces at all - replace every shot of a person with an object or place shot (cars, road, window, objects, hands at most). Each scene 3-5 seconds.\n\nScenes:\n1. Calm morning, parked cars on a quiet residential street (no people). Text: \"Mashinangiz shunchaki turgan edi. Ertalab chiqsangiz, mana bu 😳\"\n2. Close-up of a dented car door / damaged parked car. Text: \"Kechasi kimdir urib ketibdi\"\n3. Car keys / documents on a desk. Text: \"Kim to'laydi? 3 qadam:\"\n4. Text: \"1. Hech narsani qo'zg'atmang, YPX ga va sug'urtachiga xabar bering\"\n5. Phone taking a photo of a car / security camera. Text: \"2. Suratga oling, kamera yozuvlarini so'rang\"\n6. Text: \"3. Aybdorning OSAGO'si to'laydi. Aybdor topilmasa, sizni KASKO qutqaradi\"\n7. End card: \"Sug'urta Olami: siz yo'qligingizda ham\"\nCaption: Kecha Toshkentdagi avariyada yo'l chetida turgan 8 ga yaqin mashina zarar ko'rdi. Egalari hatto rulda ham emas edi. Mashinangiz turgan joyda zarar ko'rsa nima qilish kerakligini saqlab qo'ying 👇\nHashtags: #avariya #toshkent #osago #kasko #mashina #sugurta #sugurtaolami\nDo not mention a \"race\" (not confirmed by police). Do not mention injured people.",
-    "images": [
-      {
-        "scene": 0,
-        "source": "pixabay:parking lot cars|car parking lot|parked cars night|cars parked",
-        "note": "Modern cars standing in a parking lot or along a street (no snow). Reject people's faces, foreign banknotes, alcohol, old/vintage cars, and foreign-looking old towns (Latin American, European colonial streets).",
-        "cover": true
-      },
-      {
-        "match": "urib",
-        "source": "pixabay:crashed car|car accident|wrecked car|car crash damage",
-        "note": "This scene is ABOUT a damaged car: a crushed bumper, smashed door or obvious dent must be clearly visible at first glance. Reject shiny undamaged surfaces and reflections. No injured people. Reject people's faces, foreign banknotes, alcohol, old/vintage cars, and foreign-looking old towns (Latin American, European colonial streets)."
-      },
-      {
-        "match": "Suratga",
-        "source": "pixabay:security camera|cctv camera|surveillance camera",
-        "note": "A security / CCTV camera. Reject people's faces, foreign banknotes, alcohol, old/vintage cars, and foreign-looking old towns (Latin American, European colonial streets)."
-      }
-    ],
-    "date": "2026-12-22",
-    "format": "reel",
-    "source_urls": [],
-    "trend": true,
-    "owner": true
-  },
-  {
-    "time": "12:00",
-    "category": "literacy",
-    "topic": "Bugundan kunlar uzaya boshlaydi",
-    "angle": "Winter solstice: warm, hopeful 8-10 s Reel",
-    "brief": "SCRIPT FROM THE CHANNEL OWNER. Follow it closely: use these on-screen texts (Uzbek Latin, keep the wording, fix only obvious typos, mark 1-3 key words per scene with *asterisks*), this order of scenes and this caption. Use exactly the hashtags given (as the hashtags list, not inside the caption). Remove any [telefon / havola] or [havola] placeholder. The facts in this script were checked by the channel owner, who follows the news: do not reject it for missing source links, and do not add any new facts, numbers or claims. VISUALS: no people's faces at all - replace every shot of a person with an object or place shot (cars, road, window, objects, hands at most). Each scene 3-5 seconds.\n\nShort Reel, 8-10 seconds in total, 3 scenes:\n1. Dark window or night street with a single lamp. Text: \"21-dekabr: yilning eng uzun tuni\"\n2. Sunrise timelapse or a room getting brighter. Text: \"Bugundan har kuni biroz yorug'roq\"\n3. End card: \"Qorong'u kunlarda ham yoningizdamiz. Sug'urta Olami\"\nCaption: Eng uzun tun ortda. 22-dekabrdan kunlar uzaya boshlaydi ☀ Qish hali davom etadi, lekin yorug' kunlar yaqin. Yaqinlaringizga ham iliq so'z yuboring 🤍\nHashtags: #qish #yorugkun #motivatsiya #toshkent #sugurtaolami\nHook (first scene / cover feel): Yilning eng uzun tuni ortda qoldi 🌅",
-    "date": "2026-12-22",
-    "format": "reel",
-    "source_urls": [],
-    "trend": true,
-    "owner": true
-  },
-  {
-    "time": "16:00",
-    "category": "literacy",
-    "topic": "−15°C da mashina o't olmayaptimi?",
-    "angle": "4 cold-weather car tips + roadside assistance",
-    "brief": "SCRIPT FROM THE CHANNEL OWNER. Follow it closely: use these on-screen texts (Uzbek Latin, keep the wording, fix only obvious typos, mark 1-3 key words per scene with *asterisks*), this order of scenes and this caption. Use exactly the hashtags given (as the hashtags list, not inside the caption). Remove any [telefon / havola] or [havola] placeholder. The facts in this script were checked by the channel owner, who follows the news: do not reject it for missing source links, and do not add any new facts, numbers or claims. VISUALS: no people's faces at all - replace every shot of a person with an object or place shot (cars, road, window, objects, hands at most). Each scene 3-5 seconds.\n\nScenes:\n1. Frosted car windscreen close-up. Text: \"Ertaga −15°C. Mashinangiz ertalab o't oladimi? 🥶 4 ta maslahat\"\n2. Car battery. Text: \"1. Akkumulyatorni tekshiring: 3 yildan eski bo'lsa, xavf bor\"\n3. Fuel pump nozzle / fuel gauge. Text: \"2. Kechqurun bakni to'ldirib qo'ying\"\n4. Icy windshield being scraped. Text: \"3. Oynani qaynoq suv bilan eritmang, yorilib ketadi\"\n5. Car interior / handbrake. Text: \"4. Qo'l tormozini kechasi tortib qo'ymang, muzlab qoladi\"\n6. Tow truck or snowy road. End card: \"Evakuator va yo'lda yordam: polisingizda bormi? Sug'urta Olami\"\nCaption: 23–25-dekabr kunlari ba'zi hududlarda kechasi −15…−20°C gacha sovuq kutilmoqda. Ertalabki stressdan qochish uchun bu 4 maslahatni saqlab qo'ying va haydovchi do'stlaringizga yuboring 🚗\nHashtags: #sovuq #qish #mashina #akkumulyator #haydovchi #sugurtaolami",
-    "date": "2026-12-22",
-    "format": "reel",
-    "source_urls": [],
-    "trend": true,
-    "owner": true,
-    "images": [
-      {
-        "scene": 0,
-        "source": "pixabay:car covered in snow|snow covered car|car in snow|winter car",
-        "note": "A car covered with snow or frost in winter. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic.",
-        "cover": true
-      },
-      {
-        "scene": 1,
-        "source": "pixabay:car battery|jumper cables|car engine",
-        "note": "A car battery, jumper cables or engine bay. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
-      },
-      {
-        "scene": 2,
-        "source": "pixabay:fuel pump|petrol station|gas station nozzle|fuel gauge",
-        "note": "Fuel nozzle, petrol pump or fuel gauge. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
-      },
-      {
-        "scene": 3,
-        "source": "pixabay:ice crystals glass|frozen window|frost window|ice windshield",
-        "note": "Ice or frost on glass / a car window. Must look frozen, not rain. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
-      },
-      {
-        "scene": 4,
-        "source": "pixabay:handbrake|car interior|parking brake|gear stick",
-        "note": "Car interior, handbrake or gear lever. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
-      }
-    ]
-  },
-  {
-    "time": "18:30",
-    "category": "literacy",
-    "topic": "Gripp mavsumi: 4 odat",
-    "angle": "4 simple flu-season habits, general advice only",
-    "brief": "SCRIPT FROM THE CHANNEL OWNER. Follow it closely: use these on-screen texts (Uzbek Latin, keep the wording, fix only obvious typos, mark 1-3 key words per scene with *asterisks*), this order of scenes and this caption. Use exactly the hashtags given (as the hashtags list, not inside the caption). Remove any [telefon / havola] or [havola] placeholder. The facts in this script were checked by the channel owner, who follows the news: do not reject it for missing source links, and do not add any new facts, numbers or claims. VISUALS: no people's faces at all - replace every shot of a person with an object or place shot (cars, road, window, objects, hands at most). Each scene 3-5 seconds.\n\nScenes (general health habits only, not medical advice):\n1. Tissues box / thermometer / warm tea (no people). Text: \"Qo'shni Qirg'izistonda gripp sabab ta'til e'lon qilinmoqda. Siz tayyormisiz? 🤧 4 ta oddiy odat\"\n2. Hands washing with soap under a tap. Text: \"1. Qo'lni tez-tez yuving\"\n3. Open window, fresh air. Text: \"2. Xonani har kuni shamollating\"\n4. Thermometer / cosy bed. Text: \"3. Isitma bo'lsa, uyda qoling\"\n5. Pills / medicine box. Text: \"4. Antibiotikni o'zingizcha ichmang\"\n6. End card: \"Shifokor xarajatlari kutilmaganda keladi. Tibbiy sug'urta haqida o'ylab ko'ring. Sug'urta Olami\"\nCaption: Qishda O'RVI va gripp ko'payadi. Bu 4 odat oilangizni himoya qiladi 👨‍👩‍👧 Kasal bo'lsangiz, shifokorga murojaat qiling.\nHashtags: #gripp #orvi #salomatlik #qish #tibbiysugurta #sugurtaolami",
-    "date": "2026-12-22",
-    "format": "reel",
-    "source_urls": [],
-    "trend": true,
-    "owner": true,
-    "images": [
-      {
-        "scene": 0,
-        "source": "pixabay:thermometer tea|cold flu tea|tissues thermometer|thermometer|herbal tea",
-        "note": "Cold and flu season objects: thermometer, tissues, hot tea, lemon. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic.",
-        "cover": true
-      },
-      {
-        "scene": 4,
-        "source": "pixabay:pills|tablets|medicine pills|blister pack",
-        "note": "Pills or tablets in a pack. Not a syringe. Reject only people's faces, foreign banknotes, alcohol, or anything off-topic."
-      }
-    ]
-  },
-  {
-    "date": "2026-12-21",
-    "time": "23:30",
-    "category": "literacy",
-    "format": "reel",
-    "trend": true,
-    "owner": true,
-    "topic": "Tabriklaymiz: Javohir Sindarov Speed Chess yarim finalida",
-    "angle": "Congratulate Sindarov, then: champions plan ahead, so should you",
-    "source_urls": [],
-    "brief": "PREPARED IN ADVANCE: this Reel is published ONLY after Javokhir Sindarov's win over Alireza Firouzja is confirmed, so write it as a congratulation on a win that has happened. Do NOT give a score or any detail of the games (unknown in advance). Facts you may use: Javokhir (Javohir) Sindarov, Uzbek grandmaster and the 19th world chess champion, beat Alireza Firouzja in the quarterfinal of Chess.com's Speed Chess Championship 2026 (night of 21-22 December, online) and goes to the semifinal (semifinals and final in London, February 2027). Sources: https://uza.uz/uz/posts/speed-chess-chorak-finalida-sindarov-bugun-firuzzha-bilan-kuch-sinashadi_961666 , https://zamin.uz/en/sport/230062-javohir-sindarov-defeated-another-chess-giant-at-the-speed-chess-championship.html\nRULES: Scene 1 is ONLY the congratulation (his name, 'Tabriklaymiz!', semifinal) with no mention of insurance, so it never looks like he endorses us. The insurance lesson starts in a separate scene and must not mention him: champions think several moves ahead -> in life too, plan ahead for risks (car, home, health, travel) -> a policy is the move made in advance. End card: 'Sug'urta Olami' + follow. 4-5 scenes, 3-5 s each, on-screen texts in Uzbek Latin. Caption: short congratulation first (no insurance in the first paragraph), then the lesson, then a question to followers. Hashtags: #Sindarov #shaxmat #SpeedChess #Ozbekiston #sugurta #sugurtaolami. No people other than Sindarov's photo; other scenes: chess pieces and boards only. Do NOT use the word 'Rahmat' (no thanking) anywhere in the congratulation.",
-    "condition": "Javokhir Sindarov won his Speed Chess Championship 2026 quarterfinal match against Alireza Firouzja (played 21-22 December 2026)",
-    "not_before": "2026-12-22T00:30",
-    "deadline": "2026-12-22T12:00",
-    "images": [
-      {
-        "match": "Sindarov",
-        "source": "commons:Javokhir Sindarov|Sindarov chess|Javokhir Sindarov 2025|Sindarov",
-        "person": "Javokhir Sindarov",
-        "cover": true,
-        "note": "Pick a photo whose file name names Javokhir Sindarov (the files are search results for him). A clear, well-lit portrait or him at the board. Freely licensed only."
-      },
-      {
-        "match": "Chempionlar",
-        "source": "pixabay:chess knight|chess pieces|chess",
-        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
-      },
-      {
-        "match": "Hayotda",
-        "source": "pixabay:chessboard game|chess board|chess strategy",
-        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
-      },
-      {
-        "match": "polisi",
-        "source": "pixabay:chess king|checkmate|chess king piece",
-        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
-      },
-      {
-        "match": "Olami",
-        "source": "pixabay:chess pieces dark|chess pawn|chess",
-        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
-      }
-    ],
-    "status": "posted",
-    "evidence": "Result confirmed by the channel owner on 2026-12-22 (Sindarov won)"
-  },
-  {
-    "date": "2026-12-21",
-    "time": "23:31",
-    "category": "literacy",
-    "format": "reel",
-    "trend": true,
-    "owner": true,
-    "topic": "Faxrlanamiz: Javohir Sindarov Speed Chess chorak finalida",
-    "angle": "Proud of Sindarov for reaching the quarterfinal; champions plan ahead, so should you",
-    "source_urls": [],
-    "brief": "PREPARED IN ADVANCE: this Reel is published ONLY if Javokhir Sindarov's quarterfinal against Alireza Firouzja ended in a loss. Write a warm, proud congratulation on reaching the quarterfinal (top 8 of the world's best speed chess players) - never mention the loss or the opponent winning, no sadness. Do NOT give a score or any detail of the games (unknown in advance). Facts you may use: Javokhir (Javohir) Sindarov, Uzbek grandmaster and the 19th world chess champion, reached the quarterfinal of Chess.com's Speed Chess Championship 2026 (top 8), after beating Fabiano Caruana 13.5-8.5 in the round of 16; quarterfinal played on the night of 21-22 December, online. Sources: https://uza.uz/uz/posts/speed-chess-chorak-finalida-sindarov-bugun-firuzzha-bilan-kuch-sinashadi_961666 , https://zamin.uz/en/sport/230062-javohir-sindarov-defeated-another-chess-giant-at-the-speed-chess-championship.html\nRULES: Scene 1 is ONLY the congratulation (his name, 'Faxrlanamiz!' or 'Tabriklaymiz!', top 8 / chorak final) with no mention of insurance, so it never looks like he endorses us. The insurance lesson starts in a separate scene and must not mention him: champions think several moves ahead -> in life too, plan ahead for risks (car, home, health, travel) -> a policy is the move made in advance. End card: 'Sug'urta Olami' + follow. 4-5 scenes, 3-5 s each, on-screen texts in Uzbek Latin. Caption: short congratulation first (no insurance in the first paragraph), then the lesson, then a question to followers. Hashtags: #Sindarov #shaxmat #SpeedChess #Ozbekiston #sugurta #sugurtaolami. No people other than Sindarov's photo; other scenes: chess pieces and boards only. Do NOT use the word 'Rahmat' (no thanking) anywhere in the congratulation.",
-    "condition": "Javokhir Sindarov lost his Speed Chess Championship 2026 quarterfinal match against Alireza Firouzja (played 21-22 December 2026)",
-    "not_before": "2026-12-22T00:30",
-    "deadline": "2026-12-22T12:00",
-    "images": [
-      {
-        "match": "Sindarov",
-        "source": "commons:Javokhir Sindarov|Sindarov chess|Javokhir Sindarov 2025|Sindarov",
-        "person": "Javokhir Sindarov",
-        "cover": true,
-        "note": "Pick a photo whose file name names Javokhir Sindarov (the files are search results for him). A clear, well-lit portrait or him at the board. Freely licensed only."
-      },
-      {
-        "match": "Chempionlar",
-        "source": "pixabay:chess knight|chess pieces|chess",
-        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
-      },
-      {
-        "match": "Hayotda",
-        "source": "pixabay:chessboard game|chess board|chess strategy",
-        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
-      },
-      {
-        "match": "polisi",
-        "source": "pixabay:chess king|checkmate|chess king piece",
-        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
-      },
-      {
-        "match": "Olami",
-        "source": "pixabay:chess pieces dark|chess pawn|chess",
-        "note": "Chess pieces or a chessboard only; no people, no faces. Sharp and eye-catching."
-      }
-    ],
-    "status": "cancelled",
-    "evidence": "Sindarov won (confirmed by the channel owner); win version published"
-  },
-  {
-    "date": "2026-12-23",
-    "time": "12:00",
-    "category": "literacy",
-    "topic": "New Year tree online prepayment scam",
-    "angle": "Hook: \"Archa rasmda chiroyli edi...\" Format: a funny \"kutilgan\" (a big lush tree) vs \"haqiqat\" (a blocked chat) skit, with no real accounts or people named. Scenes: (1) 278,3 mlrd so'm: firibgarlar 1-yanvar–1-oktabr 2026 oralig'ida shuncha zarar yetkazdi (Markaziy bank). (2) Sotuvchi archani faqat rasmda ko'rsatadi, jonli ko'rsatmaydi va 100% oldindan to'lov so'raydi. (3) To'ladingiz → bloklandingiz 🎄❌. (4) Qoida: tovarni ko'rmasdan to'liq to'lamang; noma'lum ilova yoki havolani o'rnatmang (eng ko'p uchragan sxema: telefonga zararli dastur, 18 800 holat). Lesson: Pulni o'zingiz o'tkazsangiz, uni qaytarish juda qiyin. Polis yoki karta himoyangiz bo'lsa, shartlarini o'qing: nima qoplanadi, nima yo'q.",
-    "format": "reel",
-    "source_urls": [
-      "https://www.gazeta.uz/ru/2026/12/18/new-year-scam/",
-      "https://podrobno.uz/cat/obchestvo/ostorozhno-elki-uzbekistantsev-predupredili-o-vozmozhnom-novogodnem-moshennichestve",
-      "https://www.uzdaily.uz/ru/moshenniki-nanesli-ushcherb-v-uzbekistane-na-278-mlrd-sumov/"
-    ],
-    "trend": true,
-    "brief": "TREND: On 18 Dec 2026 gazeta.uz reported New Year scammers cheating people on social media: in one case a Telegram \"manager\" refused to show the tree in person, sent only photos, and the victim was blocked after transferring money. On 23 Nov 2026 podrobno.uz noted complaints about artificial-tree sellers demanding full prepayment. The Central Bank (via uzdaily.uz, 16 Nov 2026) reported fraud losses of 278.3 billion so'm from 1 January to 1 October 2026, with 113.1 billion so'm blocked through quick action; the most common scheme was malware on phones (18,800 cases, over 79.3 billion so'm in losses).\nSources: https://www.gazeta.uz/ru/2026/12/18/new-year-scam/, https://podrobno.uz/cat/obchestvo/ostorozhno-elki-uzbekistantsev-predupredili-o-vozmozhnom-novogodnem-moshennichestve, https://www.uzdaily.uz/ru/moshenniki-nanesli-ushcherb-v-uzbekistane-na-278-mlrd-sumov/\nReel idea: Hook: \"Archa rasmda chiroyli edi...\" Format: a funny \"kutilgan\" (a big lush tree) vs \"haqiqat\" (a blocked chat) skit, with no real accounts or people named. Scenes: (1) 278,3 mlrd so'm: firibgarlar 1-yanvar–1-oktabr 2026 oralig'ida shuncha zarar yetkazdi (Markaziy bank). (2) Sotuvchi archani faqat rasmda ko'rsatadi, jonli ko'rsatmaydi va 100% oldindan to'lov so'raydi. (3) To'ladingiz → bloklandingiz 🎄❌. (4) Qoida: tovarni ko'rmasdan to'liq to'lamang; noma'lum ilova yoki havolani o'rnatmang (eng ko'p uchragan sxema: telefonga zararli dastur, 18 800 holat). Lesson: Pulni o'zingiz o'tkazsangiz, uni qaytarish juda qiyin. Polis yoki karta himoyangiz bo'lsa, shartlarini o'qing: nima qoplanadi, nima yo'q."
-  },
-  {
-    "date": "2026-12-23",
-    "time": "15:00",
-    "category": "literacy",
-    "topic": "Ice and frost to −20°C, 23–26 December",
-    "angle": "Hook: \"Muz — eng ayyor 'yo'lovchi'\". This is a new angle (ice and policy fine print) that doesn't repeat the earlier car-cold posts. Scenes: (1) 23–26-dekabr: ayrim yo'llarda gololed, kechasi −20°C gacha (Qoraqalpog'iston, Xorazm; Uzgidromet). (2) Haydovchiga: masofani oshiring, keskin tormoz bermang. (3) Majburiy avtosug'urta boshqalarga yetkazilgan zararni qoplaydi; o'z mashinangiz uchun ixtiyoriy KASKO kerak. (4) Piyodaga: muzda yiqilish ham kutilmagan xarajat, shuning uchun baxtsiz hodisa yoki tibbiy polisingiz nimani qoplashini tekshiring. Lesson: Polis muddati Yangi yil ta'tilida tugab qolmaganmi? Bugun tekshiring. Before posting: the OSAGO/KASKO distinction is general knowledge, not from the given sources, so verify the wording against current law or regulator materials.",
-    "format": "reel",
-    "source_urls": [
-      "https://nuz.uz/2026/12/21/morozy-do-%E2%88%9220-gradusov-i-sneg-kakoj-budet-pogoda-v-uzbekistane-na-etoj-nedele/",
-      "https://airpress.kz/travel/uzbekistan-morozy-20-gradusov-gololed/"
-    ],
-    "trend": true,
-    "brief": "TREND: Per nuz.uz (21 Dec 2026), cold, humid air from the Urals moves into Uzbekistan from 21 December; by midweek night temperatures drop to −20°C in the north and −10°C in Tashkent. Uzhydromet (via airpress.kz) expects severe frost and ice on some roads from 23 to 26 December, with Karakalpakstan and Khorezm coldest: −15 to −20°C at night and −5 to −10°C during the day.\nSources: https://nuz.uz/2026/12/21/morozy-do-%E2%88%9220-gradusov-i-sneg-kakoj-budet-pogoda-v-uzbekistane-na-etoj-nedele/, https://airpress.kz/travel/uzbekistan-morozy-20-gradusov-gololed/\nReel idea: Hook: \"Muz — eng ayyor 'yo'lovchi'\". This is a new angle (ice and policy fine print) that doesn't repeat the earlier car-cold posts. Scenes: (1) 23–26-dekabr: ayrim yo'llarda gololed, kechasi −20°C gacha (Qoraqalpog'iston, Xorazm; Uzgidromet). (2) Haydovchiga: masofani oshiring, keskin tormoz bermang. (3) Majburiy avtosug'urta boshqalarga yetkazilgan zararni qoplaydi; o'z mashinangiz uchun ixtiyoriy KASKO kerak. (4) Piyodaga: muzda yiqilish ham kutilmagan xarajat, shuning uchun baxtsiz hodisa yoki tibbiy polisingiz nimani qoplashini tekshiring. Lesson: Polis muddati Yangi yil ta'tilida tugab qolmaganmi? Bugun tekshiring. Before posting: the OSAGO/KASKO distinction is general knowledge, not from the given sources, so verify the wording against current law or regulator materials."
-  },
-  {
-    "date": "2026-12-23",
-    "time": "21:00",
-    "category": "literacy",
-    "topic": "Draft law: 5 paid days of leave for new fathers",
-    "angle": "Hook: \"Dada, 5 kun yetadimi? 👶\" Use an illustration only, no real faces. Scenes: (1) 5 kun: farzandli bo'lgan otalarga haq to'lanadigan ta'til. Qonun loyihasi Senatda 22-dekabr kuni muhokama qilindi (hali kuchga kirmagan). (2) Humour: 1-kun: tagliklar. 2-kun: tagliklar. 3-kun... yana tagliklar. (3) Ta'til 5 kun, mas'uliyat esa 18+ yil. (4) Oila himoyasi uchun 3 savol: tibbiy polisingiz chaqaloqni qamrab oladimi? Oila boquvchisi hayot sug'urtasiga egami? Bir necha oylik \"qora kun\" jamg'armasi bormi? Lesson: Polis shartlarini tug'ruqdan oldin o'qing: kutish davrlari va istisnolarni tekshiring.",
-    "format": "reel",
-    "source_urls": [
-      "https://zamin.uz/uz/ozbekiston/230525-ozbekistonda-farzandli-bolgan-otalarga-5-kunlik-tatil-beriladi.html"
-    ],
-    "trend": true,
-    "brief": "TREND: According to zamin.uz (22 Dec 2026), a draft law discussed on 22 December at the Senate's 23rd plenary session provides that fathers in Uzbekistan who have a child will be able to take 5 days of paid leave. A similar proposal reported in December 2024 envisaged 5 paid days within one month of the birth. The provision is a draft and not yet in force.\nSources: https://zamin.uz/uz/ozbekiston/230525-ozbekistonda-farzandli-bolgan-otalarga-5-kunlik-tatil-beriladi.html\nReel idea: Hook: \"Dada, 5 kun yetadimi? 👶\" Use an illustration only, no real faces. Scenes: (1) 5 kun: farzandli bo'lgan otalarga haq to'lanadigan ta'til. Qonun loyihasi Senatda 22-dekabr kuni muhokama qilindi (hali kuchga kirmagan). (2) Humour: 1-kun: tagliklar. 2-kun: tagliklar. 3-kun... yana tagliklar. (3) Ta'til 5 kun, mas'uliyat esa 18+ yil. (4) Oila himoyasi uchun 3 savol: tibbiy polisingiz chaqaloqni qamrab oladimi? Oila boquvchisi hayot sug'urtasiga egami? Bir necha oylik \"qora kun\" jamg'armasi bormi? Lesson: Polis shartlarini tug'ruqdan oldin o'qing: kutish davrlari va istisnolarni tekshiring."
-  },
-  {
-    "date": "2026-12-23",
-    "time": "10:30",
-    "category": "literacy",
-    "topic": "Metan ochiqmi? Eski video va sug'urta",
-    "angle": "Owner request: old methane-station video debunked, then check your policy",
-    "format": "reel",
-    "source_urls": [
-      "https://zamin.uz/uz/ozbekiston/230239-metan-zapravka-lari-qachon-ochilishi-malum-qilindi.html",
-      "https://kun.uz/news/2026/12/19/metan-shoxobchalarning-ish-tartibini-hokimliklar-belgilaydi-energetika-vazirligi-65603"
-    ],
-    "trend": true,
-    "owner": true
-  },
-  {
-    "date": "2026-12-23",
-    "time": "20:30",
-    "category": "literacy",
-    "topic": "Latipov, Salama va restoran sug‘urtasi (teaser)",
-    "angle": "Owner request: teaser for the full YouTube video about restaurant risks",
-    "format": "reel",
-    "source_urls": [
-      "https://youtu.be/34sAu4C4svg",
-      "https://www.afisha.uz/uz/gorod/2025/11/10/salama",
-      "https://www.adjustersinternational.com/assets/CaseStudy/74777b61c7/5027-V1_Restaurant_Rises_From_the_Ashes-1-v2.pdf"
-    ],
-    "trend": true,
-    "owner": true
-  },
-  {
-    "date": "2026-12-24",
-    "time": "12:00",
-    "category": "literacy",
-    "topic": "Bank card fraud: 33.1 billion so'm in November",
-    "angle": "Hook: \"Bir oyda 33,1 mlrd so'm. Navbat sizdami?\" Scenes: 1) Big number on screen: 33,1 mlrd so'm, noyabrda kartalardan firibgarlik orqali yo'qotilgan pul (Cardblock ma'lumoti). 2) 5 100+ murojaat, bir oyda. 3) Skit: telefon jiringlaydi, \"Bank xodimiman, kodni ayting...\", qahramon go'shakni qo'yadi. Ekranda: \"SMS-kod faqat sizniki.\" 4) Sug'urta darsi: \"Kartangiz sug'urtalanganmi? Shartlarni o'qing: kodni o'zingiz bergan holat qoplanadimi?\" 5) CTA: \"Saqlab qo'ying va ota-onangizga yuboring.\" Lesson: firibgarlikdan eng yaxshi himoya kodni hech kimga bermaslik. Karta sug'urtasi bo'lsa ham, istisnolarni oldindan bilish kerak. Note: Scenes 3-4 are general advice, not source facts. Post it on a separate day from the earlier New Year tree scam topic.",
-    "format": "reel",
-    "source_urls": [
-      "https://repost.uz/skamyat-lyudey-bez-ostanovki"
-    ],
-    "trend": true,
-    "brief": "TREND: According to repost.uz (23.12.2026), which cites a Central Bank report, people in Uzbekistan lost 33.1 billion so'm in November 2026 to fraud registered on the Interior Ministry's Cardblock platform. Cardblock received more than 5,100 complaints about money stolen from bank cards.\nSources: https://repost.uz/skamyat-lyudey-bez-ostanovki\nReel idea: Hook: \"Bir oyda 33,1 mlrd so'm. Navbat sizdami?\" Scenes: 1) Big number on screen: 33,1 mlrd so'm, noyabrda kartalardan firibgarlik orqali yo'qotilgan pul (Cardblock ma'lumoti). 2) 5 100+ murojaat, bir oyda. 3) Skit: telefon jiringlaydi, \"Bank xodimiman, kodni ayting...\", qahramon go'shakni qo'yadi. Ekranda: \"SMS-kod faqat sizniki.\" 4) Sug'urta darsi: \"Kartangiz sug'urtalanganmi? Shartlarni o'qing: kodni o'zingiz bergan holat qoplanadimi?\" 5) CTA: \"Saqlab qo'ying va ota-onangizga yuboring.\" Lesson: firibgarlikdan eng yaxshi himoya kodni hech kimga bermaslik. Karta sug'urtasi bo'lsa ham, istisnolarni oldindan bilish kerak. Note: Scenes 3-4 are general advice, not source facts. Post it on a separate day from the earlier New Year tree scam topic."
-  },
-  {
-    "date": "2026-12-24",
-    "time": "15:00",
-    "category": "literacy",
-    "topic": "4-day New Year break and travel to Istanbul: checks and insurance",
-    "angle": "Hook: \"4 kun dam + safar = 3 ta tekshiruv\". Scenes: 1) 31-dekabr – 3-yanvar: 4 kun ketma-ket dam. 2) \"Istanbul aeroportida qo'shimcha tekshiruv? Konsullik: turk tomoni ma'lumotiga ko'ra, tekshiruv barcha davlat fuqarolari uchun.\" Konsullik migratsiya qoidalariga rioya qilishni so'radi. 3) Checklist: hujjatlar ✔ qoidalar ✔ sayohat polisi ✔. 4) Fine print: \"Polis davolanishni qoplashi mumkin, lekin safar bekor bo'lsa-chi? Shartlarni o'qing.\" 5) Bonus: \"Uy 4 kun bo'sh qoladimi? Uy sug'urtangiz bormi?\" Lesson: safarga hujjat, qoidalar va polis shartlarini tekshirib chiqing. Keep the tone neutral, do not criticise Turkey and do not name any airline. Keep the home-safety slide general, with no gas focus, given the recent Bukhara tragedy.",
-    "format": "reel",
-    "source_urls": [
-      "https://zamin.uz/uz/jamiyat/228983-rasman-ozbekistonda-yangi-yil-arafasida-ketma-ket-4-kun-dam-olinadi.html",
-      "https://nuz.uz/2026/12/23/v-genkonsulstve-prokommentirovali-dopolnitelnye-proverki-uzbekistanczev-v-aeroportu-stambula/"
-    ],
-    "trend": true,
-    "brief": "TREND: Uzbekistan has 4 days off in a row, from 31 December (Thursday) to 3 January 2027 (Sunday): 1 January is the holiday and 2 January is an extra day off (zamin.uz). On 23 December the Consulate General in Istanbul looked into reports of extra checks on passengers from Tashkent and Samarkand (nuz.uz). It said one passenger had broken Turkish law before, the others went through extra checks and interviews by a risk analysis group, and Turkish authorities said the checks apply to citizens of all countries. The consulate asked Uzbek citizens to follow Turkey's migration rules.\nSources: https://zamin.uz/uz/jamiyat/228983-rasman-ozbekistonda-yangi-yil-arafasida-ketma-ket-4-kun-dam-olinadi.html, https://nuz.uz/2026/12/23/v-genkonsulstve-prokommentirovali-dopolnitelnye-proverki-uzbekistanczev-v-aeroportu-stambula/\nReel idea: Hook: \"4 kun dam + safar = 3 ta tekshiruv\". Scenes: 1) 31-dekabr – 3-yanvar: 4 kun ketma-ket dam. 2) \"Istanbul aeroportida qo'shimcha tekshiruv? Konsullik: turk tomoni ma'lumotiga ko'ra, tekshiruv barcha davlat fuqarolari uchun.\" Konsullik migratsiya qoidalariga rioya qilishni so'radi. 3) Checklist: hujjatlar ✔ qoidalar ✔ sayohat polisi ✔. 4) Fine print: \"Polis davolanishni qoplashi mumkin, lekin safar bekor bo'lsa-chi? Shartlarni o'qing.\" 5) Bonus: \"Uy 4 kun bo'sh qoladimi? Uy sug'urtangiz bormi?\" Lesson: safarga hujjat, qoidalar va polis shartlarini tekshirib chiqing. Keep the tone neutral, do not criticise Turkey and do not name any airline. Keep the home-safety slide general, with no gas focus, given the recent Bukhara tragedy."
-  },
-  {
-    "date": "2026-12-24",
-    "time": "21:00",
-    "category": "literacy",
-    "topic": "Car discounts up to 15%: insurance in the real cost",
-    "angle": "Hook: \"Mashina arzonladi. Hisob-kitob-chi?\" Scenes: 1) \"Ba'zi avtomobillarga 15% gacha chegirma.\" 2) \"Arzon\" ≠ jami xarajat: narx + muddatli to'lov + sug'urta. 3) OSAGO majburiy, KASKO ixtiyoriy: farqi bitta slaydda. 4) \"Muddatli to'lovda: shartnomada sug'urta talab qilinadimi? Foyda oluvchi kim? O'qing.\" 5) CTA: \"Mashina olishdan oldin bu videoni saqlang.\" Lesson: mashinaning haqiqiy narxini sug'urta bilan birga hisoblang. On screen, keep it brand-neutral (\"ba'zi avtosalonlar\"). Put the brand name and source links in the caption only.",
-    "format": "reel",
-    "source_urls": [
-      "https://uznews.uz/ru/news/115209",
-      "https://www.autostrada.uz/sportage-minus-45-millionov/"
-    ],
-    "trend": true,
-    "brief": "TREND: On 23 December uznews.uz reported up to 15% off two Kia models, with instalments from a 25% down payment, from 0% interest, for up to 60 months. The maximum saving is 53.99 million so'm on the K5 and 68.235 million so'm on the Sportage. Autostrada.uz reported that in the 18 December price list the Sportage Luxe base price stayed at 454.9 million so'm, the discount rose from 5% to 15%, and the discounted price is 386.7 million so'm.\nSources: https://uznews.uz/ru/news/115209, https://www.autostrada.uz/sportage-minus-45-millionov/\nReel idea: Hook: \"Mashina arzonladi. Hisob-kitob-chi?\" Scenes: 1) \"Ba'zi avtomobillarga 15% gacha chegirma.\" 2) \"Arzon\" ≠ jami xarajat: narx + muddatli to'lov + sug'urta. 3) OSAGO majburiy, KASKO ixtiyoriy: farqi bitta slaydda. 4) \"Muddatli to'lovda: shartnomada sug'urta talab qilinadimi? Foyda oluvchi kim? O'qing.\" 5) CTA: \"Mashina olishdan oldin bu videoni saqlang.\" Lesson: mashinaning haqiqiy narxini sug'urta bilan birga hisoblang. On screen, keep it brand-neutral (\"ba'zi avtosalonlar\"). Put the brand name and source links in the caption only."
-  },
-  {
-    "date": "2026-12-24",
-    "time": "10:30",
-    "category": "literacy",
-    "topic": "Ronaldoning oyog‘i €100 mln: sizning eng qimmat narsangiz nima?",
-    "angle": "Owner script, hand-made Reel",
-    "format": "reel",
-    "source_urls": [
-      "https://www.goal.com/en/news/real-madrid-insure-cristiano-ronaldos-legs-for-100m/blt101c6b4ff144d09c",
-      "https://www.cnbc.com/2016/09/09/10-expensively-insured-body-parts.html"
-    ],
-    "trend": true,
-    "owner": true,
-    "brief": "Hand-made Reel; publish the approved preview as is."
-  },
-  {
-    "date": "2026-12-24",
-    "time": "17:00",
-    "category": "literacy",
-    "topic": "O‘zga sayyoraliklardan sug‘urta: $10 mln, lekin yiliga $1",
-    "angle": "Owner script, hand-made Reel",
-    "format": "reel",
-    "source_urls": [
-      "https://www.fox35orlando.com/news/florida-company-has-sold-thousands-of-alien-abduction-insurance-policies-and-paid-out-on-1"
-    ],
-    "trend": true,
-    "owner": true,
-    "brief": "Hand-made Reel; publish the approved preview as is."
-  },
-  {
-    "date": "2026-12-25",
-    "time": "12:00",
-    "category": "literacy",
-    "topic": "Tashkent's 35-metre main New Year tree: official opening on 25 December",
-    "angle": "Hook: \"Bosh archa — 35 metr. Sizning archangiz-chi?\" Scenes: 1) A cartoon shows the 35-metre main tree beside a 1.5-metre home tree, with a caption: \"Bugun — rasmiy ochilish, 11:00–22:00\". 2) \"Katta archani mutaxassislar o‘rnatadi. Uydagisining xavfsizligi — sizning qo‘lingizda.\" 3) Three tips, one per line: girlyandani tunda o‘chiring · isitgich yonida qo‘ymang · bitta uzaytirgichga hamma narsani ulamang. 4) \"Uy sug‘urtangiz bormi? Yong‘in va elektr nosozligi qoplanadimi — shartlarini o‘qing.\" 5) CTA: \"Bayram yorug‘ bo‘lsin, uy ham omon bo‘lsin ✨\" Lesson: festive lights bring an electrical risk, so check your policy terms. Do not use any fire statistics.",
-    "format": "reel",
-    "source_urls": [
-      "https://anhor.uz/uzl/news/yangi-yil-archasi-2027"
-    ],
-    "trend": true,
-    "brief": "TREND: According to anhor.uz (22 December 2026), New Year events in Tashkent began on 21 December. The 35-metre main tree stands in the square opposite the Alisher Navoi National Library and is open daily from 11:00 to 22:00. New Year fairs run at 18 locations in the capital until 10 January, and the official opening ceremony takes place on 25 December.\nSources: https://anhor.uz/uzl/news/yangi-yil-archasi-2027\nReel idea: Hook: \"Bosh archa — 35 metr. Sizning archangiz-chi?\" Scenes: 1) A cartoon shows the 35-metre main tree beside a 1.5-metre home tree, with a caption: \"Bugun — rasmiy ochilish, 11:00–22:00\". 2) \"Katta archani mutaxassislar o‘rnatadi. Uydagisining xavfsizligi — sizning qo‘lingizda.\" 3) Three tips, one per line: girlyandani tunda o‘chiring · isitgich yonida qo‘ymang · bitta uzaytirgichga hamma narsani ulamang. 4) \"Uy sug‘urtangiz bormi? Yong‘in va elektr nosozligi qoplanadimi — shartlarini o‘qing.\" 5) CTA: \"Bayram yorug‘ bo‘lsin, uy ham omon bo‘lsin ✨\" Lesson: festive lights bring an electrical risk, so check your policy terms. Do not use any fire statistics."
-  },
-  {
-    "date": "2026-12-25",
-    "time": "15:00",
-    "category": "literacy",
-    "topic": "Uzbek boxers No. 1 in 5 of 9 men's weight classes in the World Boxing December rankings",
-    "angle": "Hook: \"9 vazndan 5 tasida 1-o‘rin — O‘zbekiston! 🥊 Tabriklaymiz!\" This is a congratulation only, with no thanks. Scenes: 1) Gloves and the Uzbek flag, plus a big \"5/9\" figure. 2) \"Chempion avval himoyani o‘rganadi, keyin zarbani.\" 3) \"Sizning 'himoyangiz': favqulodda jamg‘arma, tibbiy polis, mashina polisi.\" 4) \"Hayot zarbasi ogohlantirmaydi. Qo‘lqopsiz ringga chiqmang.\" Visuals: gloves and the flag only, with no photos of the boxers. Lesson: financial protection works like a boxer's guard. The Yuz.uz \"top three in 4 more weight classes\" fact is left out because no URL was given.",
-    "format": "reel",
-    "source_urls": [
-      "https://zamin.uz/uz/sport/230696-world-boxing-dekabr-reytingi-ozbekistonlik-bokschilar-5-vaznda-birinchi-orinni-egalladi.html",
-      "https://zamin.uz/uz/sport/230484-world-boxing-reytingi-erkaklar-ortasida-5-ta-vaznda-ozbekistonlik-bokschilar-peshqadam.html",
-      "https://daryo.uz/2026/12/21/world-boxing-reytingi-yangilandi-ozbekistonlik-bokschilarning-natijalari-qanday/"
-    ],
-    "trend": true,
-    "brief": "TREND: Zamin.uz (24 December) reported that in World Boxing's updated December rankings, Uzbek boxers took first place in five of the nine men's weight classes. Zamin.uz (22 December) lists Abdumalik Xalakov (−60 kg, 3,075 points) and Asadxo‘ja Mo‘ydinxo‘jayev (−65 kg, 2,125 points) in first place. Daryo.uz reports that among women, Navbahor Hamidova (−65 kg) is ranked second.\nSources: https://zamin.uz/uz/sport/230696-world-boxing-dekabr-reytingi-ozbekistonlik-bokschilar-5-vaznda-birinchi-orinni-egalladi.html, https://zamin.uz/uz/sport/230484-world-boxing-reytingi-erkaklar-ortasida-5-ta-vaznda-ozbekistonlik-bokschilar-peshqadam.html, https://daryo.uz/2026/12/21/world-boxing-reytingi-yangilandi-ozbekistonlik-bokschilarning-natijalari-qanday/\nReel idea: Hook: \"9 vazndan 5 tasida 1-o‘rin — O‘zbekiston! 🥊 Tabriklaymiz!\" This is a congratulation only, with no thanks. Scenes: 1) Gloves and the Uzbek flag, plus a big \"5/9\" figure. 2) \"Chempion avval himoyani o‘rganadi, keyin zarbani.\" 3) \"Sizning 'himoyangiz': favqulodda jamg‘arma, tibbiy polis, mashina polisi.\" 4) \"Hayot zarbasi ogohlantirmaydi. Qo‘lqopsiz ringga chiqmang.\" Visuals: gloves and the flag only, with no photos of the boxers. Lesson: financial protection works like a boxer's guard. The Yuz.uz \"top three in 4 more weight classes\" fact is left out because no URL was given."
-  },
-  {
-    "date": "2026-12-25",
-    "time": "21:00",
-    "category": "literacy",
-    "topic": "Gold bar prices fell on 24 December: is gold kept at home protected?",
-    "angle": "Hook: \"5 grammlik quyma: 18-iyunda 9,24 mln → 24-dekabrda 7,54 mln so‘m\" Scenes: 1) A price card showing the decline (~1,7 mln so‘m, ~18%). 2) \"Narx tushishi ham, chiqishi ham mumkin. Sotish va qaytarib sotib olish narxi farqi — 3,9–4,9%.\" 3) \"Oltinni javonda saqlayapsizmi? O‘g‘irlik va yong‘in narx so‘ramaydi.\" 4) \"Uy sug‘urtasida qimmatbaho buyumlar qoplanadimi? Polisdagi 'istisnolar' bo‘limini o‘qing.\" 5) Disclaimer: \"Bu investitsiya maslahati emas.\" Lesson: gold is a form of savings, not a guarantee, and gold kept at home needs protection too.",
-    "format": "reel",
-    "source_urls": [
-      "https://zamin.uz/uz/iqtisodiyot/230691-ozbekistonda-24-dekabr-kuni-oltin-quymalar-narxi-pasaydi.html",
-      "https://vaqt.uz/uz/news/24-foizgacha-zarar-2026-yilda-oltin-quymalari-narxi-qanday-ozgarmoqda-27901",
-      "https://vaqt.uz/uz/news/oltin-quymalarini-qaytarib-sotib-olish-narxi-qancha-17169"
-    ],
-    "trend": true,
-    "brief": "TREND: Zamin.uz (24 December) gives that day's Central Bank prices: 5 g 7,543,000 so'm, 10 g 15,086,000 so'm, 20 g 30,172,000 so'm, 50 g 75,429,000 so'm and 100 g 150,858,000 so'm. Vaqt.uz reports that on 18 June the 5 g bar was priced at 9,243,000 so'm, which makes it about 1.7 million so'm (~18%) cheaper now. A January 2026 vaqt.uz article puts the gap between the selling and buy-back price at 3.9–4.9%.\nSources: https://zamin.uz/uz/iqtisodiyot/230691-ozbekistonda-24-dekabr-kuni-oltin-quymalar-narxi-pasaydi.html, https://vaqt.uz/uz/news/24-foizgacha-zarar-2026-yilda-oltin-quymalari-narxi-qanday-ozgarmoqda-27901, https://vaqt.uz/uz/news/oltin-quymalarini-qaytarib-sotib-olish-narxi-qancha-17169\nReel idea: Hook: \"5 grammlik quyma: 18-iyunda 9,24 mln → 24-dekabrda 7,54 mln so‘m\" Scenes: 1) A price card showing the decline (~1,7 mln so‘m, ~18%). 2) \"Narx tushishi ham, chiqishi ham mumkin. Sotish va qaytarib sotib olish narxi farqi — 3,9–4,9%.\" 3) \"Oltinni javonda saqlayapsizmi? O‘g‘irlik va yong‘in narx so‘ramaydi.\" 4) \"Uy sug‘urtasida qimmatbaho buyumlar qoplanadimi? Polisdagi 'istisnolar' bo‘limini o‘qing.\" 5) Disclaimer: \"Bu investitsiya maslahati emas.\" Lesson: gold is a form of savings, not a guarantee, and gold kept at home needs protection too."
-  },
-  {
-    "date": "2026-12-25",
-    "time": "17:00",
-    "category": "literacy",
-    "topic": "15 ming dollarlik kabutar: sizning eng qimmat narsangiz nima?",
-    "angle": "Owner script, hand-made Reel",
-    "format": "reel",
-    "source_urls": [
-      "https://zamin.uz/uz/jamiyat/228644-ozbekistonda-zotdor-kabutarning-15-ming-dollarga-baholangani-muhokamalarga-sabab-boldi.html",
-      "https://www.goal.com/en/news/real-madrid-insure-cristiano-ronaldos-legs-for-100m/blt101c6b4ff144d09c"
-    ],
-    "trend": true,
-    "owner": true,
-    "brief": "Hand-made Reel; publish the approved preview as is."
-  },
-  {
-    "date": "2026-12-26",
-    "time": "10:30",
-    "category": "literacy",
-    "topic": "Tabib endi videoqo‘ng‘iroqda: nega shifokorga bormaymiz?",
-    "angle": "Owner script, hand-made Reel",
-    "format": "reel",
-    "source_urls": [
-      "https://zamin.uz/uz/jamiyat/230512-qoqonlik-tabib-yangi-xizmatni-yolga-qoydi-endi-mijozlariga-videomuloqot-orqali-shifo-ulashmoqda-video.html",
-      "https://kun.uz/news/2025/12/17/qoqonlik-tabib-10-sutkaga-qamaldi"
-    ],
-    "trend": true,
-    "brief": "Hand-made Reel; publish the approved preview as is."
-  },
-  {
-    "date": "2026-12-26",
-    "time": "17:00",
-    "category": "literacy",
-    "topic": "Soyabon yomg‘irdan oldin kerak, sug‘urta ham",
-    "angle": "Famous film scene, hand-made Reel",
-    "format": "reel",
-    "source_urls": [
-      "https://lex.uz/uz/acts/-5739117"
-    ],
-    "trend": true,
-    "brief": "Hand-made Reel; publish the approved preview as is."
-  },
-  {
-    "date": "2026-12-27",
-    "time": "17:00",
-    "category": "literacy",
-    "topic": "Safar oldidan sug‘urta polisida nimani tekshirish kerak",
-    "angle": "Famous film scene, hand-made Reel",
-    "format": "reel",
-    "source_urls": [
-      "https://www.aviasales.uz/yolovchi/uz/article/sayohatni-xavfsiz-boshlash"
-    ],
-    "trend": true,
-    "brief": "Hand-made Reel; publish the approved preview as is."
-  },
-  {
     "date": "2026-12-28",
     "time": "17:00",
     "category": "literacy",
@@ -649,46 +11,26 @@
     "brief": "Hand-made Reel; publish the approved preview as is."
   },
   {
-    "date": "2026-12-26",
-    "time": "12:00",
+    "date": "2026-12-28",
+    "time": "19:00",
     "category": "literacy",
-    "topic": "Thick fog diverts flights from Tashkent: the flight delay and diversion clause",
-    "angle": "Hook: \"Bilet Toshkentga. Qo'nish Samarqandda.\" Scenes: 1) An animated passenger holding a 'Toshkent' sign looks out the window and sees the Registan. Card: \"24-dekabr: tuman sabab 5 ta reys Toshkent va Buxoroga qo'na olmadi\". 2) \"Ko'rinish 50–100 metr: uchuvchi xavf qilmaydi, to'g'ri qiladi.\" 3) \"Sayohat polisingizda 'reys kechikishi' yoki 'yo'nalish o'zgarishi' bandi bormi? Hamma polisda bo'lmaydi.\" 4) \"Boarding pass va aviakompaniya ma'lumotnomasini saqlang: bu hujjatlar keyin kerak bo'lishi mumkin.\" Lesson: check this one clause before your trip. Do not promise any payout from airlines or insurers. Use only kun.uz's figure of 5 flights.",
-    "format": "reel",
+    "topic": "Polisingiz haqiqiymi? OSGO bo'yicha 3 ta asosiy qoida",
+    "angle": "Icon-card checklist with one rule per card: the 80 million so'm payout limit since 1 January 2026, a price in Tashkent from 192,000 so'm a year, and the 10-day deadline after buying a car.",
+    "format": "carousel",
     "source_urls": [
-      "https://kun.uz/news/2026/12/24/qalin-tuman-sabab-5-ta-samolyot-toshkent-va-buxoroga-qona-olmadi-66219",
-      "https://kun.uz/news/2026/12/24/istanbul-va-madinadan-uchgan-samolyotlar-tuman-sabab-toshkentga-qona-olmadi-66237",
-      "https://kun.uz/news/2026/12/25/quyuq-tuman-sabab-madinadan-andijonga-uchgan-samolyot-namanganga-yonaltirildi-66371"
-    ],
-    "trend": true,
-    "brief": "TREND: On 24 December fog was recorded at six airports in Uzbekistan, with visibility dropping to 50–100 metres at some of them. Five flights bound for Tashkent and Bukhara were diverted to Samarkand and Fergana (kun.uz), including flights on the Istanbul–Tashkent and Madina–Tashkent routes. On 25 December thick fog limited take-offs and landings at Andijan and Namangan, and a Madina–Andijan flight was diverted to Namangan.\nSources: https://kun.uz/news/2026/12/24/qalin-tuman-sabab-5-ta-samolyot-toshkent-va-buxoroga-qona-olmadi-66219, https://kun.uz/news/2026/12/24/istanbul-va-madinadan-uchgan-samolyotlar-tuman-sabab-toshkentga-qona-olmadi-66237, https://kun.uz/news/2026/12/25/quyuq-tuman-sabab-madinadan-andijonga-uchgan-samolyot-namanganga-yonaltirildi-66371\nReel idea: Hook: \"Bilet Toshkentga. Qo'nish Samarqandda.\" Scenes: 1) An animated passenger holding a 'Toshkent' sign looks out the window and sees the Registan. Card: \"24-dekabr: tuman sabab 5 ta reys Toshkent va Buxoroga qo'na olmadi\". 2) \"Ko'rinish 50–100 metr: uchuvchi xavf qilmaydi, to'g'ri qiladi.\" 3) \"Sayohat polisingizda 'reys kechikishi' yoki 'yo'nalish o'zgarishi' bandi bormi? Hamma polisda bo'lmaydi.\" 4) \"Boarding pass va aviakompaniya ma'lumotnomasini saqlang: bu hujjatlar keyin kerak bo'lishi mumkin.\" Lesson: check this one clause before your trip. Do not promise any payout from airlines or insurers. Use only kun.uz's figure of 5 flights."
+      "https://hbr.uz/ru/maqola/osago-v-uzbekistane"
+    ]
   },
   {
-    "date": "2026-12-26",
-    "time": "15:00",
-    "category": "literacy",
-    "topic": "New Year table budget and a January emergency fund",
-    "angle": "Hook: \"Dasturxon 31-dekabrda tugaydi, yanvar esa 31 kun.\" Scenes: 1) Card: \"Yangi yil dasturxoni: o'rtacha 1–3 mln so'm\" (Spot so'rovi). 2) \"Piyoz: bozor ichida 7–8 ming, yarmarkada 5 ming. Taqqoslagan yutadi.\" 3) A light family scene: next to the shopping list, a small envelope marked \"Yanvar uchun zaxira\" for an unexpected repair or a doctor's bill. 4) \"Bayram bir kecha, xotirjamlik butun yil.\" Lesson: before the party, set aside a small amount for emergencies. Present it as general advice, not a guarantee.",
-    "format": "reel",
+    "date": "2026-12-29",
+    "time": "09:00",
+    "category": "stats",
+    "topic": "Yarim yilda 2,25 trln so'm to'lov: +80,9%",
+    "angle": "Numbers-first look at H1 2026: insurers' payouts grew 80.9% year on year, the top 5 companies hold about 62% of net general-insurance premiums and the top 10 nearly 80%; only the figures are used, without the column's opinions.",
+    "format": "video_carousel",
     "source_urls": [
-      "https://www.spot.uz/oz/2026/12/25/discount-markets"
-    ],
-    "trend": true,
-    "brief": "TREND: In a Spot.uz survey published on 25 December, most respondents said they would spend an average of 1–3 million so'm on New Year shopping, and some said it could reach 4 million so'm depending on the size of the table and on prices. At a discount fair, one shopper said onions cost 7–8 thousand so'm inside the market but 5 thousand so'm at the fair.\nSources: https://www.spot.uz/oz/2026/12/25/discount-markets\nReel idea: Hook: \"Dasturxon 31-dekabrda tugaydi, yanvar esa 31 kun.\" Scenes: 1) Card: \"Yangi yil dasturxoni: o'rtacha 1–3 mln so'm\" (Spot so'rovi). 2) \"Piyoz: bozor ichida 7–8 ming, yarmarkada 5 ming. Taqqoslagan yutadi.\" 3) A light family scene: next to the shopping list, a small envelope marked \"Yanvar uchun zaxira\" for an unexpected repair or a doctor's bill. 4) \"Bayram bir kecha, xotirjamlik butun yil.\" Lesson: before the party, set aside a small amount for emergencies. Present it as general advice, not a guarantee."
-  },
-  {
-    "date": "2026-12-26",
-    "time": "21:00",
-    "category": "literacy",
-    "topic": "Biggest supermoon since 2018: a year-end check of policy expiry dates",
-    "angle": "Hook: \"Oy 2018-yildan beri eng yirik ko'rindi. Polisingiz muddati-chi?\" Scenes: 1) A calm moon illustration with no people. Card: \"357 000 km: 2018-yildan beri eng yirik superoy\". 2) \"Oy yaqinlashdi, 2027-yil ham yaqinlashdi.\" 3) \"Har bir polisingiz (avto, uy, sog'liq) qachon tugaydi? Telefoningizga 2 hafta oldin eslatma qo'ying.\" 4) \"Muddati o'tgan polis = polis yo'q.\" Lesson: check the expiry dates of your policies at the end of the year.",
-    "format": "reel",
-    "source_urls": [
-      "https://daryo.uz/2026/12/24/2026-yilning-songgi-va-eng-yirik-superoyi-kuzatildi-foto/",
-      "https://aniq.uz/uz/yangiliklar/2026-yilning-eng-katta-superoyi-butun-uzbekiston-buylab-kuzatiladi"
-    ],
-    "trend": true,
-    "brief": "TREND: On 24 December 2026 the last and biggest supermoon of the year was seen around the world. The Moon was about 357,000 km from Earth, and the UK Met Office said it was the biggest supermoon since 2018 (daryo.uz). The full moon occurred at 06:28 Tashkent time on 24 December (aniq.uz).\nSources: https://daryo.uz/2026/12/24/2026-yilning-songgi-va-eng-yirik-superoyi-kuzatildi-foto/, https://aniq.uz/uz/yangiliklar/2026-yilning-eng-katta-superoyi-butun-uzbekiston-buylab-kuzatiladi\nReel idea: Hook: \"Oy 2018-yildan beri eng yirik ko'rindi. Polisingiz muddati-chi?\" Scenes: 1) A calm moon illustration with no people. Card: \"357 000 km: 2018-yildan beri eng yirik superoy\". 2) \"Oy yaqinlashdi, 2027-yil ham yaqinlashdi.\" 3) \"Har bir polisingiz (avto, uy, sog'liq) qachon tugaydi? Telefoningizga 2 hafta oldin eslatma qo'ying.\" 4) \"Muddati o'tgan polis = polis yo'q.\" Lesson: check the expiry dates of your policies at the end of the year."
+      "https://kun.uz/news/2026/11/12/ozbekiston-sugurta-bozori-hajm-osishidan-sifat-jihatidan-rivojlanish-sari-60286"
+    ]
   },
   {
     "date": "2026-12-29",
@@ -704,6 +46,28 @@
     "brief": "Hand-made Reel; publish the approved preview as is."
   },
   {
+    "date": "2026-12-29",
+    "time": "19:00",
+    "category": "news",
+    "topic": "Tesla ilovasida avtosug'urta: Buyuk Britaniyada yangi tajriba",
+    "angle": "Shareable global news hook: in the UK, Admiral lets Tesla owners get quotes and buy motor cover directly inside the Tesla app, a clear example of insurance moving into everyday apps.",
+    "format": "reel",
+    "source_urls": [
+      "https://www.insurancetimes.co.uk/news/high-five-catch-up-on-the-biggest-stories-this-week/1460669.article"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "time": "09:00",
+    "category": "regulation",
+    "topic": "Ishsizlik sug'urtasi loyihasi: 2029-yilda 3 viloyatda sinov",
+    "angle": "Explains the draft decree, which is not yet law: payments would depend on contribution history and previous salary, a pilot is planned in three regions in 2029 with a nationwide rollout in 2031, and estimated funding is about 2.4–3.5% of insured wages; public consultation closed on 25 December.",
+    "format": "video_carousel",
+    "source_urls": [
+      "https://www.uzdaily.uz/en/uzbekistan-proposes-introducing-unemployment-insurance/"
+    ]
+  },
+  {
     "date": "2026-12-30",
     "time": "17:00",
     "category": "literacy",
@@ -715,44 +79,104 @@
     "brief": "Hand-made Reel; publish the approved preview as is."
   },
   {
-    "date": "2026-12-27",
-    "time": "12:00",
+    "date": "2026-12-30",
+    "time": "19:00",
     "category": "literacy",
-    "topic": "World Rapid Chess Championship in Istanbul: 12 Uzbek players",
-    "angle": "Hook: \"Tezkor shaxmat — ha. Tezkor imzo — yo'q.\" Scenes: 1) Chessboard graphic: \"Istanbul: 12 nafar o'zbek shaxmatchi jahon chempionatida\" (7 + 5, 60+ davlat, €1,05 mln). 2) \"Rapidda qaror tez qabul qilinadi. Lekin shaxmatchi baribir bir necha yurish oldinni o'ylaydi.\" 3–4) \"Polisni imzolashdan oldin 3 ta yurish: 1) Nimalar qoplanmaydi? 2) Franshiza qancha? 3) Qoplash limiti qancha?\" 5) \"Omad, O'zbekiston! 🇺🇿♟\" Lesson: read the exclusions, deductible and limit before you sign. Check the results on the morning of 27 December. If an Uzbek player is leading, open with \"Tabriklaymiz: …\" and keep that line to congratulations only, with no thanks. Use a chessboard graphic, not player photos. I replaced the draft's \"Bizdan omad tilaymiz\" with \"Omad, O'zbekiston!\" because the original phrasing reads awkwardly in Uzbek.",
-    "format": "reel",
+    "topic": "Davlat tibbiy sug'urtasi: siz to'laysizmi?",
+    "angle": "Clears up a common misconception: under current law the population pays no extra fee for state health insurance, and the plan is to cover all households by 2031.",
+    "format": "carousel",
     "source_urls": [
-      "https://tribuna.uz/news/shaxmat-bugun-istanbulda-rapid-boyicha-jahon-chempionati-start-oladi-1459769/",
-      "https://daryo.uz/2026/12/26/istanbulda-rapid-boyicha-jahon-chempionati-26-dekabr-kuni-boshlanadi/"
-    ],
-    "trend": true,
-    "brief": "TREND: The World Rapid Chess Championship started in Istanbul on 26 December 2026, with rapid games running 26–28 December and the World Blitz Championship starting 29 December. Uzbekistan has 12 players (7 open, 5 women's). Abdusattorov is going for another title, and Sindarov is not playing. Players from more than 60 countries are competing for four world titles and €1.05 million in prize money.\nSources: https://tribuna.uz/news/shaxmat-bugun-istanbulda-rapid-boyicha-jahon-chempionati-start-oladi-1459769/, https://daryo.uz/2026/12/26/istanbulda-rapid-boyicha-jahon-chempionati-26-dekabr-kuni-boshlanadi/\nReel idea: Hook: \"Tezkor shaxmat — ha. Tezkor imzo — yo'q.\" Scenes: 1) Chessboard graphic: \"Istanbul: 12 nafar o'zbek shaxmatchi jahon chempionatida\" (7 + 5, 60+ davlat, €1,05 mln). 2) \"Rapidda qaror tez qabul qilinadi. Lekin shaxmatchi baribir bir necha yurish oldinni o'ylaydi.\" 3–4) \"Polisni imzolashdan oldin 3 ta yurish: 1) Nimalar qoplanmaydi? 2) Franshiza qancha? 3) Qoplash limiti qancha?\" 5) \"Omad, O'zbekiston! 🇺🇿♟\" Lesson: read the exclusions, deductible and limit before you sign. Check the results on the morning of 27 December. If an Uzbek player is leading, open with \"Tabriklaymiz: …\" and keep that line to congratulations only, with no thanks. Use a chessboard graphic, not player photos. I replaced the draft's \"Bizdan omad tilaymiz\" with \"Omad, O'zbekiston!\" because the original phrasing reads awkwardly in Uzbek."
+      "https://anhor.uz/ru/obshestvo/elektronnie-medicinskiye-polisy-reforma-zdravoohraneniya"
+    ]
   },
   {
-    "date": "2026-12-27",
-    "time": "15:00",
-    "category": "literacy",
-    "topic": "105 heating emergency crews on duty over New Year: home and neighbour liability",
-    "angle": "Hook: \"Bayram kechasi batareya oqib ketsa…\" Scenes: 1) \"105 ta brigada bayramda navbatchilikda\" (429 xodim, 703 ta uzilish 25-dekabrgacha). 2) Humour: \"Siz plov damlayapsiz, batareya esa pastki qo'shningizga 'suv sovg'a qilyapti' 🎁💧\" 3) \"1) Kranni yoping 2) Raqamni tering: 55 516-10-04 / 71 207-02-54 (1409) / @issiqlikaj_bot 3) Zararni foto va videoga oling\" 4) \"Uy polisingizda suv bosish xavfi va qo'shnilar oldidagi javobgarlik bormi? Bayramdan oldin tekshiring.\" 5) \"Raqamni saqlab qo'ying 📌\" Lesson: act fast, document the damage, and check what your policy covers. Don't name any insurer.",
-    "format": "reel",
+    "date": "2026-12-31",
+    "time": "09:00",
+    "category": "news",
+    "topic": "Tabiiy ofatlar zarari 2026-yilda kamaydi: 90 mlrd dollar",
+    "angle": "Global year-end recap: Swiss Re Institute estimates insured natural-catastrophe losses at about $90 billion, down from $112 billion in 2025, yet severe thunderstorms alone caused at least $53 billion.",
+    "format": "video_carousel",
     "source_urls": [
-      "https://daryo.uz/2026/12/26/ozbekistonda-yangi-yil-bayrami-kunlari-issiqlik-taminotidagi-uzilishlarni-bartaraf-etish-uchun-105-ta-brigada-navbatchilik-qiladi/",
-      "https://anhor.uz/uzl/news/bayram-isitish-nosozlik-brigada"
-    ],
-    "trend": true,
-    "brief": "TREND: Regional heating companies have 105 emergency repair crews (429 staff), 116 special vehicles and 105 equipment sets fully on standby for the New Year holidays. From the start of the heating season to 25 December, 703 outages were recorded at heating facilities. To report problems, call 55 516-10-04 or 71 207-02-54 (extension 1409), or use @issiqlikaj_bot.\nSources: https://daryo.uz/2026/12/26/ozbekistonda-yangi-yil-bayrami-kunlari-issiqlik-taminotidagi-uzilishlarni-bartaraf-etish-uchun-105-ta-brigada-navbatchilik-qiladi/, https://anhor.uz/uzl/news/bayram-isitish-nosozlik-brigada\nReel idea: Hook: \"Bayram kechasi batareya oqib ketsa…\" Scenes: 1) \"105 ta brigada bayramda navbatchilikda\" (429 xodim, 703 ta uzilish 25-dekabrgacha). 2) Humour: \"Siz plov damlayapsiz, batareya esa pastki qo'shningizga 'suv sovg'a qilyapti' 🎁💧\" 3) \"1) Kranni yoping 2) Raqamni tering: 55 516-10-04 / 71 207-02-54 (1409) / @issiqlikaj_bot 3) Zararni foto va videoga oling\" 4) \"Uy polisingizda suv bosish xavfi va qo'shnilar oldidagi javobgarlik bormi? Bayramdan oldin tekshiring.\" 5) \"Raqamni saqlab qo'ying 📌\" Lesson: act fast, document the damage, and check what your policy covers. Don't name any insurer."
+      "https://www.claimsjournal.com/news/national/2026/12/17/341887.htm"
+    ]
   },
   {
-    "date": "2026-12-27",
-    "time": "21:00",
-    "category": "literacy",
-    "topic": "Bank app outage after cyberattack in a neighbouring country: have a backup plan",
-    "angle": "Hook: \"Ilova ishlamay qoldi. Endi nima?\" Scenes: 1) \"Qo'shni davlatda bank ilovasi kiberhujum sababli to'xtadi\" (do not name the bank). 2) \"SMS kelmadi, demak to'lov ham bo'lmadimi? Yo'q, bo'lgan bo'lishi mumkin.\" 3) \"Bayramgacha 3 qadam: 1) Ikkinchi to'lov usuli 2) Ozgina naqd pul 3) Karta tarixini har kuni tekshirish\" 4) \"Uzilish paytida 'bank xodimi' qo'ng'iroq qilib kod so'rasa, bu firibgarlik.\" Lesson: keep a backup way to pay and check your card history yourself. This complements the November card-fraud post.",
+    "date": "2026-12-31",
+    "time": "19:00",
+    "category": "stats",
+    "topic": "315 300 so'm: har bir aholiga to'g'ri keladigan sug'urta mukofoti",
+    "angle": "One striking year-end number: per-capita insurance premiums in Uzbekistan for January–September 2026, according to NAPP data.",
+    "format": "single",
+    "source_urls": [
+      "https://www.uzdaily.uz/en/uzbekistans-insurance-premiums-rise-273-in-nine-months/"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "time": "09:00",
+    "category": "news",
+    "topic": "G'ildirak Nexia'ni urdi: sug'urta zararni qoplaydimi?",
+    "angle": "Real-case hook from Zamin.uz: payment is not automatic, because the incident must be documented, the cause and the at-fault vehicle identified, and that vehicle's policy confirmed as valid.",
     "format": "reel",
     "source_urls": [
-      "https://kun.uz/news/2026/12/26/tojikiston-banki-kiberhujumlarga-uchradi-66668"
-    ],
-    "trend": true,
-    "brief": "TREND: On the morning of 26 December 2026, a bank in Tajikistan that was hit by cyberattacks had its mobile app, money transfers, SMS alerts, online card payments, website and support chat partly down outside Tajikistan (Kun.uz). The bank said clients' money and personal data are safe. It asked clients to check their card transactions, because SMS payment alerts may not have arrived during the outage.\nSources: https://kun.uz/news/2026/12/26/tojikiston-banki-kiberhujumlarga-uchradi-66668\nReel idea: Hook: \"Ilova ishlamay qoldi. Endi nima?\" Scenes: 1) \"Qo'shni davlatda bank ilovasi kiberhujum sababli to'xtadi\" (do not name the bank). 2) \"SMS kelmadi, demak to'lov ham bo'lmadimi? Yo'q, bo'lgan bo'lishi mumkin.\" 3) \"Bayramgacha 3 qadam: 1) Ikkinchi to'lov usuli 2) Ozgina naqd pul 3) Karta tarixini har kuni tekshirish\" 4) \"Uzilish paytida 'bank xodimi' qo'ng'iroq qilib kod so'rasa, bu firibgarlik.\" Lesson: keep a backup way to pay and check your card history yourself. This complements the November card-fraud post."
+      "https://zamin.uz/uz/jamiyat/229103-yol-ortasida-sayr-qilgan-gildirak-neksiya-ni-pachoq-qildi-sugurta-zararni-qoplaydimi.html"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "time": "19:00",
+    "category": "literacy",
+    "topic": "Mukofot va to'lov: sug'urta qanday ishlaydi",
+    "angle": "Explains risk pooling with real market figures: 12.5 trillion so'm in premiums in 9 months against about 3.2 trillion so'm in payouts (3,057.7 bn general plus 161.9 bn life) across 9.6 million contracts, with no company comparisons.",
+    "format": "carousel",
+    "source_urls": [
+      "https://www.uzdaily.uz/en/uzbekistans-insurance-premiums-rise-273-in-nine-months/"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "time": "09:00",
+    "category": "news",
+    "topic": "Jahon banki: O'zbekiston 2031-yilgacha sog'liqni saqlash moliyalashtirishning minimal darajasiga chiqishi mumkin",
+    "angle": "The World Bank names Uzbekistan as the only lower-middle-income country expected to reach the minimum public and donor health financing needed for universal coverage by 2031; health spending is planned at 3.2% in 2027 and up to 5% by 2031.",
+    "format": "video_carousel",
+    "source_urls": [
+      "https://www.uzdaily.uz/ru/vb-uzbekistan-mozhet-vyiti-na-minimalnyi-uroven-finansirovaniia-zdravookhraneniia-dlia-vseobshchego-okhvata-k-2031-godu/",
+      "https://anhor.uz/ru/obshestvo/elektronnie-medicinskiye-polisy-reforma-zdravoohraneniya"
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "time": "19:00",
+    "category": "literacy",
+    "topic": "Sug'urtalovchi tanlashda 3 savol",
+    "angle": "Brand-neutral checklist: is the company licensed, is it financially stable, and what does the contract exclude? The UK warning case shows why it matters: about 4,000 properties lost latent defects cover after BCR Latent Defects went into administration.",
+    "format": "carousel",
+    "source_urls": [
+      "https://www.insurancetimes.co.uk/news/high-five-catch-up-on-the-biggest-stories-this-week/1460669.article"
+    ]
+  },
+  {
+    "date": "2027-01-03",
+    "time": "09:00",
+    "category": "regulation",
+    "topic": "OSGO: cheksiz haydovchilar va to'lovni qayerdan olishni tanlash huquqi",
+    "angle": "Law No. 1154 of 22.06.2026 in practice: owners can take out OSGO for an unlimited number of drivers, and a driver can file a claim with the at-fault driver's insurer instead of using direct settlement.",
+    "format": "video_carousel",
+    "source_urls": [
+      "https://oyina.uz/uz/posts/33515",
+      "https://hbr.uz/ru/maqola/osago-v-uzbekistane"
+    ]
+  },
+  {
+    "date": "2027-01-03",
+    "time": "19:00",
+    "category": "news",
+    "topic": "IAIS: jahon sug'urta sektori moliyaviy jihatdan barqaror",
+    "angle": "Global regulators' annual view: the sector keeps expanding and stays financially strong, but macro-financial, geopolitical and technological risks are becoming more interconnected.",
+    "format": "video_carousel",
+    "source_urls": [
+      "https://www.commercialriskonline.com/global-insurance-sector-remains-financially-strong-despite-challenges-says-iais/"
+    ]
   }
 ]
