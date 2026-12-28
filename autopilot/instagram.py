@@ -33,10 +33,33 @@ def _wait_ready(container_id: str, tries: int = 30):
     raise TimeoutError(f"Container {container_id} not ready")
 
 
+def _wait_public(url: str, tries: int = 12):
+    """The CDN can serve an error page for a minute after a new commit; Instagram then rejects the
+    file ("Only photo or video can be accepted", code 9004). Wait until it serves real media."""
+    for _ in range(tries):
+        try:
+            r = requests.head(url, timeout=20, allow_redirects=True)
+            kind = r.headers.get("content-type", "")
+            if r.status_code == 200 and kind.startswith(("image/", "video/")):
+                return
+        except requests.RequestException:
+            pass
+        time.sleep(10)
+    print(f"::warning::{url} is still not served as media; trying anyway")
+
+
 def _item(uid: str, url: str, **extra) -> str:
-    if url.lower().endswith(".mp4"):
-        return _call("POST", f"{uid}/media", media_type="VIDEO", video_url=url, **extra)["id"]
-    return _call("POST", f"{uid}/media", image_url=url, **extra)["id"]
+    _wait_public(url)
+    for attempt in range(3):
+        try:
+            if url.lower().endswith(".mp4"):
+                return _call("POST", f"{uid}/media", media_type="VIDEO", video_url=url, **extra)["id"]
+            return _call("POST", f"{uid}/media", image_url=url, **extra)["id"]
+        except RuntimeError as e:
+            if "9004" not in str(e) or attempt == 2:
+                raise
+            print(f"Instagram could not fetch {url} yet; retrying in 30 s")
+            time.sleep(30)
 
 
 def publish(media_urls: list[str], caption: str) -> str:
@@ -58,6 +81,9 @@ def publish(media_urls: list[str], caption: str) -> str:
 
 def publish_reel(video_url: str, caption: str, cover_url: str | None = None) -> str:
     uid = config.IG_USER_ID
+    _wait_public(video_url)
+    if cover_url:
+        _wait_public(cover_url)
     extra = {"cover_url": cover_url} if cover_url else {}
     for attempt in range(3):  # Instagram sometimes fails to process a good file; a new upload usually works
         cid = _call("POST", f"{uid}/media", media_type="REELS", video_url=video_url,
