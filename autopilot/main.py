@@ -57,12 +57,20 @@ def weekly():
     briefing = brain.research()
     BRIEF.write_text(briefing)
     # 2-3. PICK TOPICS + PLAN
-    today = datetime.now(TZ).date()
-    plan = brain.make_plan(briefing, learnings, today + timedelta(days=1))
-    # keep trend Reels that were already added for the coming days
-    trends = [i for i in _load(PLAN, []) if i.get("trend") and i["date"] > today.isoformat()]
-    _save(PLAN, [i.model_dump() for i in plan.items] + trends)
-    print(f"Planned {len(plan.items)} posts. Theme: {plan.week_theme}")
+    now = datetime.now(TZ)
+    today = now.date()
+    # The Sunday run plans the next 7 days; a manual run (e.g. after a failed Sunday run) starts today.
+    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+    plan = brain.make_plan(briefing, learnings, today if manual else today + timedelta(days=1))
+    old = _load(PLAN, [])
+    # keep today's items and trend Reels already added for the coming days
+    kept = [i for i in old if i["date"] == today.isoformat() or (i.get("trend") and i["date"] > today.isoformat())]
+    taken = {(i["date"], i["time"]) for i in kept}
+    soon = now + timedelta(minutes=30)
+    new = [i.model_dump() for i in plan.items
+           if (i.date, i.time) not in taken and datetime.fromisoformat(f"{i.date}T{i.time}").replace(tzinfo=TZ) > soon]
+    _save(PLAN, sorted(new + kept, key=lambda i: (i["date"], i["time"])))
+    print(f"Planned {len(new)} posts. Theme: {plan.week_theme}")
 
 
 def trends():
