@@ -68,7 +68,7 @@ and the source URL. Then 5 evergreen financial-literacy ideas suited to this aud
 
 
 # 2-3. PICK TOPICS + PLAN ----------------------------------------------------
-def make_plan(briefing: str, learnings: str, start: date, days: int = 7) -> Plan:
+def make_plan(briefing: str, learnings: str, start: date, days: int = 7, recent: list[str] | None = None) -> Plan:
     times = ", ".join(config.POST_TIMES)
     mix = ", ".join(f"{k} {int(v * 100)}%" for k, v in config.CONTENT_MIX.items())
     prompt = f"""Build the content plan for {days} days starting {start.isoformat()}.
@@ -78,7 +78,9 @@ Category mix: {mix}. Formats:
   and regulation items - about 1 per day;
 - reel (short vertical news video) for the most shareable topic - 3 to 4 per week;
 - carousel (icon cards) for literacy explainers; single for one striking number.
-Do not repeat a topic within the week.
+Do not repeat a topic within the week, and do not repeat (or only re-word) any topic already posted
+in the last 30 days:
+{chr(10).join("- " + t for t in (recent or [])) or "- none"}
 Every news/stats/regulation item must cite source_urls from the briefing.
 
 What has worked so far on this channel (use it to choose topics and formats):

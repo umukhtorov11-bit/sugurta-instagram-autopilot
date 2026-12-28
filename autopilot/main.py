@@ -61,7 +61,10 @@ def weekly():
     today = now.date()
     # The Sunday run plans the next 7 days; a manual run (e.g. after a failed Sunday run) starts today.
     manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
-    plan = brain.make_plan(briefing, learnings, today if manual else today + timedelta(days=1))
+    month_ago = (today - timedelta(days=30)).isoformat()
+    recent = [h["topic"] for h in history if not h.get("preview") and (h.get("media_id") or h.get("done"))
+              and h["slot"] >= month_ago and h.get("topic")]
+    plan = brain.make_plan(briefing, learnings, today if manual else today + timedelta(days=1), recent=recent)
     old = _load(PLAN, [])
     # keep today's items and trend Reels already added for the coming days
     kept = [i for i in old if i["date"] == today.isoformat() or (i.get("trend") and i["date"] > today.isoformat())]

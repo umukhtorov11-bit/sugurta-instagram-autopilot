@@ -60,11 +60,13 @@
     "date": "2026-12-30",
     "time": "09:00",
     "category": "regulation",
-    "topic": "Ishsizlik sug'urtasi loyihasi: 2029-yilda 3 viloyatda sinov",
-    "angle": "Explains the draft decree, which is not yet law: payments would depend on contribution history and previous salary, a pilot is planned in three regions in 2029 with a nationwide rollout in 2031, and estimated funding is about 2.4–3.5% of insured wages; public consultation closed on 25 December.",
+    "topic": "2027-yilda sug'urtada nima o'zgaradi: 3 ta muhim sana",
+    "angle": "Year-end roundup of what is already decided or planned for 2027: mandatory liability insurance for medical and pharmacy workers from September 2027 (regulation due by July 2027), state health insurance spending rising to 3.2% in 2027, and OSGO with unlimited drivers under Law No. 1154. Say clearly which items are decided and which are plans.",
     "format": "video_carousel",
     "source_urls": [
-      "https://www.uzdaily.uz/en/uzbekistan-proposes-introducing-unemployment-insurance/"
+      "https://www.uzdaily.uz/en/uzbekistan-to-introduce-mandatory-medical-liability-insurance/",
+      "https://anhor.uz/ru/obshestvo/elektronnie-medicinskiye-polisy-reforma-zdravoohraneniya",
+      "https://oyina.uz/uz/posts/33515"
     ]
   },
   {
@@ -104,8 +106,8 @@
     "date": "2026-12-31",
     "time": "19:00",
     "category": "stats",
-    "topic": "315 300 so'm: har bir aholiga to'g'ri keladigan sug'urta mukofoti",
-    "angle": "One striking year-end number: per-capita insurance premiums in Uzbekistan for January–September 2026, according to NAPP data.",
+    "topic": "9,6 mln sug'urta shartnomasi: 9 oyda +6,7%",
+    "angle": "One striking number: the number of insurance contracts signed in January–September 2026 rose 6.7%, from 9 million to 9.6 million (NAPP). Explain in one line what it means for ordinary people.",
     "format": "single",
     "source_urls": [
       "https://www.uzdaily.uz/en/uzbekistans-insurance-premiums-rise-273-in-nine-months/"
@@ -115,11 +117,11 @@
     "date": "2027-01-01",
     "time": "09:00",
     "category": "news",
-    "topic": "G'ildirak Nexia'ni urdi: sug'urta zararni qoplaydimi?",
-    "angle": "Real-case hook from Zamin.uz: payment is not automatic, because the incident must be documented, the cause and the at-fault vehicle identified, and that vehicle's policy confirmed as valid.",
+    "topic": "Sug'urtalovchi bankrot bo'ldi: 4 000 ta uy himoyasiz qoldi",
+    "angle": "UK case (FCA): after BCR Latent Defects went into administration, about 4,000 properties were left without latent defects cover. Lesson for Uzbekistan: a policy is only as good as the insurer; check the licence and financial strength. No brand recommendations.",
     "format": "reel",
     "source_urls": [
-      "https://zamin.uz/uz/jamiyat/229103-yol-ortasida-sayr-qilgan-gildirak-neksiya-ni-pachoq-qildi-sugurta-zararni-qoplaydimi.html"
+      "https://www.insurancetimes.co.uk/news/high-five-catch-up-on-the-biggest-stories-this-week/1460669.article"
     ]
   },
   {
@@ -150,7 +152,7 @@
     "time": "19:00",
     "category": "literacy",
     "topic": "Sug'urtalovchi tanlashda 3 savol",
-    "angle": "Brand-neutral checklist: is the company licensed, is it financially stable, and what does the contract exclude? The UK warning case shows why it matters: about 4,000 properties lost latent defects cover after BCR Latent Defects went into administration.",
+    "angle": "Literacy carousel: 3 questions when choosing an insurer - is it licensed, is it financially stable, what does the contract exclude. Do not repeat the UK bankruptcy example (used on 1 January); no brand recommendations.",
     "format": "carousel",
     "source_urls": [
       "https://www.insurancetimes.co.uk/news/high-five-catch-up-on-the-biggest-stories-this-week/1460669.article"
