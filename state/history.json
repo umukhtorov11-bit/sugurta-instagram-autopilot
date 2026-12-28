@@ -7247,5 +7247,45 @@
     "stats": {
       "error": "Instagram API error on 18151836604717238/insights: {'message': '(#10) Application does not have permission for this action', 'code': 10, 'type': 'OAuthException', 'fbtrace_id': 'ACzboF9eovzaG1nILZDi5J"
     }
+  },
+  {
+    "slot": "2026-12-28T17:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Sug‘urta polisingiz qayerda? Uni saqlashning 3 usuli",
+    "post": {
+      "category": "literacy",
+      "topic": "Sug‘urta polisingiz qayerda? Uni saqlashning 3 usuli",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "searching documents",
+          "footage_alt": "",
+          "film": "boat_search",
+          "figure": "",
+          "text": "Polisingiz qayerda? *Hozir topa olasizmi?*",
+          "seconds": 7
+        }
+      ],
+      "caption": "Sug‘urta polisingiz qayerda? Hozir bir daqiqada topa olasizmi? 🔎\n\nPolis eng kerakli paytda topilmay qolmasligi uchun:\n✅ faylini yoki suratini telefoningizga saqlang\n✅ nusxasini yaqin insoningizga yuboring\n✅ polis raqami, tugash sanasi va kompaniya telefonini yozib qo‘ying\n\nPolis topilmasa, sug‘urta kompaniyangizga murojaat qiling va uni qanday tiklashni so‘rang.\n\nPolisingizni qayerda saqlaysiz: telefondami yoki qog‘ozda? Izohda yozing 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#polis",
+        "#hujjatlar",
+        "#foydalimaslahat",
+        "#страховка"
+      ],
+      "sources": []
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18130215304931740",
+    "done": true,
+    "published_at": "2026-12-28T12:01:14+00:00",
+    "youtube_id": "nXatt2UqK6c",
+    "telegram_id": 212
   }
 ]
