@@ -7886,5 +7886,86 @@
     "published_at": "2026-12-29T07:01:02+00:00",
     "youtube_id": "kOctOCvE5Io",
     "telegram_id": 224
+  },
+  {
+    "slot": "2026-12-29T15:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "4-day New Year break: snow only in the mountains, check your policy for winter sports",
+    "post": {
+      "category": "literacy",
+      "topic": "4 kunlik Yangi yil dami: qor faqat tog'da, qishki sport uchun polisingizni tekshiring",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "snowy mountain slope",
+          "footage_alt": "snow mountain",
+          "film": "",
+          "figure": "4 kun",
+          "text": "Yangi yil dami: qor faqat *tog'da* kutilmoqda",
+          "seconds": 4
+        },
+        {
+          "footage_query": "skis in snow",
+          "footage_alt": "ski equipment",
+          "film": "",
+          "figure": "",
+          "text": "Sug'urtangiz *qishki sport* jarohatini qoplaydimi?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "reading insurance contract",
+          "footage_alt": "contract document",
+          "film": "",
+          "figure": "",
+          "text": "Shartnomadagi *istisnolar* bo'limini o'qing",
+          "seconds": 5
+        },
+        {
+          "footage_query": "foggy mountain road",
+          "footage_alt": "fog road",
+          "film": "",
+          "figure": "",
+          "text": "Tunda va ertalab *tuman*: masofani saqlang",
+          "seconds": 4
+        },
+        {
+          "footage_query": "hand holding smartphone",
+          "footage_alt": "phone screen",
+          "film": "",
+          "figure": "",
+          "text": "Polis, ID va *favqulodda raqamlar* telefoningizda",
+          "seconds": 4
+        }
+      ],
+      "caption": "Shaharda qor yo'q, hamma tog'ga. Polisingiz chang'ini biladimi?\n\nBesh kunlik ish haftasida ishlaydiganlar uchun Yangi yil dami 4 kun davom etadi: 31-dekabrdan 3-yanvargacha (Kun.uz).\n\nSinoptiklar ma'lumotiga ko'ra, mamlakat bo'ylab yog'ingarchilik kutilmaydi, ammo 29-dekabrdan 1-yanvargacha tog'li hududlarda vaqti-vaqti bilan qor yog'ishi mumkin (Gazeta.uz). 31-dekabr va 1-yanvar kunlari havo iliqroq bo'lishi aytilmoqda (Daryo.uz).\n\nDemak, ko'pchilik chang'i va qishki dam olish uchun tog'ga yo'l oladi. Safardan oldin bitta savolga javob toping: sizning sug'urta polisingiz qishki sport paytidagi jarohatni qoplaydimi?\n\nBuni faqat shartnomangiz aytadi. \"Istisnolar\" bo'limini diqqat bilan o'qing: qaysi faoliyat turlari, qanday holatlar qoplanmasligi o'sha yerda yozilgan. Tushunarsiz joy bo'lsa, safardan oldin sug'urtalovchingizdan yozma ravishda so'rang.\n\nYo'lda ham ehtiyot bo'ling: Toshkentda tunda va ertalab tuman tushishi mumkin (Zamin.uz). Tumanda tezlikni kamaytiring va masofani saqlang.\n\nPolis, shaxsni tasdiqlovchi hujjat va favqulodda xizmatlar raqamlarini telefoningizda saqlab qo'ying.\n\nAsosiy saboq: istisnolarni safardan oldin o'qing, keyin emas.\n\nPostni saqlab qo'ying va tog'ga boradigan do'stingizga yuboring. Siz polisingizdagi istisnolarni oxirgi marta qachon o'qigansiz?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#yangiyil",
+        "#chimyon",
+        "#qishkisport",
+        "#chang'i",
+        "#страхование",
+        "#финграмотность",
+        "#новыйгод"
+      ],
+      "sources": [
+        "https://kun.uz/news/2026/12/24/2027-yil-bayram-va-dam-olish-kunlarining-toliq-taqvimi-64945",
+        "https://www.gazeta.uz/oz/2026/12/27/meteo/",
+        "https://daryo.uz/2026/12/28/yangi-yilda-ozbekistonda-qanday-ob-havo-boladi/",
+        "https://zamin.uz/uz/jamiyat/230859-antitsiklon-toshkentda-ob-havoni-ozgartirdi-tuman-va-sovuq-kutilmoqda.html"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18132120976918112",
+    "done": true,
+    "published_at": "2026-12-29T10:01:15+00:00",
+    "youtube_id": "LiXqI-MRwFc",
+    "telegram_id": 226
   }
 ]
