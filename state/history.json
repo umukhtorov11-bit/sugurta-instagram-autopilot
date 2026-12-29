@@ -7967,5 +7967,47 @@
     "published_at": "2026-12-29T10:01:15+00:00",
     "youtube_id": "LiXqI-MRwFc",
     "telegram_id": 226
+  },
+  {
+    "slot": "2026-12-29T17:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Birovning kiyimiga zarar yetkazdingiz: kim to‘laydi?",
+    "post": {
+      "category": "literacy",
+      "topic": "Birovning kiyimiga zarar yetkazdingiz: kim to‘laydi?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "ice cream suit",
+          "footage_alt": "",
+          "film": "spilled_ice_cream",
+          "figure": "",
+          "text": "Birovning kiyimiga *zarar yetkazdingiz*. Kim to‘laydi?",
+          "seconds": 8
+        }
+      ],
+      "caption": "Muzqaymoq begona kostyumga tushdi 🍦 Kim to‘laydi?\n\nFuqarolik kodeksidagi umumiy qoida: birovning mol-mulkiga yetkazilgan zararni uni yetkazgan odam qoplaydi.\n\nKostyumdagi dog‘ arzon tushishi mumkin. Lekin kvartirangizdan suv ketib, pastdagi qo‘shnining ta’mirini buzsa-chi?\n\nShunday holatlar uchun fuqarolik javobgarligi sug‘urtasi bor. U siz boshqalarga tasodifan yetkazgan zararni polis shartlariga ko‘ra qoplaydi. Olishdan oldin qarang:\n✅ qaysi holatlar kiradi, qaysilari kirmaydi\n✅ sug‘urta summasi qancha\n✅ zararning bir qismini o‘zingiz to‘laysizmi\n\nSizda shunday holat bo‘lganmi? Izohda yozing 👇",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#javobgarlik",
+        "#qoshnichilik",
+        "#foydalimaslahat",
+        "#страхование"
+      ],
+      "sources": [
+        "https://lex.uz/docs/-2836549"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "instagram_error": "Instagram API error on 17841480314520714/media_publish: {'message': 'An unexpected error has occurred. Please retry your request later.', 'code': 2, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'AcgvQwfYWaB5ucY-EkcVUvi'}",
+    "done": true,
+    "published_at": "2026-12-29T12:01:16+00:00",
+    "youtube_id": "qCSC5emaCzQ",
+    "telegram_id": 228
   }
 ]
