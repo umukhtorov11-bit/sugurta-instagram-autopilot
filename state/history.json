@@ -7667,5 +7667,147 @@
         "https://kun.uz/news/2026/12/26/2027-yildan-prava-berish-toxtatilishi-haqidagi-xabarlar-rad-etildi-66662"
       ]
     }
+  },
+  {
+    "slot": "2026-12-29T09:00",
+    "live": false,
+    "preview": true,
+    "category": "stats",
+    "format": "video_carousel",
+    "topic": "Yarim yilda 2,25 trln so'm to'lov: +80,9%",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "stats",
+      "topic": "Yarim yilda 2,25 trln so'm to'lov: +80,9%",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "trending-up",
+          "title": "To'lovlar bir yilda 80,9% ga oshdi",
+          "body": "2026-yilning birinchi yarmida sug'urta kompaniyalari mijozlarga 2,25 trln so'm to'lab berdi. Bu o'tgan yilning shu davridagidan 80,9% ko'p.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "chart-column",
+          "title": "Bozorning katta qismi 10 ta kompaniyada",
+          "body": "Umumiy sug'urtada sof mukofotlarning taxminan 62% i eng yirik 5 ta kompaniyaga to'g'ri keladi. Eng yirik 10 tasining ulushi esa qariyb 80%.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "newspaper",
+          "title": "9 oylik natija ham shu yo'nalishda",
+          "body": "NAPP ma'lumotiga ko'ra, 2026-yil yanvar–sentyabrda mukofotlar 27,3% oshib, 12,5 trln so'mga yetdi. To'lovlar esa 68,3% ga o'sdi. Manbalar: kun.uz, uzdaily.uz",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "insurance claim documents",
+          "footage_alt": "documents desk",
+          "film": "",
+          "figure": "2,25 trln so'm",
+          "text": "Yarim yilda sug'urta *to'lovlari* *80,9%* ga oshdi",
+          "seconds": 6
+        }
+      ],
+      "caption": "Sug'urtachilar yarim yilda 2,25 trln so'm to'lab berdi: bu +80,9%.\n\n2026-yilning birinchi yarmida sug'urta to'lovlari o'tgan yilning shu davriga nisbatan deyarli ikki barobarga yaqin o'sdi.\n\nBozor tuzilishi ham e'tiborga molik: umumiy sug'urtada sof mukofotlarning taxminan 62% i eng yirik 5 ta kompaniyada, qariyb 80% i esa eng yirik 10 tasida.\n\n9 oylik natijalar ham shu tendensiyani ko'rsatmoqda. Mukofotlar 27,3% oshib, 12,5 trln so'mga yetdi, to'lovlar esa 68,3% ga o'sdi (NAPP ma'lumoti).\n\nTo'lovlar mukofotlardan tezroq o'smoqda. Sizningcha, bu nimani anglatadi? Fikringizni izohda yozing va postni saqlab qo'ying.",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "sugurtabozori",
+        "statistika",
+        "Ozbekiston",
+        "страхование",
+        "страховойрынок",
+        "статистика",
+        "финансы"
+      ],
+      "sources": [
+        "https://kun.uz/news/2026/11/12/ozbekiston-sugurta-bozori-hajm-osishidan-sifat-jihatidan-rivojlanish-sari-60286",
+        "https://www.uzdaily.uz/en/uzbekistans-insurance-premiums-rise-273-in-nine-months/"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-29T09:00",
+    "live": true,
+    "preview": false,
+    "category": "stats",
+    "format": "video_carousel",
+    "topic": "Yarim yilda 2,25 trln so'm to'lov: +80,9%",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "stats",
+      "topic": "Yarim yilda 2,25 trln so'm to'lov: +80,9%",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "trending-up",
+          "title": "To'lovlar bir yilda 80,9% ga oshdi",
+          "body": "2026-yilning birinchi yarmida sug'urta kompaniyalari mijozlarga 2,25 trln so'm to'lab berdi. Bu o'tgan yilning shu davridagidan 80,9% ko'p.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "chart-column",
+          "title": "Bozorning katta qismi 10 ta kompaniyada",
+          "body": "Umumiy sug'urtada sof mukofotlarning taxminan 62% i eng yirik 5 ta kompaniyaga to'g'ri keladi. Eng yirik 10 tasining ulushi esa qariyb 80%.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "newspaper",
+          "title": "9 oylik natija ham shu yo'nalishda",
+          "body": "NAPP ma'lumotiga ko'ra, 2026-yil yanvar–sentyabrda mukofotlar 27,3% oshib, 12,5 trln so'mga yetdi. To'lovlar esa 68,3% ga o'sdi. Manbalar: kun.uz, uzdaily.uz",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "insurance claim documents",
+          "footage_alt": "documents desk",
+          "film": "",
+          "figure": "2,25 trln so'm",
+          "text": "Yarim yilda sug'urta *to'lovlari* *80,9%* ga oshdi",
+          "seconds": 6
+        }
+      ],
+      "caption": "Sug'urtachilar yarim yilda 2,25 trln so'm to'lab berdi: bu +80,9%.\n\n2026-yilning birinchi yarmida sug'urta to'lovlari o'tgan yilning shu davriga nisbatan deyarli ikki barobarga yaqin o'sdi.\n\nBozor tuzilishi ham e'tiborga molik: umumiy sug'urtada sof mukofotlarning taxminan 62% i eng yirik 5 ta kompaniyada, qariyb 80% i esa eng yirik 10 tasida.\n\n9 oylik natijalar ham shu tendensiyani ko'rsatmoqda. Mukofotlar 27,3% oshib, 12,5 trln so'mga yetdi, to'lovlar esa 68,3% ga o'sdi (NAPP ma'lumoti).\n\nTo'lovlar mukofotlardan tezroq o'smoqda. Sizningcha, bu nimani anglatadi? Fikringizni izohda yozing va postni saqlab qo'ying.",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "sugurtabozori",
+        "statistika",
+        "Ozbekiston",
+        "страхование",
+        "страховойрынок",
+        "статистика",
+        "финансы"
+      ],
+      "sources": [
+        "https://kun.uz/news/2026/11/12/ozbekiston-sugurta-bozori-hajm-osishidan-sifat-jihatidan-rivojlanish-sari-60286",
+        "https://www.uzdaily.uz/en/uzbekistans-insurance-premiums-rise-273-in-nine-months/"
+      ]
+    },
+    "media_id": "18054407039823940",
+    "done": true,
+    "published_at": "2026-12-29T05:05:00+00:00",
+    "telegram_id": 220
   }
 ]
