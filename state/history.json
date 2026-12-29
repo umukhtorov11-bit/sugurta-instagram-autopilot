@@ -8094,5 +8094,84 @@
     "published_at": "2026-12-29T14:04:54+00:00",
     "youtube_id": "wxbYDgjDTe0",
     "telegram_id": 229
+  },
+  {
+    "slot": "2026-12-29T21:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Fake New Year discounts and the fine print (the asterisk)",
+    "post": {
+      "category": "literacy",
+      "topic": "Soxta yangi yil chegirmalari va yulduzchadagi shartlar",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "discount price tag closeup",
+          "footage_alt": "price tag",
+          "film": "",
+          "figure": "",
+          "text": "«Chegirma 50%*»: *yulduzchani* o'qidingizmi?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "magnifying glass receipt",
+          "footage_alt": "receipt",
+          "film": "",
+          "figure": "56%",
+          "text": "116 ta aksiyadan 65 tasida *muammo* topildi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "reading contract document",
+          "footage_alt": "contract",
+          "film": "",
+          "figure": "",
+          "text": "Sug'urtada ham *yulduzcha* bor: franshiza, istisnolar, muddat",
+          "seconds": 5
+        },
+        {
+          "footage_query": "driving car steering wheel",
+          "footage_alt": "car road",
+          "film": "",
+          "figure": "",
+          "text": "Prava to'xtatilishi haqidagi xabar *rad etildi*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "signing document pen",
+          "footage_alt": "document",
+          "film": "",
+          "figure": "",
+          "text": "Shartni o'qing, *rasmiy manbaga* ishoning",
+          "seconds": 4
+        }
+      ],
+      "caption": "«Chegirma 50%*» — yulduzchani o'qidingizmi?\n\nDaryo xabariga ko'ra, Raqobat qo'mitasi yangi yil aksiyalarini o'tkazayotgan 58 ta do'kon va xizmat ko'rsatish shoxobchasini tekshirdi. 116 ta aksiyadan 65 tasida (56%) muammo topildi: soxta chegirmalar yoki chegirma miqdori, aksiyadagi tovarlar soni haqida ma'lumot yo'qligi.\n\nYulduzcha* — bu shartlar. Eng muhim gap ko'pincha eng mayda harflarda yoziladi.\n\nSug'urtada ham xuddi shunday. Polisni olishdan oldin uchta narsani albatta o'qing:\n— franshiza: zararning qancha qismini o'zingiz to'laysiz\n— istisnolar: qaysi holatlar qoplanmaydi\n— muddat: polis qachondan qachongacha amal qiladi\n\nMish-mish emas, rasmiy manba. Ijtimoiy tarmoqlarda 2027-yil 1-yanvardan haydovchilik guvohnomasi berish to'xtatiladi degan xabarlar tarqaldi. Kun.uz xabariga ko'ra, mas'ullar bu xabarlarni rad etdi: 2027-yilda ham guvohnoma berish va imtihonlar odatdagidek davom etadi.\n\n3 qoida:\n1. Shartni o'qing.\n2. Rasmiy manbani tekshiring.\n3. Juda arzon bo'lsa — shubhalaning.\n\nPostni saqlab qo'ying va bayram xaridiga chiqayotgan yaqinlaringizga yuboring. Siz oxirgi marta qachon shartnomaning mayda harflarini o'qigansiz?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#chegirma",
+        "#yangiyil",
+        "#istemolchi",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#скидки",
+        "#узбекистан"
+      ],
+      "sources": [
+        "https://daryo.uz/2026/12/23/ozbekistonda-yangi-yil-aksiya-va-chegirmalarini-otkazuvchi-sotuvchilar-ogohlantirildi/",
+        "https://kun.uz/news/2026/12/26/2027-yildan-prava-berish-toxtatilishi-haqidagi-xabarlar-rad-etildi-66662"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18124901047985203",
+    "done": true,
+    "published_at": "2026-12-29T16:01:05+00:00",
+    "youtube_id": "lX36Lo8x7Yg",
+    "telegram_id": 232
   }
 ]
