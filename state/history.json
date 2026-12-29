@@ -8173,5 +8173,225 @@
     "published_at": "2026-12-29T16:01:05+00:00",
     "youtube_id": "lX36Lo8x7Yg",
     "telegram_id": 232
+  },
+  {
+    "slot": "2026-12-30T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Icy roads on 30 December, warm New Year",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "30-dekabr yo'llarda yaxmalak, Yangi yilda iliq havo: haydovchilar uchun eslatma",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "foggy icy road",
+          "footage_alt": "fog road",
+          "film": "",
+          "figure": "",
+          "text": "30-dekabr: ayrim joylarda *tuman*, yo'llarda *yaxmalak*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "sunny city street winter",
+          "footage_alt": "sunny street",
+          "film": "",
+          "figure": "+10…+13°",
+          "text": "31-dekabr va 1-yanvar kunduzi havo *iliq* bo'ladi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "damaged car bumper",
+          "footage_alt": "car accident",
+          "film": "car_wreck",
+          "figure": "",
+          "text": "Kichik avariyada: *tinchlaning* va joyni suratga oling",
+          "seconds": 5
+        },
+        {
+          "footage_query": "insurance document desk",
+          "footage_alt": "contract document",
+          "film": "",
+          "figure": "",
+          "text": "Xabar berish *muddati* shartnomangizda yozilgan",
+          "seconds": 5
+        },
+        {
+          "footage_query": "car headlights night road",
+          "footage_alt": "driving road",
+          "film": "",
+          "figure": "",
+          "text": "Masofa saqlang, bayramga *sog'-omon* yeting",
+          "seconds": 4
+        }
+      ],
+      "caption": "Ertalab muz, bayramda bahor: ob-havo Yangi yil oldidan keskin o'zgaradi.\n\nO'zgidromet ma'lumotiga ko'ra, 30-dekabr kuni ayrim joylarda tuman tushishi, yo'llarda yaxmalak bo'lishi mumkin.\n\n31-dekabr va 1-yanvar kunlari kunduzi harorat +10…+13° gacha ko'tariladi, 2-yanvarda esa yana +5…+8° ga tushadi.\n\nKichik avariya bo'lsa nima qilish kerak?\n1. Tinchlaning, vaziyatni keskinlashtirmang.\n2. Joyni va mashinalarni turli tomondan suratga oling.\n3. Ikkinchi tomon bilan sug'urta polisi ma'lumotlarini almashing.\n4. Sug'urtachingizga xabar bering. Xabar berish muddati shartnomangizda yozilgan, uni hoziroq tekshirib qo'ying.\n\nAsosiy saboq: ob-havoga moslashing, tezlikni pasaytiring, masofa saqlang va shartnomangiz shartlarini oldindan bilib oling.\n\nBayramga sog'-omon yetib boring. Postni saqlab qo'ying va yo'lga chiqadigan yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#obhavo",
+        "#yangiyil",
+        "#haydovchilar",
+        "#OSGO",
+        "#страхование",
+        "#гололед",
+        "#погода",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://zamin.uz/uz/ozbekiston/231192-30-dekabr-kuni-ob-havo-qanday-bolishi-malum-qilindi.html",
+        "https://daryo.uz/2026/12/28/yangi-yilda-ozbekistonda-qanday-ob-havo-boladi/"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-30T15:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Tashkent bus fare-dodging fines: record 16 fines",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Toshkent avtobuslarida chiptasiz yurish jarimalari: rekord 16 ta jarima",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "empty city bus interior",
+          "footage_alt": "bus seats",
+          "film": "",
+          "figure": "",
+          "text": "Tejadim deb o'yladi… *704 000 so'm* to'ladi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "bus ticket validator",
+          "footage_alt": "city bus",
+          "film": "",
+          "figure": "188 389",
+          "text": "Toshkentda yil boshidan beri avtobusda yozilgan *jarimalar*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "calculator on desk",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "704 000 so'm",
+          "text": "Rekord: *16 marta* jarima, har biri 44 000 so'm",
+          "seconds": 5
+        },
+        {
+          "footage_query": "bus stop at night",
+          "footage_alt": "bus stop",
+          "film": "",
+          "figure": "767 kishi",
+          "text": "*5 va undan ko'p* marta jarimaga tortilgan",
+          "seconds": 4
+        },
+        {
+          "footage_query": "signing insurance document",
+          "footage_alt": "documents desk",
+          "film": "",
+          "figure": "",
+          "text": "Sug'urtani *keyinga qoldirish* ham shunday: xavf sizda qoladi",
+          "seconds": 5
+        }
+      ],
+      "caption": "Tejadim deb o'yladi… 704 000 so'm to'ladi.\n\nTransport vazirligi ma'lumotiga ko'ra, 2026-yil boshidan 27-dekabrgacha Toshkent avtobuslarida yo'l haqini to'lamaganlik uchun 188 389 ta jarima yozilgan.\n\nRekordchi yo'lovchi 16 marta jarimaga tortilgan. Har bir jarima 44 000 so'm (BHMning 10 foizi), jami 704 000 so'm.\n\nTakroriy holatlar ham kam emas:\n- 22 042 kishi 2 marta\n- 5 441 kishi 3 marta\n- 1 648 kishi 4 marta\n- 767 kishi 5 va undan ko'p marta jarimaga tortilgan.\n\nSaboq oddiy: kichik xarajatdan qochish ko'pincha katta xarajatga olib keladi.\n\nSug'urtani \"keyinroq\" deb qoldirish ham shunday ishlaydi. Polis uchun to'lanadigan summa kichik ko'rinadi, lekin u bo'lmasa, kutilmagan hodisa xavfini to'liq o'zingiz ko'tarasiz.\n\n2027-yil uchun qoida: oz-ozdan to'lang, katta zarbadan saqlaning.\n\nSiz qaysi \"kichik xarajat\"ni keyinga qoldirib yuribsiz? Postni saqlab qo'ying va do'stlaringiz bilan ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#toshkent",
+        "#avtobus",
+        "#jarima",
+        "#страхование",
+        "#финграмотность",
+        "#Ташкент",
+        "#штраф"
+      ],
+      "sources": [
+        "https://tafs.uz/uz/2026/12/29/toshkentda-yil-boshidan-beri-avtobusda-biletisiz-sayohat-qilganlik-uchun-188-mingdan-ortiq-jarima-yozildi"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-30T21:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Fireworks: 7,000 euros in 10 minutes vs. Uzbekistan ban",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Fireworks: 7,000 euros in 10 minutes vs. Uzbekistan ban",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "fireworks night sky",
+          "footage_alt": "fireworks",
+          "film": "",
+          "figure": "7 000 yevro",
+          "text": "Bir nemis xaridorining puli *10 daqiqada* osmonga uchadi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "fireworks boxes shelf",
+          "footage_alt": "fireworks shop",
+          "film": "",
+          "figure": "192 mln yevro",
+          "text": "Nemislar 2025-yilgi bayram mavsumida *mushakka* sarflagan",
+          "seconds": 4
+        },
+        {
+          "footage_query": "cardboard boxes warehouse",
+          "footage_alt": "boxes storage",
+          "film": "",
+          "figure": "~4 mln dona",
+          "text": "O'zbekistonda taqiq: 848 holatda *noqonuniy* mahsulot topildi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator notebook desk",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "",
+          "text": "Bayram byudjeti: avval *zaxira fondi*, keyin xarajat",
+          "seconds": 4
+        },
+        {
+          "footage_query": "reading insurance document",
+          "footage_alt": "document",
+          "film": "",
+          "figure": "",
+          "text": "Uy polisidagi *yong'in* bandini o'qib chiqing",
+          "seconds": 5
+        }
+      ],
+      "caption": "10 daqiqa = 7 000 yevro 🎆\n\nGermaniyada bir xaridor har yili mushakka 6–7 ming yevro sarflaydi. Hammasi taxminan 10 daqiqada havoga uchib ketadi.\n\nGermaniya pirotexnika assotsiatsiyasi ma'lumotiga ko'ra, nemislar 2025-yilgi Yangi yil mavsumida 192 mln yevrolik mushak sotib olgan.\n\nO'zbekistonda esa vaziyat boshqacha: 2–5-xavf sinfidagi maishiy pirotexnikani olib kirish, sotish, saqlash va ishlatish taqiqlangan. Qariyb ikki oy davom etgan reydlarda 848 holatda 4 mlnga yaqin noqonuniy mahsulot aniqlangan.\n\nBayram byudjeti haqida bir maslahat. Byudjetni to'g'ri tuzing: avval zaxira fondiga ajrating, keyin bayram xarajatlarini rejalang. Shunda yanvar oyi xotirjam boshlanadi.\n\nUy sug'urtangiz bormi? Polisdagi \"yong'in\" bandini o'qib chiqing: qaysi holatlar qoplanadi, qaysilari istisno qilingan. Buni hodisadan oldin bilgan ma'qul.\n\nBayramni xavfsiz va tinch o'tkazing.\n\nPostni saqlab qo'ying va bayram byudjetini rejalayotgan yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#yangiyil",
+        "#xavfsizlik",
+        "#uysugurtasi",
+        "#страхование",
+        "#финграмотность",
+        "#новыйгод"
+      ],
+      "sources": [
+        "https://daryo.uz/2026/12/29/germaniyada-yangi-yil-mushaklari-savdosi-aholi-15-soatlab-navbatda-turib-7-ming-yevrogacha-sarflamoqda/",
+        "https://daryo.uz/2026/12/25/ozbekistonda-yangi-yil-tadbirlarida-xavfsizlikni-taminlash-uchun-20-mingdan-ortiq-xodim-safarbar-etildi/"
+      ]
+    }
   }
 ]
