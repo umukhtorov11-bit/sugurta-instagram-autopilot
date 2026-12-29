@@ -8009,5 +8009,90 @@
     "published_at": "2026-12-29T12:01:16+00:00",
     "youtube_id": "qCSC5emaCzQ",
     "telegram_id": 228
+  },
+  {
+    "slot": "2026-12-29T19:00",
+    "live": false,
+    "preview": true,
+    "category": "news",
+    "format": "reel",
+    "topic": "Tesla ilovasida avtosug'urta: Buyuk Britaniyada yangi tajriba",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "news",
+      "topic": "Tesla ilovasida avtosug'urta: Buyuk Britaniyada yangi tajriba",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "car dashboard touchscreen",
+          "footage_alt": "electric car interior",
+          "film": "",
+          "figure": "",
+          "text": "Britaniyada avtosug'urta endi *avtomobil ilovasida*",
+          "seconds": 10
+        }
+      ],
+      "caption": "Avtosug'urtani endi mashinangiz ilovasidan sotib olish mumkin. Buyuk Britaniyada shunday tajriba boshlandi.\n\nBritaniyaning Admiral sug'urta kompaniyasi AQShning Tesla elektromobil ishlab chiqaruvchisi bilan birgalikda \"o'rnatilgan\" avtosug'urta xizmatini ishga tushirdi. Endi Buyuk Britaniyadagi Tesla egalari sug'urta narxini bilib olishi va polisni to'g'ridan-to'g'ri Tesla ilovasi orqali rasmiylashtirishi mumkin.\n\nBu yangilik dunyo bo'ylab kuzatilayotgan bir yo'nalishni yaqqol ko'rsatadi: sug'urta alohida ofis yoki sayt emas, balki odamlar har kuni foydalanadigan ilovalar ichiga ko'chmoqda. Bunday yondashuv \"embedded insurance\", ya'ni o'rnatilgan sug'urta deb ataladi.\n\nMijoz uchun bu qulaylik: qo'shimcha ilova va hujjatlar ortidan yugurish shart emas. Ammo qaysi kanal orqali olinmasin, polis shartlari, qoplama chegaralari va istisnolarni diqqat bilan o'qib chiqish baribir muhim.\n\nSizningcha, O'zbekistonda ham avtosug'urtani avtomobil yoki bank ilovasining o'zida rasmiylashtirish ommalashadimi? Fikringizni izohda yozing va do'stlaringizga ulashing.",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "avtosugurta",
+        "raqamlisugurta",
+        "insurtech",
+        "страхование",
+        "автострахование",
+        "новостистрахования",
+        "Tesla"
+      ],
+      "sources": [
+        "https://www.insurancetimes.co.uk/news/high-five-catch-up-on-the-biggest-stories-this-week/1460669.article"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-29T19:00",
+    "live": true,
+    "preview": false,
+    "category": "news",
+    "format": "reel",
+    "topic": "Tesla ilovasida avtosug'urta: Buyuk Britaniyada yangi tajriba",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "news",
+      "topic": "Tesla ilovasida avtosug'urta: Buyuk Britaniyada yangi tajriba",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "car dashboard touchscreen",
+          "footage_alt": "electric car interior",
+          "film": "",
+          "figure": "",
+          "text": "Britaniyada avtosug'urta endi *avtomobil ilovasida*",
+          "seconds": 10
+        }
+      ],
+      "caption": "Avtosug'urtani endi mashinangiz ilovasidan sotib olish mumkin. Buyuk Britaniyada shunday tajriba boshlandi.\n\nBritaniyaning Admiral sug'urta kompaniyasi AQShning Tesla elektromobil ishlab chiqaruvchisi bilan birgalikda \"o'rnatilgan\" avtosug'urta xizmatini ishga tushirdi. Endi Buyuk Britaniyadagi Tesla egalari sug'urta narxini bilib olishi va polisni to'g'ridan-to'g'ri Tesla ilovasi orqali rasmiylashtirishi mumkin.\n\nBu yangilik dunyo bo'ylab kuzatilayotgan bir yo'nalishni yaqqol ko'rsatadi: sug'urta alohida ofis yoki sayt emas, balki odamlar har kuni foydalanadigan ilovalar ichiga ko'chmoqda. Bunday yondashuv \"embedded insurance\", ya'ni o'rnatilgan sug'urta deb ataladi.\n\nMijoz uchun bu qulaylik: qo'shimcha ilova va hujjatlar ortidan yugurish shart emas. Ammo qaysi kanal orqali olinmasin, polis shartlari, qoplama chegaralari va istisnolarni diqqat bilan o'qib chiqish baribir muhim.\n\nSizningcha, O'zbekistonda ham avtosug'urtani avtomobil yoki bank ilovasining o'zida rasmiylashtirish ommalashadimi? Fikringizni izohda yozing va do'stlaringizga ulashing.",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "avtosugurta",
+        "raqamlisugurta",
+        "insurtech",
+        "страхование",
+        "автострахование",
+        "новостистрахования",
+        "Tesla"
+      ],
+      "sources": [
+        "https://www.insurancetimes.co.uk/news/high-five-catch-up-on-the-biggest-stories-this-week/1460669.article"
+      ]
+    },
+    "media_id": "17900390811653620",
+    "done": true,
+    "published_at": "2026-12-29T14:04:54+00:00",
+    "youtube_id": "wxbYDgjDTe0",
+    "telegram_id": 229
   }
 ]
