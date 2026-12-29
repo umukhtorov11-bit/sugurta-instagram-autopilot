@@ -7809,5 +7809,82 @@
     "done": true,
     "published_at": "2026-12-29T05:05:00+00:00",
     "telegram_id": 220
+  },
+  {
+    "slot": "2026-12-29T12:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Sindarov world chess champion: think 3 moves ahead in 2027",
+    "post": {
+      "category": "literacy",
+      "topic": "Sindarov jahon chempioni: 2027-yilda 3 yurish oldinga o'ylang",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "chess king piece",
+          "footage_alt": "chess board",
+          "film": "",
+          "figure": "21 yosh",
+          "text": "Javohir Sindarov *jahon chempioni*. Tabriklaymiz",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chess pieces closeup",
+          "footage_alt": "chess game",
+          "film": "",
+          "figure": "",
+          "text": "Shaxmatchi har yurishdan oldin *xavfni* hisoblaydi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chess pawn board",
+          "footage_alt": "chess pawn",
+          "film": "",
+          "figure": "",
+          "text": "1-yurish: *favqulodda jamg'arma*, qirolni himoya qiluvchi piyoda",
+          "seconds": 5
+        },
+        {
+          "footage_query": "chess knight piece",
+          "footage_alt": "chess knight",
+          "film": "",
+          "figure": "",
+          "text": "2-yurish: *sog'liq* va baxtsiz hodisa sug'urtasi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "chess rook board",
+          "footage_alt": "chess rook",
+          "film": "",
+          "figure": "",
+          "text": "3-yurish: avto yoki uy polisi, xavfsiz *rokirovka*",
+          "seconds": 5
+        }
+      ],
+      "caption": "Hayotda ham 3 yurish oldinga o'ylang.\n\nJavohir Sindarov jahon chempioni bo'ldi. 21 yoshida u tarixdagi 19-mutlaq jahon chempioni va ikkinchi eng yosh chempionga aylandi. Tabriklaymiz, Javohir! 🏆\n\nShaxmatchi har yurishdan oldin xavfni hisoblaydi. Oilaviy byudjet ham xuddi shunday: xavfni u yuz berishidan oldin rejalashtirish kerak. 2027 — rejalar yili.\n\n♟ 1-yurish: favqulodda jamg'arma. Bu qirolni himoya qiluvchi piyoda. Kutilmagan xarajatlar uchun alohida zaxira ajrating.\n\n♞ 2-yurish: sog'liq va baxtsiz hodisa sug'urtasi. Kasallik yoki jarohat oila byudjetiga zarba bermasligi uchun.\n\n♜ 3-yurish: avto yoki uy polisi. Mol-mulkingizni xavfsiz joyga olib o'tadigan rokirovka.\n\nPolis tanlashda shartnomani diqqat bilan o'qing: nimalar qoplanadi va nimalar istisno qilingan.\n\nSiz 2027 uchun qaysi yurishni rejaladingiz? Izohlarda yozing va postni saqlab qo'ying.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#Sindarov",
+        "#shaxmat",
+        "#moliyaviysavodxonlik",
+        "#oilabyudjeti",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://www.abc.net.au/news/2026-12-11/javokhir-sindarov-becomes-new-fide-world-chess-champion/107486836"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18021118268984342",
+    "done": true,
+    "published_at": "2026-12-29T07:01:02+00:00",
+    "youtube_id": "kOctOCvE5Io",
+    "telegram_id": 224
   }
 ]
