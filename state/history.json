@@ -8716,5 +8716,45 @@
     "published_at": "2026-12-30T10:02:08+00:00",
     "youtube_id": "zOBukjKMy4M",
     "telegram_id": 242
+  },
+  {
+    "slot": "2026-12-30T17:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Bayramga tayyormisiz? Yangi yil oldidan 4 ta tekshiruv",
+    "post": {
+      "category": "literacy",
+      "topic": "Bayramga tayyormisiz? Yangi yil oldidan 4 ta tekshiruv",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "celebration",
+          "footage_alt": "",
+          "film": "song_and_dance",
+          "figure": "",
+          "text": "Bayramga *tayyormisiz?*",
+          "seconds": 10
+        }
+      ],
+      "caption": "Kostyum tayyor, kayfiyat a’lo 🎉 Polislar-chi?\n\nYangi yil oldidan 4 narsani tekshiring:\n✅ avtomobil sug‘urtasi muddati bayram kunlarida tugab qolmaydimi\n✅ safarga chiqsangiz, sayohat polisi barcha kunlarni qamrab oladimi\n✅ uydan chiqishda archa chiroqlari va isitgichlar o‘chirilganmi\n✅ polislar surati va sug‘urta kompaniyasi raqami telefoningizda bormi\n\nBesh daqiqada hammasi tayyor. Qolgani bayram!\n\nBu ro‘yxatni oilangizga yuboring 📌",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#yangiyil",
+        "#bayram",
+        "#xavfsizlik",
+        "#новыйгод"
+      ],
+      "sources": []
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "17898292095619336",
+    "done": true,
+    "published_at": "2026-12-30T12:00:47+00:00",
+    "youtube_id": "nHHLVLtQEAo",
+    "telegram_id": 243
   }
 ]
