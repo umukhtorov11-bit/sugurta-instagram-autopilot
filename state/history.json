@@ -9012,5 +9012,230 @@
     "published_at": "2026-12-30T16:02:03+00:00",
     "youtube_id": "NSYAM2uPj-U",
     "telegram_id": 251
+  },
+  {
+    "slot": "2026-12-31T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "New instalment (nasiya/BNPL) rules from 1 January 2027",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "New instalment (nasiya/BNPL) rules from 1 January 2027",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "smartphone store shelf",
+          "footage_alt": "smartphone",
+          "film": "",
+          "figure": "12 oy",
+          "text": "1-yanvardan *nasiya muddati* cheklanadi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "price tag electronics",
+          "footage_alt": "price tag",
+          "film": "",
+          "figure": "110 mln so'm",
+          "text": "Nasiyadagi buyumning *maksimal narxi* — 250 BHM",
+          "seconds": 4
+        },
+        {
+          "footage_query": "signing contract pen",
+          "footage_alt": "contract",
+          "film": "",
+          "figure": "50%",
+          "text": "Komissiya, jarima, penya — *nasiya summasining* yillik chegarasi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "broken phone screen",
+          "footage_alt": "broken phone",
+          "film": "",
+          "figure": "",
+          "text": "Telefon ketdi, *11 oylik to'lov* qoldi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "reading document magnifier",
+          "footage_alt": "document",
+          "film": "",
+          "figure": "",
+          "text": "Imzodan oldin: *to'liq narx*, jarimalar, *sug'urta*",
+          "seconds": 5
+        }
+      ],
+      "caption": "Telefon sindi, nasiya esa davom etyapti.\n\n1-yanvar 2027-yildan Markaziy bank nasiya xizmatlarini tartibga soladi. Asosiy o'zgarishlar:\n\n— nasiya muddati 12 oydan oshmaydi;\n— buyum narxi 250 BHM, ya'ni 110 mln so'mdan oshmasligi kerak;\n— asosiy qarzdan tashqari barcha to'lovlar (komissiya, jarima, penya) yiliga nasiya summasining 50% idan oshmaydi;\n— nasiya savdolari va samarali foiz stavkalari kredit registriga kiritiladi.\n\nSo'rovnomaga ko'ra, ko'pchilik Yangi yil xaridlariga 1–3 mln so'm, ba'zilar 4 mln so'mgacha sarflaydi. Bunday xaridlarning bir qismi nasiyaga olinishi mumkin.\n\nEsda tuting: nasiya bu qarz. Buyum sinsa yoki o'g'irlansa ham, to'lov jadvali o'zgarmaydi.\n\nImzodan oldin 3 narsani tekshiring:\n1. To'liq narx — barcha to'lovlar bilan birga qancha bo'ladi.\n2. Jarimalar — kechiksangiz nima bo'ladi.\n3. Sug'urta — buyum sinsa yoki o'g'irlansa qoplanadimi va istisnolar qanday.\n\nShartnomadagi yulduzchani o'qing — 2027-yilni qarzsiz boshlang.\n\nSiz nasiya shartnomasini imzolashdan oldin to'liq o'qiysizmi? Postni saqlab qo'ying va yaqinlaringizga ulashing.",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "nasiya",
+        "moliyaviysavodxonlik",
+        "BNPL",
+        "rassrochka",
+        "strahovanie",
+        "finansovayagramotnost",
+        "Uzbekistan",
+        "yangiqoidalar"
+      ],
+      "sources": [
+        "https://www.gazeta.uz/oz/2026/12/30/january/",
+        "https://www.uzdaily.uz/uz/%C3%B6zbekistonda-2027-yildan-yangi-qoidalar-ku%C3%A7ga-kiradi/",
+        "https://www.gazeta.uz/oz/2026/12/02/bnpl-uzb/",
+        "https://www.spot.uz/oz/2026/12/02/bnpl-law",
+        "https://www.spot.uz/oz/2026/12/25/discount-markets"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-31T15:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Young-family mortgage: new procedure from 1 January 2027",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Young-family mortgage: new procedure from 1 January 2027",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "apartment keys hand",
+          "footage_alt": "house keys",
+          "film": "",
+          "figure": "",
+          "text": "Yosh oilalarga ipoteka: *1-yanvardan* yangi tartib",
+          "seconds": 4
+        },
+        {
+          "footage_query": "calculator loan documents",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "",
+          "text": "Asosiy stavkadan ortiq foizni *byudjet* qoplaydi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "water leak kitchen",
+          "footage_alt": "flooded floor",
+          "film": "",
+          "figure": "",
+          "text": "Ipoteka yillab, *quvur* esa 1 kunda",
+          "seconds": 5
+        },
+        {
+          "footage_query": "apartment interior living room",
+          "footage_alt": "apartment",
+          "film": "",
+          "figure": "",
+          "text": "*Uy-joy* va *hayot* sug'urtasi: ikki xil himoya",
+          "seconds": 6
+        },
+        {
+          "footage_query": "signing contract pen",
+          "footage_alt": "contract",
+          "film": "",
+          "figure": "",
+          "text": "Shartnomada *sug'urta bandi* bormi? Imzodan oldin so'rang",
+          "seconds": 5
+        }
+      ],
+      "caption": "Kalit qo'lda. Endi-chi?\n\n2027-yil 1-yanvardan uy-joyga muhtoj yosh oilalar uchun ipotekaning yangi tartibi boshlanadi. U birlamchi bozordan kvartira sotib olishga tegishli.\n\nDastur bo'yicha ipoteka foizining Markaziy bank asosiy stavkasidan ortiq qismini davlat byudjeti qoplaydi. Asos: Prezidentning 2026-yil 20-apreldagi PF-66-son farmoni.\n\nShuningdek, 2027-yil 1-yanvardan ayrim tibbiyot va farmatsevtika xodimlari uchun ipoteka boshlang'ich badalining 25 foizini qoplash imtiyozi uzaytiriladi.\n\nKalitni olish - yo'lning boshi xolos. Ipoteka yillab to'lanadi, qo'shnining quvuri esa bir kunda yangi oshxonani suv bostirishi mumkin.\n\nIkki xil himoyani farqlang:\n- Uy-joy sug'urtasi kvartiraning o'zini himoya qiladi: suv bosishi, yong'in kabi xavflardan.\n- Hayot sug'urtasi oilani himoya qiladi: daromad topuvchi kredit to'lay olmay qolgan holatda.\n\nBankdagi ipoteka shartnomasida sug'urta bandi bormi? Qaysi xavflar qoplanadi va kim to'laydi? Imzodan oldin bankingizdan so'rang.\n\nPostni saqlab qo'ying va uy olishni rejalashtirayotgan yaqinlaringizga yuboring.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#ipoteka",
+        "#yoshoila",
+        "#uyjoysugurtasi",
+        "#hayotsugurtasi",
+        "#moliyaviysavodxonlik",
+        "#ипотека",
+        "#страхование"
+      ],
+      "sources": [
+        "https://www.gazeta.uz/oz/2026/12/30/january/",
+        "https://www.gazeta.uz/oz/2026/04/23/yosh-oila/",
+        "https://lex.uz/uz/docs/-8155028"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-31T21:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Services up 9.5%: underinsurance check for 2027",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Xizmatlar 9,5% qimmatladi: 2027-yil uchun sug'urta summasini tekshirish",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "car repair workshop",
+          "footage_alt": "auto mechanic",
+          "film": "",
+          "figure": "+9,5%",
+          "text": "*Xizmatlar* 11 oyda qimmatladi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "receipt calculator desk",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "7%",
+          "text": "Noyabrda *yillik inflyatsiya*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "insurance policy document",
+          "footage_alt": "document folder",
+          "film": "",
+          "figure": "",
+          "text": "Usta narxi o'sdi, *sug'urta summasi*-chi?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "repair invoice calculator",
+          "footage_alt": "invoice",
+          "film": "",
+          "figure": "",
+          "text": "Summa ta'mir narxidan past bo'lsa, *farqni* o'zingiz to'laysiz",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calendar office desk",
+          "footage_alt": "calendar",
+          "film": "",
+          "figure": "",
+          "text": "2027 uchun tekshiring: *summa, franshiza*, muddat",
+          "seconds": 5
+        }
+      ],
+      "caption": "Eski polis, yangi narxlar: 2027-yilga sug'urtangiz tayyormi?\n\n2026-yilning yanvar–noyabr oylarida iste'mol narxlari 6,1% o'sdi. Asosiy guruhlar ichida eng tez xizmatlar qimmatladi: 9,5%. Noyabrda yillik inflyatsiya 7% ga yetdi (oktyabrda 6,5% edi).\n\nBu sug'urtaga qanday aloqador? Ta'mir, usta xizmati, ehtiyot qismlar narxi o'sadi, polisdagi sug'urta summasi esa o'zgarmay qoladi.\n\nOddiy qilib aytganda: agar sug'urta summasi mulkni tiklash yoki ta'mirlash narxidan past bo'lsa, yetishmagan farqni o'zingiz to'laysiz. Buni to'liq sug'urtalanmaganlik deyiladi. Aniq to'lov tartibi shartnoma shartlariga bog'liq.\n\n2027-yil uchun 3 ta tekshiruv:\n1. Sug'urta summasi — bugungi narxlarga mosmi?\n2. Franshiza — zararning qancha qismini o'zingiz qoplaysiz?\n3. Polis tugash sanasi — muddat o'tib ketmaganmi?\n\nYangi yil — polisni ham yangilash vaqti. Savollar bo'lsa, shartnomangizni sug'urtalovchingiz bilan birga ko'rib chiqing.\n\nPostni saqlab qo'ying va polisini yangilashi kerak bo'lgan yaqinlaringizga ulashing. Sizning polisingiz qachon tugaydi?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#inflyatsiya",
+        "#polis",
+        "#franshiza",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#инфляция",
+        "#узбекистан"
+      ],
+      "sources": [
+        "https://www.trend.az/casia/uzbekistan/4262565.html",
+        "https://www.intellinews.com/uzbekistans-headline-inflation-moves-up-0-5-pp-to-7-in-nov/"
+      ]
+    }
   }
 ]
