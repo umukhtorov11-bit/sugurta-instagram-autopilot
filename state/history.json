@@ -8638,5 +8638,83 @@
     "telegram_tries": 1,
     "telegram_error": "('Connection aborted.', TimeoutError('The write operation timed out'))",
     "telegram_id": 241
+  },
+  {
+    "slot": "2026-12-30T15:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Tashkent bus fare-dodging fines: record 16 fines",
+    "post": {
+      "category": "literacy",
+      "topic": "Toshkent avtobuslarida chiptasiz yurish jarimalari: rekord 16 ta jarima",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "empty city bus interior",
+          "footage_alt": "bus seats",
+          "film": "",
+          "figure": "",
+          "text": "Tejadim deb o'yladi… *704 000 so'm* to'ladi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "bus ticket validator",
+          "footage_alt": "city bus",
+          "film": "",
+          "figure": "188 389",
+          "text": "Toshkentda yil boshidan beri avtobusda yozilgan *jarimalar*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "calculator on desk",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "704 000 so'm",
+          "text": "Rekord: *16 marta* jarima, har biri 44 000 so'm",
+          "seconds": 5
+        },
+        {
+          "footage_query": "bus stop at night",
+          "footage_alt": "bus stop",
+          "film": "",
+          "figure": "767 kishi",
+          "text": "*5 va undan ko'p* marta jarimaga tortilgan",
+          "seconds": 4
+        },
+        {
+          "footage_query": "signing insurance document",
+          "footage_alt": "documents desk",
+          "film": "",
+          "figure": "",
+          "text": "Sug'urtani *keyinga qoldirish* ham shunday: xavf sizda qoladi",
+          "seconds": 5
+        }
+      ],
+      "caption": "Tejadim deb o'yladi… 704 000 so'm to'ladi.\n\nTransport vazirligi ma'lumotiga ko'ra, 2026-yil boshidan 27-dekabrgacha Toshkent avtobuslarida yo'l haqini to'lamaganlik uchun 188 389 ta jarima yozilgan.\n\nRekordchi yo'lovchi 16 marta jarimaga tortilgan. Har bir jarima 44 000 so'm (BHMning 10 foizi), jami 704 000 so'm.\n\nTakroriy holatlar ham kam emas:\n- 22 042 kishi 2 marta\n- 5 441 kishi 3 marta\n- 1 648 kishi 4 marta\n- 767 kishi 5 va undan ko'p marta jarimaga tortilgan.\n\nSaboq oddiy: kichik xarajatdan qochish ko'pincha katta xarajatga olib keladi.\n\nSug'urtani \"keyinroq\" deb qoldirish ham shunday ishlaydi. Polis uchun to'lanadigan summa kichik ko'rinadi, lekin u bo'lmasa, kutilmagan hodisa xavfini to'liq o'zingiz ko'tarasiz.\n\n2027-yil uchun qoida: oz-ozdan to'lang, katta zarbadan saqlaning.\n\nSiz qaysi \"kichik xarajat\"ni keyinga qoldirib yuribsiz? Postni saqlab qo'ying va do'stlaringiz bilan ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#toshkent",
+        "#avtobus",
+        "#jarima",
+        "#страхование",
+        "#финграмотность",
+        "#Ташкент",
+        "#штраф"
+      ],
+      "sources": [
+        "https://tafs.uz/uz/2026/12/29/toshkentda-yil-boshidan-beri-avtobusda-biletisiz-sayohat-qilganlik-uchun-188-mingdan-ortiq-jarima-yozildi"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "17884372419562645",
+    "done": true,
+    "published_at": "2026-12-30T10:02:08+00:00",
+    "youtube_id": "zOBukjKMy4M",
+    "telegram_id": 242
   }
 ]
