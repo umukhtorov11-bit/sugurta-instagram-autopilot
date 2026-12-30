@@ -8756,5 +8756,183 @@
     "published_at": "2026-12-30T12:00:47+00:00",
     "youtube_id": "nHHLVLtQEAo",
     "telegram_id": 243
+  },
+  {
+    "slot": "2026-12-30T19:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Davlat tibbiy sug'urtasi: siz to'laysizmi?",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Davlat tibbiy sug'urtasi: siz to'laysizmi?",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "heart-pulse",
+          "title": "Davlat tibbiy sug'urtasi: siz to'laysizmi?",
+          "body": "Keng tarqalgan xato fikrni birga aniqlaymiz",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "circle-check",
+          "title": "Qisqa javob: yo'q",
+          "body": "Amaldagi qonunchilikka ko'ra, davlat tibbiy sug'urtasi uchun aholidan hech qanday qo'shimcha to'lov olinmaydi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "circle-help",
+          "title": "Xato fikr qayerdan chiqadi?",
+          "body": "Ko'pchilik \"sug'urta\" bo'lsa, albatta badal to'lash kerak deb o'ylaydi. Davlat tibbiy sug'urtasida esa aholi qo'shimcha pul to'lamaydi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "stat",
+          "icon": "calendar",
+          "title": "Barcha xonadonlar qamrab olinadi",
+          "body": "Reja bo'yicha davlat tibbiy sug'urtasi tizimi O'zbekistondagi barcha xonadonlarni qamrab oladi.",
+          "stat_value": "2031",
+          "stat_label": "Maqsadli yil",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "globe",
+          "title": "Jahon banki bahosi",
+          "body": "Jahon banki: 2031-yilga borib O'zbekiston umumiy tibbiy qamrov uchun zarur minimal moliyalashtirish darajasiga yetadigan yagona o'rtachadan past daromadli davlat bo'ladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "cta",
+          "icon": "users",
+          "title": "Saqlab qo'ying va yaqinlaringizga ulashing",
+          "body": "Sug'urta haqida oddiy tilda - @sugurtaolami sahifasida. Obuna bo'ling!",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Davlat tibbiy sug'urtasi uchun pul to'lash kerakmi? Javob ko'pchilikni hayron qoldiradi.\n\nAmaldagi qonunchilikka ko'ra, davlat tibbiy sug'urtasi uchun aholidan hech qanday qo'shimcha to'lov olinmaydi.\n\n\"Sug'urta\" so'zini eshitib, ko'pchilik darhol badal to'lash kerak deb o'ylaydi. Davlat tibbiy sug'urtasida esa bunday emas.\n\nReja bo'yicha 2031-yilga borib tizim O'zbekistondagi barcha xonadonlarni qamrab oladi.\n\nJahon banki bahosiga ko'ra, O'zbekiston 2031-yilga kelib umumiy tibbiy qamrov uchun zarur minimal moliyalashtirish darajasiga yetadigan yagona o'rtachadan past daromadli davlat bo'ladi.\n\nSiz bu haqda avval bilarmidingiz? Izohlarda yozing va postni ota-onangizga ulashing!",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#tibbiysugurta",
+        "#sogliqnisaqlash",
+        "#moliyaviysavodxonlik",
+        "#ozbekiston",
+        "#медстрахование",
+        "#страхование",
+        "#финграмотность"
+      ],
+      "sources": [
+        "https://anhor.uz/ru/obshestvo/elektronnie-medicinskiye-polisy-reforma-zdravoohraneniya",
+        "https://www.uzdaily.uz/ru/vb-uzbekistan-mozhet-vyiti-na-minimalnyi-uroven-finansirovaniia-zdravookhraneniia-dlia-vseobshchego-okhvata-k-2031-godu/"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-30T19:00",
+    "live": true,
+    "preview": false,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Davlat tibbiy sug'urtasi: siz to'laysizmi?",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Davlat tibbiy sug'urtasi: siz to'laysizmi?",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "heart-pulse",
+          "title": "Davlat tibbiy sug'urtasi: siz to'laysizmi?",
+          "body": "Keng tarqalgan xato fikrni birga aniqlaymiz",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "circle-check",
+          "title": "Qisqa javob: yo'q",
+          "body": "Amaldagi qonunchilikka ko'ra, davlat tibbiy sug'urtasi uchun aholidan hech qanday qo'shimcha to'lov olinmaydi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "circle-help",
+          "title": "Xato fikr qayerdan chiqadi?",
+          "body": "Ko'pchilik \"sug'urta\" bo'lsa, albatta badal to'lash kerak deb o'ylaydi. Davlat tibbiy sug'urtasida esa aholi qo'shimcha pul to'lamaydi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "stat",
+          "icon": "calendar",
+          "title": "Barcha xonadonlar qamrab olinadi",
+          "body": "Reja bo'yicha davlat tibbiy sug'urtasi tizimi O'zbekistondagi barcha xonadonlarni qamrab oladi.",
+          "stat_value": "2031",
+          "stat_label": "Maqsadli yil",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "globe",
+          "title": "Jahon banki bahosi",
+          "body": "Jahon banki: 2031-yilga borib O'zbekiston umumiy tibbiy qamrov uchun zarur minimal moliyalashtirish darajasiga yetadigan yagona o'rtachadan past daromadli davlat bo'ladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "cta",
+          "icon": "users",
+          "title": "Saqlab qo'ying va yaqinlaringizga ulashing",
+          "body": "Sug'urta haqida oddiy tilda - @sugurtaolami sahifasida. Obuna bo'ling!",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Davlat tibbiy sug'urtasi uchun pul to'lash kerakmi? Javob ko'pchilikni hayron qoldiradi.\n\nAmaldagi qonunchilikka ko'ra, davlat tibbiy sug'urtasi uchun aholidan hech qanday qo'shimcha to'lov olinmaydi.\n\n\"Sug'urta\" so'zini eshitib, ko'pchilik darhol badal to'lash kerak deb o'ylaydi. Davlat tibbiy sug'urtasida esa bunday emas.\n\nReja bo'yicha 2031-yilga borib tizim O'zbekistondagi barcha xonadonlarni qamrab oladi.\n\nJahon banki bahosiga ko'ra, O'zbekiston 2031-yilga kelib umumiy tibbiy qamrov uchun zarur minimal moliyalashtirish darajasiga yetadigan yagona o'rtachadan past daromadli davlat bo'ladi.\n\nSiz bu haqda avval bilarmidingiz? Izohlarda yozing va postni ota-onangizga ulashing!",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#tibbiysugurta",
+        "#sogliqnisaqlash",
+        "#moliyaviysavodxonlik",
+        "#ozbekiston",
+        "#медстрахование",
+        "#страхование",
+        "#финграмотность"
+      ],
+      "sources": [
+        "https://anhor.uz/ru/obshestvo/elektronnie-medicinskiye-polisy-reforma-zdravoohraneniya",
+        "https://www.uzdaily.uz/ru/vb-uzbekistan-mozhet-vyiti-na-minimalnyi-uroven-finansirovaniia-zdravookhraneniia-dlia-vseobshchego-okhvata-k-2031-godu/"
+      ]
+    },
+    "media_id": "18165206170507649",
+    "done": true,
+    "published_at": "2026-12-30T14:01:19+00:00",
+    "telegram_id": 244
   }
 ]
