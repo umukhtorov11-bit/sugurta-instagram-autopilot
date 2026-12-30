@@ -8557,5 +8557,85 @@
     "done": true,
     "published_at": "2026-12-30T04:02:36+00:00",
     "telegram_id": 235
+  },
+  {
+    "slot": "2026-12-30T12:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Icy roads on 30 December, warm New Year",
+    "post": {
+      "category": "literacy",
+      "topic": "30-dekabr yo'llarda yaxmalak, Yangi yilda iliq havo: haydovchilar uchun eslatma",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "foggy icy road",
+          "footage_alt": "fog road",
+          "film": "",
+          "figure": "",
+          "text": "30-dekabr: ayrim joylarda *tuman*, yo'llarda *yaxmalak*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "sunny city street winter",
+          "footage_alt": "sunny street",
+          "film": "",
+          "figure": "+10…+13°",
+          "text": "31-dekabr va 1-yanvar kunduzi havo *iliq* bo'ladi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "damaged car bumper",
+          "footage_alt": "car accident",
+          "film": "car_wreck",
+          "figure": "",
+          "text": "Kichik avariyada: *tinchlaning* va joyni suratga oling",
+          "seconds": 5
+        },
+        {
+          "footage_query": "insurance document desk",
+          "footage_alt": "contract document",
+          "film": "",
+          "figure": "",
+          "text": "Xabar berish *muddati* shartnomangizda yozilgan",
+          "seconds": 5
+        },
+        {
+          "footage_query": "car headlights night road",
+          "footage_alt": "driving road",
+          "film": "",
+          "figure": "",
+          "text": "Masofa saqlang, bayramga *sog'-omon* yeting",
+          "seconds": 4
+        }
+      ],
+      "caption": "Ertalab muz, bayramda bahor: ob-havo Yangi yil oldidan keskin o'zgaradi.\n\nO'zgidromet ma'lumotiga ko'ra, 30-dekabr kuni ayrim joylarda tuman tushishi, yo'llarda yaxmalak bo'lishi mumkin.\n\n31-dekabr va 1-yanvar kunlari kunduzi harorat +10…+13° gacha ko'tariladi, 2-yanvarda esa yana +5…+8° ga tushadi.\n\nKichik avariya bo'lsa nima qilish kerak?\n1. Tinchlaning, vaziyatni keskinlashtirmang.\n2. Joyni va mashinalarni turli tomondan suratga oling.\n3. Ikkinchi tomon bilan sug'urta polisi ma'lumotlarini almashing.\n4. Sug'urtachingizga xabar bering. Xabar berish muddati shartnomangizda yozilgan, uni hoziroq tekshirib qo'ying.\n\nAsosiy saboq: ob-havoga moslashing, tezlikni pasaytiring, masofa saqlang va shartnomangiz shartlarini oldindan bilib oling.\n\nBayramga sog'-omon yetib boring. Postni saqlab qo'ying va yo'lga chiqadigan yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#obhavo",
+        "#yangiyil",
+        "#haydovchilar",
+        "#OSGO",
+        "#страхование",
+        "#гололед",
+        "#погода",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://zamin.uz/uz/ozbekiston/231192-30-dekabr-kuni-ob-havo-qanday-bolishi-malum-qilindi.html",
+        "https://daryo.uz/2026/12/28/yangi-yilda-ozbekistonda-qanday-ob-havo-boladi/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "17934937341443941",
+    "done": true,
+    "published_at": "2026-12-30T07:10:00+00:00",
+    "youtube_id": "v9Od0-czE70",
+    "telegram_tries": 1,
+    "telegram_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   }
 ]
