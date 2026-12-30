@@ -8934,5 +8934,83 @@
     "done": true,
     "published_at": "2026-12-30T14:01:19+00:00",
     "telegram_id": 244
+  },
+  {
+    "slot": "2026-12-30T21:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Fireworks: 7,000 euros in 10 minutes vs. Uzbekistan ban",
+    "post": {
+      "category": "literacy",
+      "topic": "Fireworks: 7,000 euros in 10 minutes vs. Uzbekistan ban",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "fireworks night sky",
+          "footage_alt": "fireworks",
+          "film": "",
+          "figure": "7 000 yevro",
+          "text": "Bir nemis xaridorining puli *10 daqiqada* osmonga uchadi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "fireworks boxes shelf",
+          "footage_alt": "fireworks shop",
+          "film": "",
+          "figure": "192 mln yevro",
+          "text": "Nemislar 2025-yilgi bayram mavsumida *mushakka* sarflagan",
+          "seconds": 4
+        },
+        {
+          "footage_query": "cardboard boxes warehouse",
+          "footage_alt": "boxes storage",
+          "film": "",
+          "figure": "~4 mln dona",
+          "text": "O'zbekistonda taqiq: 848 holatda *noqonuniy* mahsulot topildi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator notebook desk",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "",
+          "text": "Bayram byudjeti: avval *zaxira fondi*, keyin xarajat",
+          "seconds": 4
+        },
+        {
+          "footage_query": "reading insurance document",
+          "footage_alt": "document",
+          "film": "",
+          "figure": "",
+          "text": "Uy polisidagi *yong'in* bandini o'qib chiqing",
+          "seconds": 5
+        }
+      ],
+      "caption": "10 daqiqa = 7 000 yevro 🎆\n\nGermaniyada bir xaridor har yili mushakka 6–7 ming yevro sarflaydi. Hammasi taxminan 10 daqiqada havoga uchib ketadi.\n\nGermaniya pirotexnika assotsiatsiyasi ma'lumotiga ko'ra, nemislar 2025-yilgi Yangi yil mavsumida 192 mln yevrolik mushak sotib olgan.\n\nO'zbekistonda esa vaziyat boshqacha: 2–5-xavf sinfidagi maishiy pirotexnikani olib kirish, sotish, saqlash va ishlatish taqiqlangan. Qariyb ikki oy davom etgan reydlarda 848 holatda 4 mlnga yaqin noqonuniy mahsulot aniqlangan.\n\nBayram byudjeti haqida bir maslahat. Byudjetni to'g'ri tuzing: avval zaxira fondiga ajrating, keyin bayram xarajatlarini rejalang. Shunda yanvar oyi xotirjam boshlanadi.\n\nUy sug'urtangiz bormi? Polisdagi \"yong'in\" bandini o'qib chiqing: qaysi holatlar qoplanadi, qaysilari istisno qilingan. Buni hodisadan oldin bilgan ma'qul.\n\nBayramni xavfsiz va tinch o'tkazing.\n\nPostni saqlab qo'ying va bayram byudjetini rejalayotgan yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#yangiyil",
+        "#xavfsizlik",
+        "#uysugurtasi",
+        "#страхование",
+        "#финграмотность",
+        "#новыйгод"
+      ],
+      "sources": [
+        "https://daryo.uz/2026/12/29/germaniyada-yangi-yil-mushaklari-savdosi-aholi-15-soatlab-navbatda-turib-7-ming-yevrogacha-sarflamoqda/",
+        "https://daryo.uz/2026/12/25/ozbekistonda-yangi-yil-tadbirlarida-xavfsizlikni-taminlash-uchun-20-mingdan-ortiq-xodim-safarbar-etildi/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18124936973048896",
+    "done": true,
+    "published_at": "2026-12-30T16:02:03+00:00",
+    "youtube_id": "NSYAM2uPj-U",
+    "telegram_id": 251
   }
 ]
