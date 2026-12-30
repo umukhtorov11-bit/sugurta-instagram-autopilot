@@ -8393,5 +8393,169 @@
         "https://daryo.uz/2026/12/25/ozbekistonda-yangi-yil-tadbirlarida-xavfsizlikni-taminlash-uchun-20-mingdan-ortiq-xodim-safarbar-etildi/"
       ]
     }
+  },
+  {
+    "slot": "2026-12-30T09:00",
+    "live": false,
+    "preview": true,
+    "category": "regulation",
+    "format": "video_carousel",
+    "topic": "2027-yilda sug'urtada nima o'zgaradi: 3 ta muhim sana",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "regulation",
+      "topic": "2027-yilda sug'urtada nima o'zgaradi: 3 ta muhim sana",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "stethoscope",
+          "title": "Sentyabr 2027: shifokorlar majburiy sug'urtalanadi",
+          "body": "QAROR QABUL QILINGAN. Prezident 17-dekabrda qaror imzoladi: tibbiyot va farmatsevtika xodimlari uchun majburiy kasbiy javobgarlik sug'urtasi joriy etiladi. Davlat va xususiy statsionarlar qamraladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "Iyul 2027: tartib hujjati tayyor bo'lishi kerak",
+          "body": "Sog'liqni saqlash vazirligi va Istiqbolli loyihalar milliy agentligi iyulgacha normativ-huquqiy hujjat tayyorlaydi. Holat sug'urta hodisasimi yoki yo'qmi, mustaqil klinik ekspertiza aniqlaydi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "heart-pulse",
+          "title": "2027: sog'liqni saqlashga xarajat 3,2% gacha",
+          "body": "BU REJA. Islohotga ko'ra xarajatlar 2027-yilda 3,2% gacha, 2031-yilda 5% gacha oshadi. 2031-yilgacha barcha xonadonlar davlat tibbiy sug'urtasi bilan qamralishi ko'zda tutilgan.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "car",
+          "title": "OSGO: cheklanmagan haydovchilar qonunda bor",
+          "body": "QONUN QABUL QILINGAN. 1154-son Qonun (22.06.2026): avtomobil egasi OSGOni cheklanmagan haydovchilar soni bilan rasmiylashtirishi mumkin. Manbalar: UzDaily, Anhor.uz, Oyina.uz.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "hospital corridor",
+          "footage_alt": "hospital",
+          "film": "",
+          "figure": "",
+          "text": "*2027-yil*: sug'urtada *3 ta muhim* o'zgarish",
+          "seconds": 6
+        }
+      ],
+      "caption": "2027-yilda sug'urtada nima o'zgaradi? Qaysilari hal bo'lgan, qaysilari hali reja — ajratib berdik.\n\n✅ Hal bo'lgan: 2027-yil sentyabridan tibbiyot va farmatsevtika xodimlari uchun majburiy kasbiy javobgarlik sug'urtasi. Prezident qarori 17-dekabrda imzolangan.\n\n📌 Muddat: tartibni belgilovchi normativ hujjat 2027-yil iyuligacha tayyorlanishi kerak.\n\n🗓 Reja: sog'liqni saqlash xarajatlari 2027-yilda 3,2% gacha, 2031-yilda 5% gacha oshishi rejalashtirilgan. Amaldagi qonunga ko'ra, aholidan davlat tibbiy sug'urtasi uchun qo'shimcha to'lov olinmaydi.\n\n🚗 Qonunda bor: 1154-son Qonun bilan OSGOni cheklanmagan haydovchilar soni bilan rasmiylashtirish mumkin.\n\nPostni saqlab qo'ying va shifokor do'stlaringizga ulashing. Sizningcha, qaysi o'zgarish eng muhim?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#tibbiysugurta",
+        "#OSGO",
+        "#2027",
+        "#qonun",
+        "#страхование",
+        "#Узбекистан",
+        "#ОСАГО",
+        "#медицинскоестрахование"
+      ],
+      "sources": [
+        "https://www.uzdaily.uz/en/uzbekistan-to-introduce-mandatory-medical-liability-insurance/",
+        "https://anhor.uz/ru/obshestvo/elektronnie-medicinskiye-polisy-reforma-zdravoohraneniya",
+        "https://oyina.uz/uz/posts/33515"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-30T09:00",
+    "live": true,
+    "preview": false,
+    "category": "regulation",
+    "format": "video_carousel",
+    "topic": "2027-yilda sug'urtada nima o'zgaradi: 3 ta muhim sana",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "regulation",
+      "topic": "2027-yilda sug'urtada nima o'zgaradi: 3 ta muhim sana",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "stethoscope",
+          "title": "Sentyabr 2027: shifokorlar majburiy sug'urtalanadi",
+          "body": "QAROR QABUL QILINGAN. Prezident 17-dekabrda qaror imzoladi: tibbiyot va farmatsevtika xodimlari uchun majburiy kasbiy javobgarlik sug'urtasi joriy etiladi. Davlat va xususiy statsionarlar qamraladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "Iyul 2027: tartib hujjati tayyor bo'lishi kerak",
+          "body": "Sog'liqni saqlash vazirligi va Istiqbolli loyihalar milliy agentligi iyulgacha normativ-huquqiy hujjat tayyorlaydi. Holat sug'urta hodisasimi yoki yo'qmi, mustaqil klinik ekspertiza aniqlaydi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "heart-pulse",
+          "title": "2027: sog'liqni saqlashga xarajat 3,2% gacha",
+          "body": "BU REJA. Islohotga ko'ra xarajatlar 2027-yilda 3,2% gacha, 2031-yilda 5% gacha oshadi. 2031-yilgacha barcha xonadonlar davlat tibbiy sug'urtasi bilan qamralishi ko'zda tutilgan.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "car",
+          "title": "OSGO: cheklanmagan haydovchilar qonunda bor",
+          "body": "QONUN QABUL QILINGAN. 1154-son Qonun (22.06.2026): avtomobil egasi OSGOni cheklanmagan haydovchilar soni bilan rasmiylashtirishi mumkin. Manbalar: UzDaily, Anhor.uz, Oyina.uz.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "hospital corridor",
+          "footage_alt": "hospital",
+          "film": "",
+          "figure": "",
+          "text": "*2027-yil*: sug'urtada *3 ta muhim* o'zgarish",
+          "seconds": 6
+        }
+      ],
+      "caption": "2027-yilda sug'urtada nima o'zgaradi? Qaysilari hal bo'lgan, qaysilari hali reja — ajratib berdik.\n\n✅ Hal bo'lgan: 2027-yil sentyabridan tibbiyot va farmatsevtika xodimlari uchun majburiy kasbiy javobgarlik sug'urtasi. Prezident qarori 17-dekabrda imzolangan.\n\n📌 Muddat: tartibni belgilovchi normativ hujjat 2027-yil iyuligacha tayyorlanishi kerak.\n\n🗓 Reja: sog'liqni saqlash xarajatlari 2027-yilda 3,2% gacha, 2031-yilda 5% gacha oshishi rejalashtirilgan. Amaldagi qonunga ko'ra, aholidan davlat tibbiy sug'urtasi uchun qo'shimcha to'lov olinmaydi.\n\n🚗 Qonunda bor: 1154-son Qonun bilan OSGOni cheklanmagan haydovchilar soni bilan rasmiylashtirish mumkin.\n\nPostni saqlab qo'ying va shifokor do'stlaringizga ulashing. Sizningcha, qaysi o'zgarish eng muhim?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#tibbiysugurta",
+        "#OSGO",
+        "#2027",
+        "#qonun",
+        "#страхование",
+        "#Узбекистан",
+        "#ОСАГО",
+        "#медицинскоестрахование"
+      ],
+      "sources": [
+        "https://www.uzdaily.uz/en/uzbekistan-to-introduce-mandatory-medical-liability-insurance/",
+        "https://anhor.uz/ru/obshestvo/elektronnie-medicinskiye-polisy-reforma-zdravoohraneniya",
+        "https://oyina.uz/uz/posts/33515"
+      ]
+    },
+    "media_id": "18089368457398733",
+    "done": true,
+    "published_at": "2026-12-30T04:02:36+00:00",
+    "telegram_id": 235
   }
 ]
