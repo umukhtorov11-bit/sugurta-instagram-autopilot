@@ -9699,5 +9699,158 @@
     "published_at": "2026-12-31T16:01:06+00:00",
     "youtube_id": "hg7NdxnxpxE",
     "telegram_id": 264
+  },
+  {
+    "slot": "2027-01-01T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Central Bank warns mobile banking app functions may be temporarily limited over the holidays",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Markaziy bank: bayramlarda bank mobil ilovalarining ayrim funksiyalari vaqtincha cheklanishi mumkin",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "smartphone loading screen",
+          "footage_alt": "smartphone",
+          "film": "",
+          "figure": "",
+          "text": "Yangi yil kechasi *bank ilovasi* ochilmasa nima qilasiz?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "banking app phone",
+          "footage_alt": "phone screen",
+          "film": "",
+          "figure": "",
+          "text": "MB: ilovalarning ayrim funksiyalari *vaqtincha cheklanishi* mumkin",
+          "seconds": 5
+        },
+        {
+          "footage_query": "atm machine card",
+          "footage_alt": "bank card",
+          "film": "",
+          "figure": "",
+          "text": "Hisobingiz joyida: *karta va bankomat* ishlashda davom etadi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "phone security lock",
+          "footage_alt": "padlock",
+          "film": "",
+          "figure": "163,4 mlrd",
+          "text": "2026-yilning 11 oyida *CardBlock* to‘xtatgan o‘tkazmalar, so‘m",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands holding smartphone",
+          "footage_alt": "smartphone hands",
+          "film": "",
+          "figure": "",
+          "text": "SMS-kodni *hech kimga* aytmang, ilovani faqat rasmiy manbadan yangilang",
+          "seconds": 5
+        }
+      ],
+      "caption": "Yangi yil kechasi bank ilovasi ochilmasa? 📱🎄\n\nDasturxon tayyor, sovg‘a o‘tkazmasini yubormoqchisiz, ilova esa aylanib qolaveradi. Shunda buvijon sumkasidan plastik kartani chiqaradi: \"Zaxira bor!\" 😄\n\n30.12.2026 kuni Markaziy bank tijorat banklari bilan kiberxavfsizlik va firibgarlikka qarshi kurash masalasida yig‘ilish o‘tkazdi. Bayram kunlarida bank mobil ilovalarining ayrim funksiyalari vaqtincha cheklanishi mumkin.\n\nPulingiz joyida: banklar ma’lum qilishicha, cheklovlar mijozlarning hisob raqamlariga ta’sir qilmaydi.\n\nZaxira reja:\n• plastik karta bilan to‘lov\n• bankomatdan foydalanish\n• imkon bo‘lsa, boshqa bank yoki to‘lov tashkiloti ilovasi\n\nRaqam: 2026-yilning 11 oyida CardBlock tizimi orqali 163,4 mlrd so‘mlik o‘tkazmalar bloklangan. Ayrim banklar sun’iy intellekt kibertahdidlarni kuchaytirayotganini aytgan.\n\nXavfsizlik qoidalari:\n• ilovani faqat rasmiy manbadan yangilang\n• bankingizning rasmiy xabarlarini kuzating\n• SMS-kodni hech kimga, hatto \"bank xodimi\"ga ham aytmang\n\nRaqamli pul ham, oddiy hayot kabi, zaxirani yaxshi ko‘radi. Saqlab qo‘ying va bayram dasturxoni atrofidagilarga ulashing. Sizda zaxira karta bormi?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#kiberxavfsizlik",
+        "#markaziybank",
+        "#yangiyil",
+        "#финансоваяграмотность",
+        "#кибербезопасность",
+        "#мошенничество",
+        "#банк"
+      ],
+      "sources": [
+        "https://cbu.uz/ru/press_center/releases/5296874/",
+        "https://kun.uz/news/2026/12/30/bank-mobil-ilovalarining-ayrim-funktsiyalari-vaqtincha-cheklanishi-mumkin-67142",
+        "https://www.spot.uz/ru/2026/12/30/bank-cyberthreats"
+      ]
+    }
+  },
+  {
+    "slot": "2027-01-01T15:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Fog closes airports during the holiday travel rush",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Tuman aeroportlarni yopdi: sayohat sug‘urtasi polisida nimani tekshirish kerak",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "foggy airport runway",
+          "footage_alt": "fog airplane",
+          "film": "",
+          "figure": "",
+          "text": "Tuman tushdi, reys *boshqa shaharga* qo‘ndi. Sug‘urta nima deydi?",
+          "seconds": 5
+        },
+        {
+          "footage_query": "airport fog visibility",
+          "footage_alt": "foggy runway lights",
+          "film": "",
+          "figure": "400 m",
+          "text": "31-dekabr: *Andijon* aeroportida tuman, parvozlar cheklandi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "airport departures board",
+          "footage_alt": "flight information board",
+          "film": "",
+          "figure": "30 ta reys",
+          "text": "7-dekabr: Toshkentda tuman, reyslar *boshqa aeroportlarga*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "reading insurance document",
+          "footage_alt": "document hands",
+          "film": "",
+          "figure": "",
+          "text": "Polisingizda *reys kechikishi* bandi bormi? Shartlarni o‘qing",
+          "seconds": 5
+        },
+        {
+          "footage_query": "boarding pass hand",
+          "footage_alt": "plane ticket",
+          "film": "",
+          "figure": "",
+          "text": "Chipta, boarding pass va *ma’lumotnomani* saqlang",
+          "seconds": 4
+        }
+      ],
+      "caption": "Andijonga uchdingiz, Namanganga qo‘ndingiz. Tuman tushganda sug‘urta nima deydi?\n\n31-dekabr kuni soat 07:38 dan Andijon aeroportida quyuq tuman sabab samolyotlarning uchishi va qo‘nishi cheklandi: ko‘rinish 400 metrgacha tushdi.\n\n25-dekabr kuni Madina–Andijon reysi Namanganga yo‘naltirildi. 7-dekabr kuni esa Toshkent aeroportida tuman tufayli 30 ta reys boshqa aerodromlarga qo‘ndi.\n\nYo‘lovchilar ham ko‘paymoqda: 2026-yilda O‘zbekiston aeroportlari birinchi marta bir yilda 17 mln yo‘lovchiga xizmat ko‘rsatdi (2025-yilda 15,5 mln). 1-yanvar kuni ham ayrim hududlarda tuman bo‘lishi mumkin.\n\nSayohat sug‘urtasi bo‘lsa, nimani tekshirish kerak:\n— Polisingizda «reys kechikishi» yoki «reys o‘zgarishi» bandi bormi?\n— Ob-havo sababli kechikish qoplanadimi yoki istisnolar ro‘yxatidami?\n— Necha soatlik kechikishdan keyin band kuchga kiradi?\n\nHar bir polis har xil. Qoplash faqat shartnomada yozilgan shartlar asosida ko‘rib chiqiladi, shuning uchun sayohatdan oldin shartlarni o‘qing.\n\nHujjatlarni saqlang: chipta, boarding pass va aviakompaniyaning kechikish haqidagi ma’lumotnomasi.\n\nSafarga chiqayotgan yaqiningizga yuboring, postni saqlab qo‘ying.",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "sayohatsugurtasi",
+        "aeroport",
+        "tuman",
+        "reyskechikishi",
+        "moliyaviysavodxonlik",
+        "страхование",
+        "страхованиепутешествий",
+        "авиаперелет"
+      ],
+      "sources": [
+        "https://kun.uz/news/2026/12/31/andijon-aeroportida-quyuq-tuman-sabab-samolyotlarning-uchishi-va-qonishi-cheklandi-67192",
+        "https://daryo.uz/2026/12/31/andijon-aeroportida-tuman-sababli-samolyotlarni-qabul-qilish-cheklandi/",
+        "https://www.gazeta.uz/oz/2026/12/07/fog/",
+        "https://yuz.uz/uz/news/toskent-aeroportida-tuman-tufaili-30-ta-reis-zaxira-aerodrom",
+        "https://www.gazeta.uz/ru/2026/12/30/uzbekistan-airports/",
+        "https://kun.uz/news/2026/12/31/2027-yilning-birinchi-kunida-qanday-ob-havo-boladi-67234"
+      ]
+    }
   }
 ]
