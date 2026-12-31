@@ -9237,5 +9237,143 @@
         "https://www.intellinews.com/uzbekistans-headline-inflation-moves-up-0-5-pp-to-7-in-nov/"
       ]
     }
+  },
+  {
+    "slot": "2026-12-31T09:00",
+    "live": false,
+    "preview": true,
+    "category": "news",
+    "format": "video_carousel",
+    "topic": "Tabiiy ofatlar zarari 2026-yilda kamaydi: 90 mlrd dollar",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "news",
+      "topic": "Tabiiy ofatlar zarari 2026-yilda kamaydi: 90 mlrd dollar",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "trending-down",
+          "title": "Zarar 112 mlrd dan 90 mlrd dollarga tushdi",
+          "body": "Swiss Re Institute bahosiga ko'ra, 2026-yilda tabiiy ofatlardan sug'urtalangan zarar taxminan 90 mlrd dollarni tashkil etdi. 2025-yilda bu ko'rsatkich 112 mlrd dollar edi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "cloud-lightning",
+          "title": "Asosiy zarba: kuchli momaqaldiroqlar",
+          "body": "Pasayishga qaramay, faqat kuchli momaqaldiroqlarning o'zi kamida 53 mlrd dollarlik sug'urtalangan zarar keltirdi. Bu yillik umumiy zararning yarmidan ko'pi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "newspaper",
+          "title": "Manba",
+          "body": "Ma'lumotlar Swiss Re Institute baholariga asoslangan, Claims Journal nashri 2026-yil 17-dekabrda xabar bergan. Sug'urtalangan zarar: ofatlar oqibatida sug'urta kompaniyalari qoplaydigan qism.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "thunderstorm lightning sky",
+          "footage_alt": "storm clouds",
+          "film": "",
+          "figure": "90 mlrd $",
+          "text": "2026-yilda tabiiy ofatlar zarari *kamaydi*",
+          "seconds": 6
+        }
+      ],
+      "caption": "🌩 2026-yilda tabiiy ofatlar sug'urtaga kamroq zarar keltirdi, ammo momaqaldiroqlar xavfi pasaymadi.\n\nSwiss Re Institute bahosiga ko'ra, yil davomida tabiiy ofatlardan sug'urtalangan zarar taxminan 90 mlrd dollarni tashkil etdi. 2025-yilda bu ko'rsatkich 112 mlrd dollar edi.\n\nBiroq faqat kuchli momaqaldiroqlarning o'zi kamida 53 mlrd dollarlik sug'urtalangan zarar keltirdi. Bu umumiy summaning yarmidan ko'pi.\n\nSug'urtalangan zarar: ofatlar oqibatida sug'urta kompaniyalari to'laydigan qism. Haqiqiy iqtisodiy zarar odatda bundan ham katta bo'ladi.\n\nManba: Swiss Re Institute, Claims Journal (17.12.2026).\n\nSizning uyingiz yoki mol-mulkingiz tabiiy ofatlardan sug'urtalanganmi? Fikringizni izohlarda yozing va postni saqlab qo'ying 📌",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#tabiiyofat",
+        "#sugurtayangiliklari",
+        "#moliyaviysavodxonlik",
+        "#страхование",
+        "#стихийныебедствия",
+        "#новостистрахования"
+      ],
+      "sources": [
+        "https://www.claimsjournal.com/news/national/2026/12/17/341887.htm"
+      ]
+    }
+  },
+  {
+    "slot": "2026-12-31T09:00",
+    "live": true,
+    "preview": false,
+    "category": "news",
+    "format": "video_carousel",
+    "topic": "Tabiiy ofatlar zarari 2026-yilda kamaydi: 90 mlrd dollar",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "news",
+      "topic": "Tabiiy ofatlar zarari 2026-yilda kamaydi: 90 mlrd dollar",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "trending-down",
+          "title": "Zarar 112 mlrd dan 90 mlrd dollarga tushdi",
+          "body": "Swiss Re Institute bahosiga ko'ra, 2026-yilda tabiiy ofatlardan sug'urtalangan zarar taxminan 90 mlrd dollarni tashkil etdi. 2025-yilda bu ko'rsatkich 112 mlrd dollar edi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "cloud-lightning",
+          "title": "Asosiy zarba: kuchli momaqaldiroqlar",
+          "body": "Pasayishga qaramay, faqat kuchli momaqaldiroqlarning o'zi kamida 53 mlrd dollarlik sug'urtalangan zarar keltirdi. Bu yillik umumiy zararning yarmidan ko'pi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "newspaper",
+          "title": "Manba",
+          "body": "Ma'lumotlar Swiss Re Institute baholariga asoslangan, Claims Journal nashri 2026-yil 17-dekabrda xabar bergan. Sug'urtalangan zarar: ofatlar oqibatida sug'urta kompaniyalari qoplaydigan qism.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "thunderstorm lightning sky",
+          "footage_alt": "storm clouds",
+          "film": "",
+          "figure": "90 mlrd $",
+          "text": "2026-yilda tabiiy ofatlar zarari *kamaydi*",
+          "seconds": 6
+        }
+      ],
+      "caption": "🌩 2026-yilda tabiiy ofatlar sug'urtaga kamroq zarar keltirdi, ammo momaqaldiroqlar xavfi pasaymadi.\n\nSwiss Re Institute bahosiga ko'ra, yil davomida tabiiy ofatlardan sug'urtalangan zarar taxminan 90 mlrd dollarni tashkil etdi. 2025-yilda bu ko'rsatkich 112 mlrd dollar edi.\n\nBiroq faqat kuchli momaqaldiroqlarning o'zi kamida 53 mlrd dollarlik sug'urtalangan zarar keltirdi. Bu umumiy summaning yarmidan ko'pi.\n\nSug'urtalangan zarar: ofatlar oqibatida sug'urta kompaniyalari to'laydigan qism. Haqiqiy iqtisodiy zarar odatda bundan ham katta bo'ladi.\n\nManba: Swiss Re Institute, Claims Journal (17.12.2026).\n\nSizning uyingiz yoki mol-mulkingiz tabiiy ofatlardan sug'urtalanganmi? Fikringizni izohlarda yozing va postni saqlab qo'ying 📌",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#tabiiyofat",
+        "#sugurtayangiliklari",
+        "#moliyaviysavodxonlik",
+        "#страхование",
+        "#стихийныебедствия",
+        "#новостистрахования"
+      ],
+      "sources": [
+        "https://www.claimsjournal.com/news/national/2026/12/17/341887.htm"
+      ]
+    },
+    "media_id": "18085394888402965",
+    "done": true,
+    "published_at": "2026-12-31T04:01:32+00:00",
+    "telegram_id": 253
   }
 ]
