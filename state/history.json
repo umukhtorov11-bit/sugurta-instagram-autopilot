@@ -9457,5 +9457,84 @@
     "published_at": "2026-12-31T07:12:32+00:00",
     "youtube_id": "3z3RhBsaKV4",
     "telegram_id": 257
+  },
+  {
+    "slot": "2026-12-31T15:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Young-family mortgage: new procedure from 1 January 2027",
+    "post": {
+      "category": "literacy",
+      "topic": "Young-family mortgage: new procedure from 1 January 2027",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "apartment keys hand",
+          "footage_alt": "house keys",
+          "film": "",
+          "figure": "",
+          "text": "Yosh oilalarga ipoteka: *1-yanvardan* yangi tartib",
+          "seconds": 4
+        },
+        {
+          "footage_query": "calculator loan documents",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "",
+          "text": "Asosiy stavkadan ortiq foizni *byudjet* qoplaydi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "water leak kitchen",
+          "footage_alt": "flooded floor",
+          "film": "",
+          "figure": "",
+          "text": "Ipoteka yillab, *quvur* esa 1 kunda",
+          "seconds": 5
+        },
+        {
+          "footage_query": "apartment interior living room",
+          "footage_alt": "apartment",
+          "film": "",
+          "figure": "",
+          "text": "*Uy-joy* va *hayot* sug'urtasi: ikki xil himoya",
+          "seconds": 6
+        },
+        {
+          "footage_query": "signing contract pen",
+          "footage_alt": "contract",
+          "film": "",
+          "figure": "",
+          "text": "Shartnomada *sug'urta bandi* bormi? Imzodan oldin so'rang",
+          "seconds": 5
+        }
+      ],
+      "caption": "Kalit qo'lda. Endi-chi?\n\n2027-yil 1-yanvardan uy-joyga muhtoj yosh oilalar uchun ipotekaning yangi tartibi boshlanadi. U birlamchi bozordan kvartira sotib olishga tegishli.\n\nDastur bo'yicha ipoteka foizining Markaziy bank asosiy stavkasidan ortiq qismini davlat byudjeti qoplaydi. Asos: Prezidentning 2026-yil 20-apreldagi PF-66-son farmoni.\n\nShuningdek, 2027-yil 1-yanvardan ayrim tibbiyot va farmatsevtika xodimlari uchun ipoteka boshlang'ich badalining 25 foizini qoplash imtiyozi uzaytiriladi.\n\nKalitni olish - yo'lning boshi xolos. Ipoteka yillab to'lanadi, qo'shnining quvuri esa bir kunda yangi oshxonani suv bostirishi mumkin.\n\nIkki xil himoyani farqlang:\n- Uy-joy sug'urtasi kvartiraning o'zini himoya qiladi: suv bosishi, yong'in kabi xavflardan.\n- Hayot sug'urtasi oilani himoya qiladi: daromad topuvchi kredit to'lay olmay qolgan holatda.\n\nBankdagi ipoteka shartnomasida sug'urta bandi bormi? Qaysi xavflar qoplanadi va kim to'laydi? Imzodan oldin bankingizdan so'rang.\n\nPostni saqlab qo'ying va uy olishni rejalashtirayotgan yaqinlaringizga yuboring.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#ipoteka",
+        "#yoshoila",
+        "#uyjoysugurtasi",
+        "#hayotsugurtasi",
+        "#moliyaviysavodxonlik",
+        "#ипотека",
+        "#страхование"
+      ],
+      "sources": [
+        "https://www.gazeta.uz/oz/2026/12/30/january/",
+        "https://www.gazeta.uz/oz/2026/04/23/yosh-oila/",
+        "https://lex.uz/uz/docs/-8155028"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "17918178882595980",
+    "done": true,
+    "published_at": "2026-12-31T10:01:04+00:00",
+    "youtube_id": "pJD5YUrocMY",
+    "telegram_id": 260
   }
 ]
