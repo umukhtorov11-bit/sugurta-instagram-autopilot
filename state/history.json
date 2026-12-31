@@ -9620,5 +9620,84 @@
     "done": true,
     "published_at": "2026-12-31T14:00:22+00:00",
     "telegram_id": 262
+  },
+  {
+    "slot": "2026-12-31T21:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Services up 9.5%: underinsurance check for 2027",
+    "post": {
+      "category": "literacy",
+      "topic": "Xizmatlar 9,5% qimmatladi: 2027-yil uchun sug'urta summasini tekshirish",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "car repair workshop",
+          "footage_alt": "auto mechanic",
+          "film": "",
+          "figure": "+9,5%",
+          "text": "*Xizmatlar* 11 oyda qimmatladi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "receipt calculator desk",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "7%",
+          "text": "Noyabrda *yillik inflyatsiya*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "insurance policy document",
+          "footage_alt": "document folder",
+          "film": "",
+          "figure": "",
+          "text": "Usta narxi o'sdi, *sug'urta summasi*-chi?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "repair invoice calculator",
+          "footage_alt": "invoice",
+          "film": "",
+          "figure": "",
+          "text": "Summa ta'mir narxidan past bo'lsa, *farqni* o'zingiz to'laysiz",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calendar office desk",
+          "footage_alt": "calendar",
+          "film": "",
+          "figure": "",
+          "text": "2027 uchun tekshiring: *summa, franshiza*, muddat",
+          "seconds": 5
+        }
+      ],
+      "caption": "Eski polis, yangi narxlar: 2027-yilga sug'urtangiz tayyormi?\n\n2026-yilning yanvar–noyabr oylarida iste'mol narxlari 6,1% o'sdi. Asosiy guruhlar ichida eng tez xizmatlar qimmatladi: 9,5%. Noyabrda yillik inflyatsiya 7% ga yetdi (oktyabrda 6,5% edi).\n\nBu sug'urtaga qanday aloqador? Ta'mir, usta xizmati, ehtiyot qismlar narxi o'sadi, polisdagi sug'urta summasi esa o'zgarmay qoladi.\n\nOddiy qilib aytganda: agar sug'urta summasi mulkni tiklash yoki ta'mirlash narxidan past bo'lsa, yetishmagan farqni o'zingiz to'laysiz. Buni to'liq sug'urtalanmaganlik deyiladi. Aniq to'lov tartibi shartnoma shartlariga bog'liq.\n\n2027-yil uchun 3 ta tekshiruv:\n1. Sug'urta summasi — bugungi narxlarga mosmi?\n2. Franshiza — zararning qancha qismini o'zingiz qoplaysiz?\n3. Polis tugash sanasi — muddat o'tib ketmaganmi?\n\nYangi yil — polisni ham yangilash vaqti. Savollar bo'lsa, shartnomangizni sug'urtalovchingiz bilan birga ko'rib chiqing.\n\nPostni saqlab qo'ying va polisini yangilashi kerak bo'lgan yaqinlaringizga ulashing. Sizning polisingiz qachon tugaydi?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#inflyatsiya",
+        "#polis",
+        "#franshiza",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#инфляция",
+        "#узбекистан"
+      ],
+      "sources": [
+        "https://www.trend.az/casia/uzbekistan/4262565.html",
+        "https://www.intellinews.com/uzbekistans-headline-inflation-moves-up-0-5-pp-to-7-in-nov/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18164447554450830",
+    "done": true,
+    "published_at": "2026-12-31T16:01:06+00:00",
+    "youtube_id": "hg7NdxnxpxE",
+    "telegram_id": 264
   }
 ]
