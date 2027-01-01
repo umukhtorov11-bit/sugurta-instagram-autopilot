@@ -10374,5 +10374,227 @@
     "published_at": "2027-01-01T16:01:31+00:00",
     "youtube_id": "dT4Ua6eqmfg",
     "telegram_id": 277
+  },
+  {
+    "slot": "2027-01-02T12:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "902 babies on the first day of 2027: protecting a young family",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "902 babies on the first day of 2027: protecting a young family",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "maternity hospital building",
+          "footage_alt": "hospital building",
+          "film": "",
+          "figure": "902",
+          "text": "2027-yilning *ilk kuni* 17:00 gacha tug'ilgan chaqaloqlar",
+          "seconds": 4
+        },
+        {
+          "footage_query": "knitted baby booties",
+          "footage_alt": "baby crib",
+          "film": "",
+          "figure": "9 juft egizak",
+          "text": "*480 o'g'il* va *422 qiz*, shu jumladan egizaklar",
+          "seconds": 4
+        },
+        {
+          "footage_query": "map pins regions",
+          "footage_alt": "map",
+          "film": "",
+          "figure": "118",
+          "text": "*Samarqand* 1-o'rinda, Farg'ona 109 bilan ikkinchi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "family budget notebook",
+          "footage_alt": "notebook checklist",
+          "film": "",
+          "figure": "",
+          "text": "Yangi ota-onalar uchun 3 savol: *hayot*, *sog'liq*, *jamg'arma*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "pension documents desk",
+          "footage_alt": "documents",
+          "film": "",
+          "figure": "",
+          "text": "Boquvchisini yo'qotganlik pensiyasi *arizasiz* tayinlanadi",
+          "seconds": 5
+        }
+      ],
+      "caption": "Barcha yangi ota-onalarni tabriklaymiz! 🎉\n\n2027-yilning ilk 902 nafar yurtdoshi 👶 Sog'liqni saqlash vazirligi matbuot xizmati ma'lumotiga ko'ra, 1-yanvar kuni soat 17:00 gacha O'zbekistonda 902 nafar chaqaloq dunyoga keldi: 480 nafar o'g'il va 422 nafar qiz. Ular orasida 9 juft egizak (18 nafar bola) bor.\n\nViloyatlar bo'yicha yetakchilar:\n🥇 Samarqand: 118\n🥈 Farg'ona: 109\n🥉 Surxondaryo: 96\nNamangan: 90\nAndijon: 68\n\nOilaga yangi a'zo qo'shilishi oilaning moliyaviy himoyasini qayta ko'rib chiqish uchun eng to'g'ri payt. Yangi ota-onalar uchun 3 savol:\n1️⃣ Oila boquvchisining hayoti sug'urtalanganmi?\n2️⃣ Chaqaloq sog'liq polisiga qo'shildimi?\n3️⃣ Bola uchun har oylik jamg'arma boshlandimi?\n\nYangilik: 1-yanvardan boquvchisini yo'qotganlik pensiyasi fuqaroning alohida arizasisiz tayinlanadi. Davlat himoyasi oilaning asosi, shaxsiy moliyaviy reja esa unga qo'shimcha bo'ladi.\n\nYaqinda ota-ona bo'lgan do'stlaringizga ulashing. Siz oilangiz uchun qaysi savolga allaqachon javob topgansiz?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#oila",
+        "#chaqaloq",
+        "#moliyaviysavodxonlik",
+        "#yangiyil2027",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#семья",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://www.gazeta.uz/ru/2027/01/01/births/",
+        "https://zamin.uz/uz/jamiyat/231389-ozbekistonda-2027-yilning-ilk-kunida-902-nafar-chaqaloq-tugildi.html",
+        "https://kun.uz/news/2026/12/24/2027-yil-1-yanvardan-ozbekistonda-nimalar-ozgaradi-65267"
+      ]
+    }
+  },
+  {
+    "slot": "2027-01-02T15:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Property tax up + January frost: is your home protected?",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Uy-joy solig'i oshdi va yanvar sovug'i: uyingiz himoyalanganmi?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "house keys door",
+          "footage_alt": "apartment door",
+          "film": "",
+          "figure": "",
+          "text": "Uy uchun soliq to'laysiz. Uyning o'zi *himoyalanganmi?*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "calculator tax documents",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "0,38%",
+          "text": "1-yanvardan uy-joy solig'i 0,36% dan *oshdi*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "frozen water pipe",
+          "footage_alt": "frost window",
+          "film": "",
+          "figure": "-5°",
+          "text": "5–7-yanvar kechalari *sovuq*: quvurlar xavf ostida",
+          "seconds": 5
+        },
+        {
+          "footage_query": "water leak ceiling",
+          "footage_alt": "water damage",
+          "film": "window_repair",
+          "figure": "",
+          "text": "Quvur yorilsa, qo'shni zararini *kim to'laydi?*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "reading insurance document",
+          "footage_alt": "document",
+          "film": "",
+          "figure": "",
+          "text": "Polis shartlarini *sovuqdan oldin* tekshiring",
+          "seconds": 5
+        }
+      ],
+      "caption": "Uy uchun soliq to'laysiz. Uyning o'zi himoyalanganmi?\n\n1-yanvardan jismoniy shaxslar uchun mol-mulk solig'i oshdi. 200 kv.m gacha bo'lgan uy, kvartira va dala hovlilar uchun stavka kadastr qiymatining 0,36% idan 0,38% iga ko'tarildi. Shaharlarda 200–500 kv.m uylar uchun 0,48% dan 0,5% ga, 500 kv.m dan katta uylar uchun 0,64% dan 0,68% ga.\n\nMasalan: kadastr qiymati 500 mln so'm bo'lsa, soliq 1,8 mln so'mdan 1,9 mln so'mga oshadi (rasmiy stavkalar bo'yicha hisob, real holat emas).\n\nEndi ob-havo. O'zgidromet ma'lumotiga ko'ra, 5–7-yanvar kechalari 0–5 daraja sovuq kutilmoqda, yanvarda harorat -20 darajagacha tushishi mumkin. Balkondagi quvur yorilsa, suv pastdagi qo'shnining shiftiga ham yetib boradi.\n\nKim to'laydi?\n- O'z kvartirangiz zarari: uy-joy sug'urtasi\n- Qo'shni kvartirasiga yetgan zarar: fuqarolik javobgarligi sug'urtasi\n\nPolisdagi mayda shriftni o'qing:\n- Suv toshqini qoplanadimi?\n- Franshiza bormi?\n- Naqd pul va qimmatbaho buyumlar kiradimi?\n\nSovuqdan oldin 3 ish:\n1. Balkondagi quvurlarni isiting\n2. Asosiy suv kranining joyini biling\n3. Polis nusxasini qo'l ostida saqlang\n\nSoliq majburiy. Uyni himoya qilish esa o'z qaroringiz. Sug'urta shartlari kompaniya va shartnomaga qarab farq qiladi, shuning uchun aniq shartlarni o'z polisingizdan tekshiring.\n\nSaqlab qo'ying va qo'shningizga ham yuboring: quvur uniki bo'lsa ham, shift sizniki bo'lishi mumkin.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#uyjoysugurtasi",
+        "#molmulksoligi",
+        "#moliyaviysavodxonlik",
+        "#страхование",
+        "#страхованиеквартиры",
+        "#налогнаимущество",
+        "#Uzbekistan"
+      ],
+      "sources": [
+        "https://anhor.uz/uzl/news/ozbekistonda-1-yanvardan-mol-mulk-va-yer-soliqlari-oshdi",
+        "https://www.spot.uz/oz/2026/12/31/property-tax-2027",
+        "https://daryo.uz/2026/12/31/ozbekistonda-3-yanvardan-havo-soviydi-yomgir-va-qor-yogadi/",
+        "https://daryo.uz/2026/12/28/ozbekistonda-yanvar-oyida-havo-harorati-20-darajagacha-sovuq-bolishi-mumkin/"
+      ]
+    }
+  },
+  {
+    "slot": "2027-01-02T21:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "2026 currency recap: dollar up 136 times, down 113 times",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "2026-yil valyuta yakuni: dollar 136 marta oshdi, 113 marta tushdi",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "currency exchange board",
+          "footage_alt": "exchange rate screen",
+          "film": "",
+          "figure": "+2,32%",
+          "text": "2026-yilda dollar *12 025* so'mdan *12 303* so'mga chiqdi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "stock chart screen",
+          "footage_alt": "chart monitor",
+          "film": "",
+          "figure": "136↑ / 113↓",
+          "text": "Dollar ruletkasi: *7 oy* qimmatladi, *5 oy* arzonladi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calendar on desk",
+          "footage_alt": "calendar",
+          "film": "",
+          "figure": "−4,77%",
+          "text": "Kurs baribir *2024-yil oxiridagidan* past",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator notebook desk",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "",
+          "text": "Kursni *oldindan bilib bo'lmaydi*, jamg'armani himoya qiling",
+          "seconds": 5
+        },
+        {
+          "footage_query": "house door keys",
+          "footage_alt": "house",
+          "film": "",
+          "figure": "",
+          "text": "Uyda naqd pul saqlaysizmi? *Polisingizni* tekshiring",
+          "seconds": 4
+        }
+      ],
+      "caption": "Dollar ruletkasi: 136 marta oshdi, 113 marta tushdi.\n\n2026-yilda dollarning rasmiy kursi 278,52 so'mga (2,32%) oshdi: 12 025,33 so'mdan 12 303,85 so'mga.\n\nGazeta.uz hisobiga ko'ra, yil davomida kurs 136 marta ko'tarilgan va 113 marta pasaygan. Dollar 7 oyda qimmatlagan, 5 oyda arzonlagan.\n\nShunga qaramay, rasmiy kurs 2024-yil oxiridagi darajasidan hamon 4,77% (616,63 so'm) past.\n\nXulosa oddiy: kursni har kuni ishonch bilan bashorat qilib bo'lmaydi. Uni \"tutishga\" urinish o'rniga jamg'armangizni himoya qilish haqida o'ylash foydaliroq.\n\nNimalarga e'tibor berish mumkin:\n- Favqulodda jamg'armani o'zingiz xarajat qiladigan valyutada, 3–6 oylik xarajat miqdorida saqlash foydali bo'lishi mumkin.\n- Yostiq ostidagi naqd pul yong'in va o'g'rilikdan himoyalanmagan.\n- Uy sug'urtasi bo'lsa, u uydagi naqd pulni qoplaydimi yoki yo'qmi, shartnomangizdan tekshiring.\n\nBu investitsiya maslahati emas.\n\nSiz jamg'armangizni qaysi valyutada saqlaysiz? Postni saqlab qo'ying va yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#dollarkursi",
+        "#moliyaviysavodxonlik",
+        "#jamgarma",
+        "#uzbekistan",
+        "#курсдоллара",
+        "#страхование",
+        "#финграмотность"
+      ],
+      "sources": [
+        "https://www.gazeta.uz/oz/2026/12/30/usd-sum/"
+      ]
+    }
   }
 ]
