@@ -10015,5 +10015,207 @@
     "published_at": "2027-01-01T10:01:09+00:00",
     "youtube_id": "q7wOOD3BY-s",
     "telegram_id": 268
+  },
+  {
+    "slot": "2027-01-01T19:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Mukofot va to'lov: sug'urta qanday ishlaydi",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Mukofot va to‘lov: sug‘urta qanday ishlaydi",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield",
+          "title": "Mukofot va to‘lov: sug‘urta qanday ishlaydi?",
+          "body": "O‘zbekiston bozorining 2026-yil 9 oylik real raqamlari bilan oddiy tushuntiramiz",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "users",
+          "title": "Sug‘urta: ko‘pchilik oz to‘laydi, zarar ko‘rgan oladi",
+          "body": "Minglab odamlar kichik mukofot to‘laydi va umumiy fond yig‘iladi. Kimdir zarar ko‘rsa, to‘lov shu fonddan qilinadi. Bu tamoyil risklarni taqsimlash deb ataladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "stat",
+          "icon": "coins",
+          "title": "Yanvar–sentyabrda yig‘ilgan mukofotlar",
+          "body": "Bir yil oldin 9,8 trln so‘m edi, o‘sish 27,3%. Shartnomalar soni 9 mln dan 9,6 mln ga yetdi. Aholi jon boshiga 315 300 so‘m mukofot to‘g‘ri keldi.",
+          "stat_value": "12,5 trln so‘m",
+          "stat_label": "9 oylik mukofotlar",
+          "bullets": []
+        },
+        {
+          "kind": "stat",
+          "icon": "hand-coins",
+          "title": "Shu davrda mijozlarga to‘langan summa",
+          "body": "Umumiy sug‘urta bo‘yicha 3 057,7 mlrd so‘m, hayot sug‘urtasi bo‘yicha 161,9 mlrd so‘m. To‘lovlar bir yilda 68,3% ga oshgan.",
+          "stat_value": "3,2 trln so‘m",
+          "stat_label": "9 oylik to‘lovlar",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "scale",
+          "title": "Nega to‘lovlar mukofotdan kam?",
+          "body": "Hamma bir vaqtda zarar ko‘rmaydi. 9 oyda har 100 so‘m mukofotga taxminan 26 so‘m to‘lov to‘g‘ri keldi. Mukofotlar kelajakdagi to‘lovlar uchun zaxiraga va xarajatlarga ham ketadi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "list",
+          "icon": "lightbulb",
+          "title": "Bu siz uchun nimani anglatadi?",
+          "body": "",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": [
+            "To‘lov olmagan yilingizda ham siz himoyada bo‘lgansiz",
+            "Kichik mukofot katta zarardan asraydi",
+            "Shartnoma shartlari va istisnolarni o‘qing",
+            "Hodisani darhol hujjatlashtiring"
+          ]
+        },
+        {
+          "kind": "cta",
+          "icon": "circle-check",
+          "title": "Saqlab qo‘ying va do‘stlaringizga ulashing",
+          "body": "Sug‘urta haqida yana nimani bilmoqchisiz? Izohda yozing. @sugurtaolami",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "9 oyda 12,5 trillion so‘m mukofot yig‘ildi. Qancha qismi odamlarga qaytdi?\n\nSug‘urta oddiy tamoyilga asoslanadi: ko‘pchilik oz-ozdan to‘laydi, zarar ko‘rgan kishi esa umumiy fonddan to‘lov oladi.\n\n2026-yil yanvar–sentyabr raqamlari (NAPP ma’lumoti):\n• Mukofotlar: 12,5 trln so‘m (+27,3%)\n• To‘lovlar: 3 057,7 mlrd so‘m umumiy sug‘urta va 161,9 mlrd so‘m hayot sug‘urtasi bo‘yicha, jami taxminan 3,2 trln so‘m\n• Shartnomalar soni: 9,6 mln\n\nTo‘lov olmagan yilingizda pulingiz behuda ketmaydi: siz butun yil davomida himoyada bo‘lgansiz.\n\nPostni saqlab qo‘ying va sug‘urtani “foydasiz xarajat” deb o‘ylaydigan do‘stingizga ulashing. Sizningcha, sug‘urta kerakmi? Izohda yozing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#sugurtamukofoti",
+        "#ozbekiston",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#страховка"
+      ],
+      "sources": [
+        "https://www.uzdaily.uz/en/uzbekistans-insurance-premiums-rise-273-in-nine-months/"
+      ]
+    }
+  },
+  {
+    "slot": "2027-01-01T19:00",
+    "live": true,
+    "preview": false,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Mukofot va to'lov: sug'urta qanday ishlaydi",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Mukofot va to‘lov: sug‘urta qanday ishlaydi",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield",
+          "title": "Mukofot va to‘lov: sug‘urta qanday ishlaydi?",
+          "body": "O‘zbekiston bozorining 2026-yil 9 oylik real raqamlari bilan oddiy tushuntiramiz",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "users",
+          "title": "Sug‘urta: ko‘pchilik oz to‘laydi, zarar ko‘rgan oladi",
+          "body": "Minglab odamlar kichik mukofot to‘laydi va umumiy fond yig‘iladi. Kimdir zarar ko‘rsa, to‘lov shu fonddan qilinadi. Bu tamoyil risklarni taqsimlash deb ataladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "stat",
+          "icon": "coins",
+          "title": "Yanvar–sentyabrda yig‘ilgan mukofotlar",
+          "body": "Bir yil oldin 9,8 trln so‘m edi, o‘sish 27,3%. Shartnomalar soni 9 mln dan 9,6 mln ga yetdi. Aholi jon boshiga 315 300 so‘m mukofot to‘g‘ri keldi.",
+          "stat_value": "12,5 trln so‘m",
+          "stat_label": "9 oylik mukofotlar",
+          "bullets": []
+        },
+        {
+          "kind": "stat",
+          "icon": "hand-coins",
+          "title": "Shu davrda mijozlarga to‘langan summa",
+          "body": "Umumiy sug‘urta bo‘yicha 3 057,7 mlrd so‘m, hayot sug‘urtasi bo‘yicha 161,9 mlrd so‘m. To‘lovlar bir yilda 68,3% ga oshgan.",
+          "stat_value": "3,2 trln so‘m",
+          "stat_label": "9 oylik to‘lovlar",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "scale",
+          "title": "Nega to‘lovlar mukofotdan kam?",
+          "body": "Hamma bir vaqtda zarar ko‘rmaydi. 9 oyda har 100 so‘m mukofotga taxminan 26 so‘m to‘lov to‘g‘ri keldi. Mukofotlar kelajakdagi to‘lovlar uchun zaxiraga va xarajatlarga ham ketadi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "list",
+          "icon": "lightbulb",
+          "title": "Bu siz uchun nimani anglatadi?",
+          "body": "",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": [
+            "To‘lov olmagan yilingizda ham siz himoyada bo‘lgansiz",
+            "Kichik mukofot katta zarardan asraydi",
+            "Shartnoma shartlari va istisnolarni o‘qing",
+            "Hodisani darhol hujjatlashtiring"
+          ]
+        },
+        {
+          "kind": "cta",
+          "icon": "circle-check",
+          "title": "Saqlab qo‘ying va do‘stlaringizga ulashing",
+          "body": "Sug‘urta haqida yana nimani bilmoqchisiz? Izohda yozing. @sugurtaolami",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "9 oyda 12,5 trillion so‘m mukofot yig‘ildi. Qancha qismi odamlarga qaytdi?\n\nSug‘urta oddiy tamoyilga asoslanadi: ko‘pchilik oz-ozdan to‘laydi, zarar ko‘rgan kishi esa umumiy fonddan to‘lov oladi.\n\n2026-yil yanvar–sentyabr raqamlari (NAPP ma’lumoti):\n• Mukofotlar: 12,5 trln so‘m (+27,3%)\n• To‘lovlar: 3 057,7 mlrd so‘m umumiy sug‘urta va 161,9 mlrd so‘m hayot sug‘urtasi bo‘yicha, jami taxminan 3,2 trln so‘m\n• Shartnomalar soni: 9,6 mln\n\nTo‘lov olmagan yilingizda pulingiz behuda ketmaydi: siz butun yil davomida himoyada bo‘lgansiz.\n\nPostni saqlab qo‘ying va sug‘urtani “foydasiz xarajat” deb o‘ylaydigan do‘stingizga ulashing. Sizningcha, sug‘urta kerakmi? Izohda yozing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#sugurtamukofoti",
+        "#ozbekiston",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#страховка"
+      ],
+      "sources": [
+        "https://www.uzdaily.uz/en/uzbekistans-insurance-premiums-rise-273-in-nine-months/"
+      ]
+    },
+    "media_id": "18057922046827178",
+    "done": true,
+    "published_at": "2027-01-01T14:01:00+00:00",
+    "telegram_id": 270
   }
 ]
