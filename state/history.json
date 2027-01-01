@@ -10217,5 +10217,162 @@
     "done": true,
     "published_at": "2027-01-01T14:01:00+00:00",
     "telegram_id": 270
+  },
+  {
+    "slot": "2027-01-01T21:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Uzbek boxer Abdumalik Xalokov tops a world ranking",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Uzbek boxer Abdumalik Xalokov tops a world ranking",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "boxing gloves ring",
+          "footage_alt": "boxing gloves",
+          "film": "",
+          "figure": "",
+          "text": "Dunyo reytingida *1-o‘rin*: o‘zbek bokschisi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "empty boxing ring",
+          "footage_alt": "boxing ring",
+          "film": "",
+          "figure": "1961,8 ball",
+          "text": "*Abdumalik Xalokovni* tabriklaymiz: reytingda 1-o‘rin",
+          "seconds": 5
+        },
+        {
+          "footage_query": "boxing gloves guard",
+          "footage_alt": "boxing training",
+          "film": "",
+          "figure": "",
+          "text": "Ringda g‘alaba *himoyadan* boshlanadi. Moliyada ham",
+          "seconds": 4
+        },
+        {
+          "footage_query": "smartphone incoming call",
+          "footage_alt": "phone call",
+          "film": "",
+          "figure": "",
+          "text": "Uch blok: *jamg‘arma*, *polis* va shubhali qo‘ng‘iroqqa rad",
+          "seconds": 5
+        },
+        {
+          "footage_query": "boxing gloves hanging",
+          "footage_alt": "boxing gloves",
+          "film": "",
+          "figure": "",
+          "text": "2027-yilda *himoyangizni* tekshiring",
+          "seconds": 4
+        }
+      ],
+      "caption": "Dunyo №1: o‘zbek bokschisi! 🥊🇺🇿\n\n2024-yilgi Olimpiada chempioni va 2026-yilgi Osiyo o‘yinlari g‘olibi Abdumalik Xalokov O‘Higgins reytingida 1961,8 ball bilan birinchi o‘rinni egalladi. To‘rabek Habibullayev esa 3-o‘rinda. Abdumalik Xalokovni chin qalbdan tabriklaymiz!\n\nWorld Boxing dekabr reytingida o‘zbek bokschilari 5 ta vazn toifasida birinchi o‘rinda. Toshkentda o‘tgan World Boxing Cup Finals 2026 da O‘zbekiston 15 ta medal, shundan 8 tasi oltin bilan 1-o‘rinni egalladi.\n\nRingda g‘alaba himoyadan boshlanadi. Moliyada ham shunday. Yangi yilni 3 ta «blok» bilan boshlang:\n\n1) Favqulodda jamg‘arma: bir necha oylik xarajatingizga teng zaxira.\n2) Polis: sog‘liq, uy va hayotingiz himoyalanganmi, tekshirib ko‘ring.\n3) Shubhali qo‘ng‘iroqqa «blok»: karta ma’lumotlari va SMS-kodni hech kimga aytmang.\n\n2027-yilda himoyangizni tekshiring 🛡️\n\nSizda bu uch blokdan nechtasi bor? Postni saqlab qo‘ying va yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#boks",
+        "#Ozbekiston",
+        "#jamgarma",
+        "#firibgarlik",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#бокс"
+      ],
+      "sources": [
+        "https://daryo.uz/2026/12/31/dunyoning-eng-yaxshi-bokschilari-reytingida-ozbekistonlik-sportchi-peshqadam/",
+        "https://zamin.uz/uz/sport/230696-world-boxing-dekabr-reytingi-ozbekistonlik-bokschilar-5-vaznda-birinchi-orinni-egalladi.html",
+        "https://daryo.uz/2026/12/21/world-boxing-reytingi-yangilandi-ozbekistonlik-bokschilarning-natijalari-qanday/",
+        "https://worldboxing.org/world-boxing-cup-finals-conclude-with-20-gold-medal-bouts-on-thrilling-final-day/"
+      ]
+    }
+  },
+  {
+    "slot": "2027-01-01T21:00",
+    "live": true,
+    "preview": false,
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Uzbek boxer Abdumalik Xalokov tops a world ranking",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Uzbek boxer Abdumalik Xalokov tops a world ranking",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "boxing gloves ring",
+          "footage_alt": "boxing gloves",
+          "film": "",
+          "figure": "",
+          "text": "Dunyo reytingida *1-o‘rin*: o‘zbek bokschisi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "empty boxing ring",
+          "footage_alt": "boxing ring",
+          "film": "",
+          "figure": "1961,8 ball",
+          "text": "*Abdumalik Xalokovni* tabriklaymiz: reytingda 1-o‘rin",
+          "seconds": 5
+        },
+        {
+          "footage_query": "boxing gloves guard",
+          "footage_alt": "boxing training",
+          "film": "",
+          "figure": "",
+          "text": "Ringda g‘alaba *himoyadan* boshlanadi. Moliyada ham",
+          "seconds": 4
+        },
+        {
+          "footage_query": "smartphone incoming call",
+          "footage_alt": "phone call",
+          "film": "",
+          "figure": "",
+          "text": "Uch blok: *jamg‘arma*, *polis* va shubhali qo‘ng‘iroqqa rad",
+          "seconds": 5
+        },
+        {
+          "footage_query": "boxing gloves hanging",
+          "footage_alt": "boxing gloves",
+          "film": "",
+          "figure": "",
+          "text": "2027-yilda *himoyangizni* tekshiring",
+          "seconds": 4
+        }
+      ],
+      "caption": "Dunyo №1: o‘zbek bokschisi! 🥊🇺🇿\n\n2024-yilgi Olimpiada chempioni va 2026-yilgi Osiyo o‘yinlari g‘olibi Abdumalik Xalokov O‘Higgins reytingida 1961,8 ball bilan birinchi o‘rinni egalladi. To‘rabek Habibullayev esa 3-o‘rinda. Abdumalik Xalokovni chin qalbdan tabriklaymiz!\n\nWorld Boxing dekabr reytingida o‘zbek bokschilari 5 ta vazn toifasida birinchi o‘rinda. Toshkentda o‘tgan World Boxing Cup Finals 2026 da O‘zbekiston 15 ta medal, shundan 8 tasi oltin bilan 1-o‘rinni egalladi.\n\nRingda g‘alaba himoyadan boshlanadi. Moliyada ham shunday. Yangi yilni 3 ta «blok» bilan boshlang:\n\n1) Favqulodda jamg‘arma: bir necha oylik xarajatingizga teng zaxira.\n2) Polis: sog‘liq, uy va hayotingiz himoyalanganmi, tekshirib ko‘ring.\n3) Shubhali qo‘ng‘iroqqa «blok»: karta ma’lumotlari va SMS-kodni hech kimga aytmang.\n\n2027-yilda himoyangizni tekshiring 🛡️\n\nSizda bu uch blokdan nechtasi bor? Postni saqlab qo‘ying va yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#boks",
+        "#Ozbekiston",
+        "#jamgarma",
+        "#firibgarlik",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#бокс"
+      ],
+      "sources": [
+        "https://daryo.uz/2026/12/31/dunyoning-eng-yaxshi-bokschilari-reytingida-ozbekistonlik-sportchi-peshqadam/",
+        "https://zamin.uz/uz/sport/230696-world-boxing-dekabr-reytingi-ozbekistonlik-bokschilar-5-vaznda-birinchi-orinni-egalladi.html",
+        "https://daryo.uz/2026/12/21/world-boxing-reytingi-yangilandi-ozbekistonlik-bokschilarning-natijalari-qanday/",
+        "https://worldboxing.org/world-boxing-cup-finals-conclude-with-20-gold-medal-bouts-on-thrilling-final-day/"
+      ]
+    },
+    "media_id": "18118934435126361",
+    "done": true,
+    "published_at": "2027-01-01T16:01:31+00:00",
+    "youtube_id": "dT4Ua6eqmfg",
+    "telegram_id": 277
   }
 ]
