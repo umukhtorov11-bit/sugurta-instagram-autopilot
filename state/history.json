@@ -9852,5 +9852,85 @@
         "https://kun.uz/news/2026/12/31/2027-yilning-birinchi-kunida-qanday-ob-havo-boladi-67234"
       ]
     }
+  },
+  {
+    "slot": "2027-01-01T12:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Central Bank warns mobile banking app functions may be temporarily limited over the holidays",
+    "post": {
+      "category": "literacy",
+      "topic": "Markaziy bank: bayramlarda bank mobil ilovalarining ayrim funksiyalari vaqtincha cheklanishi mumkin",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "smartphone loading screen",
+          "footage_alt": "smartphone",
+          "film": "",
+          "figure": "",
+          "text": "Yangi yil kechasi *bank ilovasi* ochilmasa nima qilasiz?",
+          "seconds": 4
+        },
+        {
+          "footage_query": "banking app phone",
+          "footage_alt": "phone screen",
+          "film": "",
+          "figure": "",
+          "text": "MB: ilovalarning ayrim funksiyalari *vaqtincha cheklanishi* mumkin",
+          "seconds": 5
+        },
+        {
+          "footage_query": "atm machine card",
+          "footage_alt": "bank card",
+          "film": "",
+          "figure": "",
+          "text": "Hisobingiz joyida: *karta va bankomat* ishlashda davom etadi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "phone security lock",
+          "footage_alt": "padlock",
+          "film": "",
+          "figure": "163,4 mlrd",
+          "text": "2026-yilning 11 oyida *CardBlock* to‘xtatgan o‘tkazmalar, so‘m",
+          "seconds": 5
+        },
+        {
+          "footage_query": "hands holding smartphone",
+          "footage_alt": "smartphone hands",
+          "film": "",
+          "figure": "",
+          "text": "SMS-kodni *hech kimga* aytmang, ilovani faqat rasmiy manbadan yangilang",
+          "seconds": 5
+        }
+      ],
+      "caption": "Yangi yil kechasi bank ilovasi ochilmasa? 📱🎄\n\nDasturxon tayyor, sovg‘a o‘tkazmasini yubormoqchisiz, ilova esa aylanib qolaveradi. Shunda buvijon sumkasidan plastik kartani chiqaradi: \"Zaxira bor!\" 😄\n\n30.12.2026 kuni Markaziy bank tijorat banklari bilan kiberxavfsizlik va firibgarlikka qarshi kurash masalasida yig‘ilish o‘tkazdi. Bayram kunlarida bank mobil ilovalarining ayrim funksiyalari vaqtincha cheklanishi mumkin.\n\nPulingiz joyida: banklar ma’lum qilishicha, cheklovlar mijozlarning hisob raqamlariga ta’sir qilmaydi.\n\nZaxira reja:\n• plastik karta bilan to‘lov\n• bankomatdan foydalanish\n• imkon bo‘lsa, boshqa bank yoki to‘lov tashkiloti ilovasi\n\nRaqam: 2026-yilning 11 oyida CardBlock tizimi orqali 163,4 mlrd so‘mlik o‘tkazmalar bloklangan. Ayrim banklar sun’iy intellekt kibertahdidlarni kuchaytirayotganini aytgan.\n\nXavfsizlik qoidalari:\n• ilovani faqat rasmiy manbadan yangilang\n• bankingizning rasmiy xabarlarini kuzating\n• SMS-kodni hech kimga, hatto \"bank xodimi\"ga ham aytmang\n\nRaqamli pul ham, oddiy hayot kabi, zaxirani yaxshi ko‘radi. Saqlab qo‘ying va bayram dasturxoni atrofidagilarga ulashing. Sizda zaxira karta bormi?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#kiberxavfsizlik",
+        "#markaziybank",
+        "#yangiyil",
+        "#финансоваяграмотность",
+        "#кибербезопасность",
+        "#мошенничество",
+        "#банк"
+      ],
+      "sources": [
+        "https://cbu.uz/ru/press_center/releases/5296874/",
+        "https://kun.uz/news/2026/12/30/bank-mobil-ilovalarining-ayrim-funktsiyalari-vaqtincha-cheklanishi-mumkin-67142",
+        "https://www.spot.uz/ru/2026/12/30/bank-cyberthreats"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18192554389418522",
+    "done": true,
+    "published_at": "2027-01-01T07:55:21+00:00",
+    "youtube_id": "BakF-pjH6sE",
+    "telegram_id": 266
   }
 ]
