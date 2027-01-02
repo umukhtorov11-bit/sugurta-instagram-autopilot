@@ -11098,5 +11098,82 @@
     "done": true,
     "published_at": "2027-01-02T14:02:23+00:00",
     "telegram_id": 286
+  },
+  {
+    "slot": "2027-01-02T21:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "2026 currency recap: dollar up 136 times, down 113 times",
+    "post": {
+      "category": "literacy",
+      "topic": "2026-yil valyuta yakuni: dollar 136 marta oshdi, 113 marta tushdi",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "currency exchange board",
+          "footage_alt": "exchange rate screen",
+          "film": "",
+          "figure": "+2,32%",
+          "text": "2026-yilda dollar *12 025* so'mdan *12 303* so'mga chiqdi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "stock chart screen",
+          "footage_alt": "chart monitor",
+          "film": "",
+          "figure": "136↑ / 113↓",
+          "text": "Dollar ruletkasi: *7 oy* qimmatladi, *5 oy* arzonladi",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calendar on desk",
+          "footage_alt": "calendar",
+          "film": "",
+          "figure": "−4,77%",
+          "text": "Kurs baribir *2024-yil oxiridagidan* past",
+          "seconds": 5
+        },
+        {
+          "footage_query": "calculator notebook desk",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "",
+          "text": "Kursni *oldindan bilib bo'lmaydi*, jamg'armani himoya qiling",
+          "seconds": 5
+        },
+        {
+          "footage_query": "house door keys",
+          "footage_alt": "house",
+          "film": "",
+          "figure": "",
+          "text": "Uyda naqd pul saqlaysizmi? *Polisingizni* tekshiring",
+          "seconds": 4
+        }
+      ],
+      "caption": "Dollar ruletkasi: 136 marta oshdi, 113 marta tushdi.\n\n2026-yilda dollarning rasmiy kursi 278,52 so'mga (2,32%) oshdi: 12 025,33 so'mdan 12 303,85 so'mga.\n\nGazeta.uz hisobiga ko'ra, yil davomida kurs 136 marta ko'tarilgan va 113 marta pasaygan. Dollar 7 oyda qimmatlagan, 5 oyda arzonlagan.\n\nShunga qaramay, rasmiy kurs 2024-yil oxiridagi darajasidan hamon 4,77% (616,63 so'm) past.\n\nXulosa oddiy: kursni har kuni ishonch bilan bashorat qilib bo'lmaydi. Uni \"tutishga\" urinish o'rniga jamg'armangizni himoya qilish haqida o'ylash foydaliroq.\n\nNimalarga e'tibor berish mumkin:\n- Favqulodda jamg'armani o'zingiz xarajat qiladigan valyutada, 3–6 oylik xarajat miqdorida saqlash foydali bo'lishi mumkin.\n- Yostiq ostidagi naqd pul yong'in va o'g'rilikdan himoyalanmagan.\n- Uy sug'urtasi bo'lsa, u uydagi naqd pulni qoplaydimi yoki yo'qmi, shartnomangizdan tekshiring.\n\nBu investitsiya maslahati emas.\n\nSiz jamg'armangizni qaysi valyutada saqlaysiz? Postni saqlab qo'ying va yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#dollarkursi",
+        "#moliyaviysavodxonlik",
+        "#jamgarma",
+        "#uzbekistan",
+        "#курсдоллара",
+        "#страхование",
+        "#финграмотность"
+      ],
+      "sources": [
+        "https://www.gazeta.uz/oz/2026/12/30/usd-sum/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18462712144127488",
+    "done": true,
+    "published_at": "2027-01-02T16:12:11+00:00",
+    "youtube_id": "-3X16zGVUAM",
+    "telegram_id": 292
   }
 ]
