@@ -10916,5 +10916,187 @@
     "published_at": "2027-01-02T10:01:05+00:00",
     "youtube_id": "8RDHBBgw_P8",
     "telegram_id": 284
+  },
+  {
+    "slot": "2027-01-02T19:00",
+    "live": false,
+    "preview": true,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Sug'urtalovchi tanlashda 3 savol",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Sug'urtalovchi tanlashda 3 savol",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield-check",
+          "title": "Sug'urtalovchi tanlashda 3 savol",
+          "body": "Polis sotib olishdan oldin shu uch narsani tekshiring.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "1. Litsenziyasi bormi?",
+          "body": "Sug'urta faoliyati litsenziya asosida yuritiladi. Kompaniya nomi va litsenziyasini rasmiy manbalardan tekshiring. Shubhali vositachi orqali emas, to'g'ridan-to'g'ri rasmiy kanallardan oling.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "chart-line",
+          "title": "2. Moliyaviy barqarormi?",
+          "body": "Kompaniya to'lov majburiyatini bajara olishi muhim. Moliyaviy hisobotlari, mustaqil reytinglar va to'lovlar bo'yicha fikrlarga qarang. Faqat eng arzon narxga aldanmang.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "triangle-alert",
+          "title": "3. Shartnoma nimani qoplamaydi?",
+          "body": "Istisnolar bo'limini diqqat bilan o'qing: qaysi holatda to'lov berilmaydi, franshiza bormi, xabar berish muddati qancha. Tushunarsiz bandni yozma ravishda so'rang.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "list",
+          "icon": "circle-check",
+          "title": "Imzolashdan oldin tekshiruv ro'yxati",
+          "body": "",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": [
+            "Litsenziya rasmiy manbada tasdiqlanganmi",
+            "Moliyaviy hisobotlar ochiqmi",
+            "Istisnolar ro'yxati o'qildimi",
+            "Franshiza va muddatlar aniqmi",
+            "Shartnoma nusxasi qo'lingizdami"
+          ]
+        },
+        {
+          "kind": "cta",
+          "icon": "handshake",
+          "title": "Saqlab qo'ying va yaqinlaringizga ulashing",
+          "body": "Keyingi polisni olishdan oldin bu ro'yxat asqotadi. Sug'urta bo'yicha savollaringizni izohlarda qoldiring.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Polis arzon bo'lishi mumkin, lekin kerakli paytda to'lanmasa-chi?\n\nSug'urtalovchi tanlashda narxdan oldin uchta savolga javob toping:\n\n1️⃣ Litsenziyasi bormi? Kompaniyani rasmiy manbalardan tekshiring.\n\n2️⃣ Moliyaviy barqarormi? Hisobotlar, reytinglar va to'lovlar bo'yicha fikrlarga qarang.\n\n3️⃣ Shartnoma nimani qoplamaydi? Istisnolar, franshiza va muddatlarni oldindan o'qing.\n\nBu oddiy tekshiruv keyinchalik ko'p asabni tejaydi.\n\nSiz polis olishdan oldin shartnomani to'liq o'qiysizmi? Postni saqlab qo'ying va yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#sugurtapolisi",
+        "#maslahat",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#узбекистан"
+      ],
+      "sources": []
+    }
+  },
+  {
+    "slot": "2027-01-02T19:00",
+    "live": true,
+    "preview": false,
+    "category": "literacy",
+    "format": "carousel",
+    "topic": "Sug'urtalovchi tanlashda 3 savol",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "literacy",
+      "topic": "Sug'urtalovchi tanlashda 3 savol",
+      "slides": [
+        {
+          "kind": "cover",
+          "icon": "shield-check",
+          "title": "Sug'urtalovchi tanlashda 3 savol",
+          "body": "Polis sotib olishdan oldin shu uch narsani tekshiring.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "file-text",
+          "title": "1. Litsenziyasi bormi?",
+          "body": "Sug'urta faoliyati litsenziya asosida yuritiladi. Kompaniya nomi va litsenziyasini rasmiy manbalardan tekshiring. Shubhali vositachi orqali emas, to'g'ridan-to'g'ri rasmiy kanallardan oling.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "chart-line",
+          "title": "2. Moliyaviy barqarormi?",
+          "body": "Kompaniya to'lov majburiyatini bajara olishi muhim. Moliyaviy hisobotlari, mustaqil reytinglar va to'lovlar bo'yicha fikrlarga qarang. Faqat eng arzon narxga aldanmang.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "triangle-alert",
+          "title": "3. Shartnoma nimani qoplamaydi?",
+          "body": "Istisnolar bo'limini diqqat bilan o'qing: qaysi holatda to'lov berilmaydi, franshiza bormi, xabar berish muddati qancha. Tushunarsiz bandni yozma ravishda so'rang.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "list",
+          "icon": "circle-check",
+          "title": "Imzolashdan oldin tekshiruv ro'yxati",
+          "body": "",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": [
+            "Litsenziya rasmiy manbada tasdiqlanganmi",
+            "Moliyaviy hisobotlar ochiqmi",
+            "Istisnolar ro'yxati o'qildimi",
+            "Franshiza va muddatlar aniqmi",
+            "Shartnoma nusxasi qo'lingizdami"
+          ]
+        },
+        {
+          "kind": "cta",
+          "icon": "handshake",
+          "title": "Saqlab qo'ying va yaqinlaringizga ulashing",
+          "body": "Keyingi polisni olishdan oldin bu ro'yxat asqotadi. Sug'urta bo'yicha savollaringizni izohlarda qoldiring.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [],
+      "caption": "Polis arzon bo'lishi mumkin, lekin kerakli paytda to'lanmasa-chi?\n\nSug'urtalovchi tanlashda narxdan oldin uchta savolga javob toping:\n\n1️⃣ Litsenziyasi bormi? Kompaniyani rasmiy manbalardan tekshiring.\n\n2️⃣ Moliyaviy barqarormi? Hisobotlar, reytinglar va to'lovlar bo'yicha fikrlarga qarang.\n\n3️⃣ Shartnoma nimani qoplamaydi? Istisnolar, franshiza va muddatlarni oldindan o'qing.\n\nBu oddiy tekshiruv keyinchalik ko'p asabni tejaydi.\n\nSiz polis olishdan oldin shartnomani to'liq o'qiysizmi? Postni saqlab qo'ying va yaqinlaringizga ulashing.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#moliyaviysavodxonlik",
+        "#sugurtapolisi",
+        "#maslahat",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#узбекистан"
+      ],
+      "sources": []
+    },
+    "media_id": "18089837759734716",
+    "done": true,
+    "published_at": "2027-01-02T14:02:23+00:00",
+    "telegram_id": 286
   }
 ]
