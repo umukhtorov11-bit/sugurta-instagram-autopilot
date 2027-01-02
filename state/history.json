@@ -10756,5 +10756,85 @@
     "done": true,
     "published_at": "2027-01-02T04:01:12+00:00",
     "telegram_id": 278
+  },
+  {
+    "slot": "2027-01-02T12:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "902 babies on the first day of 2027: protecting a young family",
+    "post": {
+      "category": "literacy",
+      "topic": "902 babies on the first day of 2027: protecting a young family",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "maternity hospital building",
+          "footage_alt": "hospital building",
+          "film": "",
+          "figure": "902",
+          "text": "2027-yilning *ilk kuni* 17:00 gacha tug'ilgan chaqaloqlar",
+          "seconds": 4
+        },
+        {
+          "footage_query": "knitted baby booties",
+          "footage_alt": "baby crib",
+          "film": "",
+          "figure": "9 juft egizak",
+          "text": "*480 o'g'il* va *422 qiz*, shu jumladan egizaklar",
+          "seconds": 4
+        },
+        {
+          "footage_query": "map pins regions",
+          "footage_alt": "map",
+          "film": "",
+          "figure": "118",
+          "text": "*Samarqand* 1-o'rinda, Farg'ona 109 bilan ikkinchi",
+          "seconds": 4
+        },
+        {
+          "footage_query": "family budget notebook",
+          "footage_alt": "notebook checklist",
+          "film": "",
+          "figure": "",
+          "text": "Yangi ota-onalar uchun 3 savol: *hayot*, *sog'liq*, *jamg'arma*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "pension documents desk",
+          "footage_alt": "documents",
+          "film": "",
+          "figure": "",
+          "text": "Boquvchisini yo'qotganlik pensiyasi *arizasiz* tayinlanadi",
+          "seconds": 5
+        }
+      ],
+      "caption": "Barcha yangi ota-onalarni tabriklaymiz! 🎉\n\n2027-yilning ilk 902 nafar yurtdoshi 👶 Sog'liqni saqlash vazirligi matbuot xizmati ma'lumotiga ko'ra, 1-yanvar kuni soat 17:00 gacha O'zbekistonda 902 nafar chaqaloq dunyoga keldi: 480 nafar o'g'il va 422 nafar qiz. Ular orasida 9 juft egizak (18 nafar bola) bor.\n\nViloyatlar bo'yicha yetakchilar:\n🥇 Samarqand: 118\n🥈 Farg'ona: 109\n🥉 Surxondaryo: 96\nNamangan: 90\nAndijon: 68\n\nOilaga yangi a'zo qo'shilishi oilaning moliyaviy himoyasini qayta ko'rib chiqish uchun eng to'g'ri payt. Yangi ota-onalar uchun 3 savol:\n1️⃣ Oila boquvchisining hayoti sug'urtalanganmi?\n2️⃣ Chaqaloq sog'liq polisiga qo'shildimi?\n3️⃣ Bola uchun har oylik jamg'arma boshlandimi?\n\nYangilik: 1-yanvardan boquvchisini yo'qotganlik pensiyasi fuqaroning alohida arizasisiz tayinlanadi. Davlat himoyasi oilaning asosi, shaxsiy moliyaviy reja esa unga qo'shimcha bo'ladi.\n\nYaqinda ota-ona bo'lgan do'stlaringizga ulashing. Siz oilangiz uchun qaysi savolga allaqachon javob topgansiz?",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#oila",
+        "#chaqaloq",
+        "#moliyaviysavodxonlik",
+        "#yangiyil2027",
+        "#страхование",
+        "#финансоваяграмотность",
+        "#семья",
+        "#Узбекистан"
+      ],
+      "sources": [
+        "https://www.gazeta.uz/ru/2027/01/01/births/",
+        "https://zamin.uz/uz/jamiyat/231389-ozbekistonda-2027-yilning-ilk-kunida-902-nafar-chaqaloq-tugildi.html",
+        "https://kun.uz/news/2026/12/24/2027-yil-1-yanvardan-ozbekistonda-nimalar-ozgaradi-65267"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18658250563046780",
+    "done": true,
+    "published_at": "2027-01-02T07:01:42+00:00",
+    "youtube_id": "0-1u_m1zDro",
+    "telegram_id": 283
   }
 ]
