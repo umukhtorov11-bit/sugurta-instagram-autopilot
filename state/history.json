@@ -10596,5 +10596,165 @@
         "https://www.gazeta.uz/oz/2026/12/30/usd-sum/"
       ]
     }
+  },
+  {
+    "slot": "2027-01-02T09:00",
+    "live": false,
+    "preview": true,
+    "category": "news",
+    "format": "video_carousel",
+    "topic": "Jahon banki: O'zbekiston 2031-yilgacha sog'liqni saqlash moliyalashtirishning minimal darajasiga chiqishi mumkin",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "news",
+      "topic": "Jahon banki: O'zbekiston 2031-yilgacha sog'liqni saqlash moliyalashtirishning minimal darajasiga chiqishi mumkin",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "globe",
+          "title": "Jahon banki O'zbekistonni alohida ajratdi",
+          "body": "Jahon banki bahosiga ko'ra, O'zbekiston 2031-yilgacha umumiy qamrov uchun zarur davlat va donor moliyalashtirishining minimal darajasiga chiqadigan yagona quyi-o'rta daromadli davlat bo'ladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "chart-line",
+          "title": "Xarajatlar bosqichma-bosqich oshadi",
+          "body": "Sog'liqni saqlashga xarajatlar 2027-yilda 3,2% gacha, 2031-yilga kelib esa 5% gacha oshirilishi rejalashtirilgan.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "shield-check",
+          "title": "Davlat tibbiy sug'urtasi: barcha xonadonlar",
+          "body": "2031-yilgacha davlat tibbiy sug'urtasi tizimi O'zbekistondagi barcha xonadonlarni qamrab olishi rejalashtirilgan. Amaldagi qonunga ko'ra, aholidan buning uchun qo'shimcha to'lov olinmaydi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "newspaper",
+          "title": "Manba",
+          "body": "UzDaily (Jahon banki ma'lumoti asosida) va Anhor.uz. Ma'lumotlar 2026-yil noyabr-dekabr holatiga ko'ra.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "hospital corridor",
+          "footage_alt": "hospital",
+          "film": "",
+          "figure": "",
+          "text": "*Jahon banki*: 2031-yilgacha sog'liqni moliyalash marrasi",
+          "seconds": 6
+        }
+      ],
+      "caption": "Jahon banki O'zbekistonni yagona misol sifatida tilga oldi 🌍\n\nBank bahosiga ko'ra, O'zbekiston 2031-yilgacha umumiy tibbiy qamrov uchun zarur bo'lgan davlat va donor moliyalashtirishining minimal darajasiga chiqadigan yagona quyi-o'rta daromadli davlat bo'ladi.\n\nRejalar qanday?\n— Sog'liqni saqlashga xarajatlar 2027-yilda 3,2% gacha oshiriladi.\n— 2031-yilga kelib bu ko'rsatkich 5% gacha yetkazilishi rejalashtirilgan.\n— 2031-yilgacha davlat tibbiy sug'urtasi barcha xonadonlarni qamrab olishi kerak.\n\nMuhim: amaldagi qonunga ko'ra, davlat tibbiy sug'urtasi uchun aholidan qo'shimcha to'lov olinmaydi.\n\nSiz davlat tibbiy sug'urtasidan foydalanganmisiz? Fikringizni izohlarda yozing va postni yaqinlaringizga ulashing.",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "tibbiysugurta",
+        "JahonBanki",
+        "sogliqnisaqlash",
+        "Ozbekiston",
+        "медстрахование",
+        "страхование",
+        "здравоохранение"
+      ],
+      "sources": [
+        "https://www.uzdaily.uz/ru/vb-uzbekistan-mozhet-vyiti-na-minimalnyi-uroven-finansirovaniia-zdravookhraneniia-dlia-vseobshchego-okhvata-k-2031-godu/",
+        "https://anhor.uz/ru/obshestvo/elektronnie-medicinskiye-polisy-reforma-zdravoohraneniya"
+      ]
+    }
+  },
+  {
+    "slot": "2027-01-02T09:00",
+    "live": true,
+    "preview": false,
+    "category": "news",
+    "format": "video_carousel",
+    "topic": "Jahon banki: O'zbekiston 2031-yilgacha sog'liqni saqlash moliyalashtirishning minimal darajasiga chiqishi mumkin",
+    "approved": true,
+    "issues": [],
+    "post": {
+      "category": "news",
+      "topic": "Jahon banki: O'zbekiston 2031-yilgacha sog'liqni saqlash moliyalashtirishning minimal darajasiga chiqishi mumkin",
+      "slides": [
+        {
+          "kind": "text",
+          "icon": "globe",
+          "title": "Jahon banki O'zbekistonni alohida ajratdi",
+          "body": "Jahon banki bahosiga ko'ra, O'zbekiston 2031-yilgacha umumiy qamrov uchun zarur davlat va donor moliyalashtirishining minimal darajasiga chiqadigan yagona quyi-o'rta daromadli davlat bo'ladi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "chart-line",
+          "title": "Xarajatlar bosqichma-bosqich oshadi",
+          "body": "Sog'liqni saqlashga xarajatlar 2027-yilda 3,2% gacha, 2031-yilga kelib esa 5% gacha oshirilishi rejalashtirilgan.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "shield-check",
+          "title": "Davlat tibbiy sug'urtasi: barcha xonadonlar",
+          "body": "2031-yilgacha davlat tibbiy sug'urtasi tizimi O'zbekistondagi barcha xonadonlarni qamrab olishi rejalashtirilgan. Amaldagi qonunga ko'ra, aholidan buning uchun qo'shimcha to'lov olinmaydi.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        },
+        {
+          "kind": "text",
+          "icon": "newspaper",
+          "title": "Manba",
+          "body": "UzDaily (Jahon banki ma'lumoti asosida) va Anhor.uz. Ma'lumotlar 2026-yil noyabr-dekabr holatiga ko'ra.",
+          "stat_value": "",
+          "stat_label": "",
+          "bullets": []
+        }
+      ],
+      "scenes": [
+        {
+          "footage_query": "hospital corridor",
+          "footage_alt": "hospital",
+          "film": "",
+          "figure": "",
+          "text": "*Jahon banki*: 2031-yilgacha sog'liqni moliyalash marrasi",
+          "seconds": 6
+        }
+      ],
+      "caption": "Jahon banki O'zbekistonni yagona misol sifatida tilga oldi 🌍\n\nBank bahosiga ko'ra, O'zbekiston 2031-yilgacha umumiy tibbiy qamrov uchun zarur bo'lgan davlat va donor moliyalashtirishining minimal darajasiga chiqadigan yagona quyi-o'rta daromadli davlat bo'ladi.\n\nRejalar qanday?\n— Sog'liqni saqlashga xarajatlar 2027-yilda 3,2% gacha oshiriladi.\n— 2031-yilga kelib bu ko'rsatkich 5% gacha yetkazilishi rejalashtirilgan.\n— 2031-yilgacha davlat tibbiy sug'urtasi barcha xonadonlarni qamrab olishi kerak.\n\nMuhim: amaldagi qonunga ko'ra, davlat tibbiy sug'urtasi uchun aholidan qo'shimcha to'lov olinmaydi.\n\nSiz davlat tibbiy sug'urtasidan foydalanganmisiz? Fikringizni izohlarda yozing va postni yaqinlaringizga ulashing.",
+      "hashtags": [
+        "sugurtaolami",
+        "sugurta",
+        "tibbiysugurta",
+        "JahonBanki",
+        "sogliqnisaqlash",
+        "Ozbekiston",
+        "медстрахование",
+        "страхование",
+        "здравоохранение"
+      ],
+      "sources": [
+        "https://www.uzdaily.uz/ru/vb-uzbekistan-mozhet-vyiti-na-minimalnyi-uroven-finansirovaniia-zdravookhraneniia-dlia-vseobshchego-okhvata-k-2031-godu/",
+        "https://anhor.uz/ru/obshestvo/elektronnie-medicinskiye-polisy-reforma-zdravoohraneniya"
+      ]
+    },
+    "media_id": "18053400638835853",
+    "done": true,
+    "published_at": "2027-01-02T04:01:12+00:00",
+    "telegram_id": 278
   }
 ]
