@@ -10836,5 +10836,85 @@
     "published_at": "2027-01-02T07:01:42+00:00",
     "youtube_id": "0-1u_m1zDro",
     "telegram_id": 283
+  },
+  {
+    "slot": "2027-01-02T15:00",
+    "category": "literacy",
+    "format": "reel",
+    "topic": "Property tax up + January frost: is your home protected?",
+    "post": {
+      "category": "literacy",
+      "topic": "Uy-joy solig'i oshdi va yanvar sovug'i: uyingiz himoyalanganmi?",
+      "slides": [],
+      "scenes": [
+        {
+          "footage_query": "house keys door",
+          "footage_alt": "apartment door",
+          "film": "",
+          "figure": "",
+          "text": "Uy uchun soliq to'laysiz. Uyning o'zi *himoyalanganmi?*",
+          "seconds": 4
+        },
+        {
+          "footage_query": "calculator tax documents",
+          "footage_alt": "calculator",
+          "film": "",
+          "figure": "0,38%",
+          "text": "1-yanvardan uy-joy solig'i 0,36% dan *oshdi*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "frozen water pipe",
+          "footage_alt": "frost window",
+          "film": "",
+          "figure": "-5°",
+          "text": "5–7-yanvar kechalari *sovuq*: quvurlar xavf ostida",
+          "seconds": 5
+        },
+        {
+          "footage_query": "water leak ceiling",
+          "footage_alt": "water damage",
+          "film": "window_repair",
+          "figure": "",
+          "text": "Quvur yorilsa, qo'shni zararini *kim to'laydi?*",
+          "seconds": 5
+        },
+        {
+          "footage_query": "reading insurance document",
+          "footage_alt": "document",
+          "film": "",
+          "figure": "",
+          "text": "Polis shartlarini *sovuqdan oldin* tekshiring",
+          "seconds": 5
+        }
+      ],
+      "caption": "Uy uchun soliq to'laysiz. Uyning o'zi himoyalanganmi?\n\n1-yanvardan jismoniy shaxslar uchun mol-mulk solig'i oshdi. 200 kv.m gacha bo'lgan uy, kvartira va dala hovlilar uchun stavka kadastr qiymatining 0,36% idan 0,38% iga ko'tarildi. Shaharlarda 200–500 kv.m uylar uchun 0,48% dan 0,5% ga, 500 kv.m dan katta uylar uchun 0,64% dan 0,68% ga.\n\nMasalan: kadastr qiymati 500 mln so'm bo'lsa, soliq 1,8 mln so'mdan 1,9 mln so'mga oshadi (rasmiy stavkalar bo'yicha hisob, real holat emas).\n\nEndi ob-havo. O'zgidromet ma'lumotiga ko'ra, 5–7-yanvar kechalari 0–5 daraja sovuq kutilmoqda, yanvarda harorat -20 darajagacha tushishi mumkin. Balkondagi quvur yorilsa, suv pastdagi qo'shnining shiftiga ham yetib boradi.\n\nKim to'laydi?\n- O'z kvartirangiz zarari: uy-joy sug'urtasi\n- Qo'shni kvartirasiga yetgan zarar: fuqarolik javobgarligi sug'urtasi\n\nPolisdagi mayda shriftni o'qing:\n- Suv toshqini qoplanadimi?\n- Franshiza bormi?\n- Naqd pul va qimmatbaho buyumlar kiradimi?\n\nSovuqdan oldin 3 ish:\n1. Balkondagi quvurlarni isiting\n2. Asosiy suv kranining joyini biling\n3. Polis nusxasini qo'l ostida saqlang\n\nSoliq majburiy. Uyni himoya qilish esa o'z qaroringiz. Sug'urta shartlari kompaniya va shartnomaga qarab farq qiladi, shuning uchun aniq shartlarni o'z polisingizdan tekshiring.\n\nSaqlab qo'ying va qo'shningizga ham yuboring: quvur uniki bo'lsa ham, shift sizniki bo'lishi mumkin.",
+      "hashtags": [
+        "#sugurtaolami",
+        "#sugurta",
+        "#uyjoysugurtasi",
+        "#molmulksoligi",
+        "#moliyaviysavodxonlik",
+        "#страхование",
+        "#страхованиеквартиры",
+        "#налогнаимущество",
+        "#Uzbekistan"
+      ],
+      "sources": [
+        "https://anhor.uz/uzl/news/ozbekistonda-1-yanvardan-mol-mulk-va-yer-soliqlari-oshdi",
+        "https://www.spot.uz/oz/2026/12/31/property-tax-2027",
+        "https://daryo.uz/2026/12/31/ozbekistonda-3-yanvardan-havo-soviydi-yomgir-va-qor-yogadi/",
+        "https://daryo.uz/2026/12/28/ozbekistonda-yanvar-oyida-havo-harorati-20-darajagacha-sovuq-bolishi-mumkin/"
+      ]
+    },
+    "live": true,
+    "approved": true,
+    "issues": [],
+    "from_preview": true,
+    "media_id": "18120294983144227",
+    "done": true,
+    "published_at": "2027-01-02T10:01:05+00:00",
+    "youtube_id": "8RDHBBgw_P8",
+    "telegram_id": 284
   }
 ]
